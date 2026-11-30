@@ -203,7 +203,8 @@ window.ProductWorld.init({
         {name:'Yogur desnatado con macedonia', description:'Yogur Pascual desnatado con sabor a macedonia en pack de cuatro unidades.', image:'assets/pascual/yogur-pack-desnatado-macedonia.png', width:295, height:242, alt:'Pack de cuatro yogur desnatado con macedonia de Pascual'},
         {name:'Yogur griego natural azucarado', description:'Yogur Pascual estilo griego, de sabor natural azucarado, en pack de cuatro unidades.', image:'assets/pascual/yogur-pack-griego-natural-azucarado.png', width:248, height:202, alt:'Pack de cuatro yogur griego natural azucarado de Pascual'},
         {name:'Yogikids de fresa · 80 g', description:'Yogikids de fresa, formato individual de 80 g.', image:'assets/pascual/yogikids-fresa.png', width:430, height:695, alt:'Envase individual Yogikids de Pascual, sabor fresa'},
-        {name:'Yogikids de fresa y plátano · 80 g', description:'Yogikids de fresa y plátano, formato individual de 80 g.', image:'assets/pascual/yogikids-fresa-platano.png', width:431, height:697, alt:'Envase individual Yogikids de Pascual, sabor fresa y plátano'}
+        {name:'Yogikids de fresa y plátano · 80 g', description:'Yogikids de fresa y plátano, formato individual de 80 g.', image:'assets/pascual/yogikids-fresa-platano.png', width:431, height:697, alt:'Envase individual Yogikids de Pascual, sabor fresa y plátano'},
+        {name:'Yogikids de macedonia · 80 g', description:'Yogikids de macedonia, yogur con fruta en puré, formato individual de 80 g.', image:'assets/pascual/yogikids-macedonia.png', width:800, height:800, alt:'Envase individual Yogikids de Pascual, sabor macedonia'}
       ]
     },
     {
