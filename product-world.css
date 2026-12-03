@@ -574,3 +574,6 @@ a.pw-e-sug:hover{transform:translateY(-2px)}
 
 /* panel de gama: las fotos apaisadas (cajas) se reducen para caber en su hueco en vez de quedar cortadas por el lado */
 .pw-b-image img{max-width:100%}
+
+/* logo de marca en la escena hero: por debajo de la línea de la sección y sin tapar la rueda de productos */
+@media(min-width:761px){.pw-a-logo[src*="bezoya-logo"]{top:9%;right:4%;width:clamp(120px,13vw,210px)}}

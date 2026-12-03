@@ -7,6 +7,7 @@ window.ProductWorld.init({
       eyebrow:'Agua mineral natural', title:'Ligera desde el origen.',
       description:'Agua Mineral Natural de Mineralización **muy débil** procedente de los manantiales de Bezoya y Bezoya Trescasas, ubicados en Segovia.',
       backword:'BEZOYA', bottom:'01 — Agua sin gas',
+      logo:{image:'assets/agua/bezoya-logo.png?v=2', width:1000, height:457, alt:'Bezoya, agua mineral natural de mineralización muy débil'},
       product:{name:'Bezoya · botella de vidrio', image:'assets/agua/bezoya-vidrio.png', width:299, height:975, alt:'Botella de vidrio Bezoya'},
       faq:{q:'¿En qué se diferencia Bezoya del resto de aguas minerales?', a:'Bezoya es un agua de mineralización **muy** débil con **muy** bajo residuo seco (27mg/l), lo que la diferencia de la gran mayoría de las aguas, y en especial de las de mineralización débil, cuyo residuo seco oscila entre los 50 y los 500mg/l.'},
       orbitLabel:'Formatos Bezoya',
