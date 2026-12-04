@@ -21,7 +21,10 @@
       ], mosaic:true },
     { id:'revilla', n:'04', chip:'Revilla', kicker:'Grupo Campofrío', title:'Revilla',
       lead:'Chorizo y salchichón tradicionales por kilo para hostelería, y sobres de chorizo, salami y salchichón para alimentación.',
-      media:[{src:X+'revilla_salchichon-chorizo-torreznos-y-salami.png', w:720, h:720, alt:'Embutidos Revilla', cls:'rf-m-hero'}] },
+      media:[
+        {src:X+'revilla-logo.png', w:476, h:225, alt:'Revilla', cls:'rf-m-brand'},
+        {src:X+'revilla_salchichon-chorizo-torreznos-y-salami.png', w:720, h:720, alt:'Embutidos Revilla', cls:'rf-m-hero'}
+      ] },
     { id:'smart-solutions', n:'05', chip:'Smart Solutions · preparados', kicker:'Alimentos preparados', title:'Smart Solutions',
       lead:'Platos preparados listos para la cocina: callos, ensaladilla, tortilla, fuet, casquería cocida y torrezno.',
       media:[

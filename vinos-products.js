@@ -81,6 +81,7 @@ window.ProductWorld.init({
     },
     {
       template:'lineup', family:'Pinna Fidelis', color:'#f4f0e9', ink:'#29231f',
+      logo:{image:B+'pinna-fidelis-logo.png', width:542, height:200, alt:'Pinna Fidelis'},
       eyebrow:'Pinna Fidelis · Peñafiel', title:'Pinna Fidelis, de Peñafiel a la copa.',
       variants:[
         {name:'Pinna Fidelis Crianza Roble ES · estuche de regalo', description:'Pinna Fidelis, Ribera del Duero. Es un crianza en barrica de roble español. Presentado en estuche de regalo negro.', image:B+'pinna-fidelis-estuche-regalo.png', width:366, height:900, alt:'Pinna Fidelis, Ribera del Duero, en estuche de regalo negro'},
