@@ -46,7 +46,6 @@ window.ProductWorld.init({
           {name:"Atún claro ventresca en aceite de oliva", detail:"Lata de 115 g", image:D+"calvo-ali-ventresca.png", width:299, height:229},
           {name:"Atún claro en escabeche", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-escabeche-pack.png", width:520, height:219},
           {name:"Atún claro al natural", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-natural-pack.png", width:520, height:219},
-          {name:"Atún con aguacate", detail:"Pack de 3 × 70 g"},
           {name:"Atún salpicón", detail:"Pack de 3 × 70 g"}
         ]},
         {title:"Calamares", items:[
