@@ -39,27 +39,27 @@ window.ProductWorld.init({
         {title:"Atún", items:[
           {name:"Atún claro en aceite", detail:"Lata de 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
           {name:"Atún claro en girasol", detail:"Lata de 160 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
-          {name:"Atún claro ventresca en aceite de oliva", detail:"Lata de 115 g", image:D+"calvo-ali-ventresca.png", width:299, height:229},
           {name:"Atún claro en girasol", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
-          {name:"Atún claro en escabeche", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-escabeche-pack.png", width:520, height:219},
-          {name:"Atún claro al natural", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-natural-pack.png", width:520, height:219},
           {name:"Atún claro en girasol · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
           {name:"Atún en aceite de oliva · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-lata.png", width:520, height:213},
           {name:"Atún en aceite de oliva · Vuelca Fácil", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-vuelca-facil.png", width:520, height:211},
+          {name:"Atún claro ventresca en aceite de oliva", detail:"Lata de 115 g", image:D+"calvo-ali-ventresca.png", width:299, height:229},
+          {name:"Atún claro en escabeche", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-escabeche-pack.png", width:520, height:219},
+          {name:"Atún claro al natural", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-natural-pack.png", width:520, height:219},
           {name:"Atún con aguacate", detail:"Pack de 3 × 70 g"},
           {name:"Atún salpicón", detail:"Pack de 3 × 70 g"}
         ]},
         {title:"Calamares", items:[
-          {name:"Calamares en salsa americana", detail:"Pack de 3", image:D+"calvo-ali-calamares-americana-pack.png", width:520, height:218},
           {name:"Calamares en salsa americana", detail:"Lata de 115 g", image:D+"calvo-ali-calamares-americana.png", width:520, height:396},
+          {name:"Calamares en salsa americana", detail:"Pack de 3", image:D+"calvo-ali-calamares-americana-pack.png", width:520, height:218},
           {name:"Calamares en tinta", detail:"Lata de 115 g", image:D+"calvo-ali-calamares-tinta.png", width:520, height:395},
           {name:"Calamares en tinta", detail:"Pack de 3 × 80 g", image:D+"calvo-ali-calamares-tinta-pack.png", width:520, height:218}
         ]},
         {title:"Mejillones", items:[
           {name:"Mejillones en escabeche 8/12", detail:"Lata de 115 g", image:D+"calvo-ali-mejillones-8-12.png", width:520, height:394},
-          {name:"Mejillones en escabeche nacionales", detail:"Pack de 3 + 1", image:D+"calvo-ali-mejillones-escabeche-pack.png", width:520, height:223},
           {name:"Mejillones gigantes 6/8", detail:"Lata", image:D+"calvo-ali-mejillones-8-12.png", width:520, height:394},
-          {name:"Mejillones en escabeche 13/18", detail:"Pack de 2 latas", image:D+"calvo-ali-mejillones-13-18.png", width:520, height:394}
+          {name:"Mejillones en escabeche 13/18", detail:"Pack de 2 latas", image:D+"calvo-ali-mejillones-13-18.png", width:520, height:394},
+          {name:"Mejillones en escabeche nacionales", detail:"Pack de 3 + 1", image:D+"calvo-ali-mejillones-escabeche-pack.png", width:520, height:223}
         ]},
         {title:"Ensaladas", items:[
           {name:"Ensalada mexicana", detail:"Envase de 150 g", image:D+"calvo-ali-ensalada-mexicana.png", width:201, height:226}
