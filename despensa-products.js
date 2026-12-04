@@ -31,6 +31,42 @@ window.ProductWorld.init({
       ]
     },
     {
+      template: 'listado', id: 'calvo-alimentacion', family: 'Calvo · Alimentación', color: '#eaf1f8', ink: '#143a5e',
+      logo: {image:'assets/despensa/calvo-logo.png', width:558, height:240, alt:'Calvo'},
+      eyebrow: 'Alimentación', title: 'Conservas Calvo para tienda y supermercado.',
+      description: 'Latas, packs y expositores de atún, calamares y mejillones, y la ensalada mexicana.',
+      groups: [
+        {title:"Atún", items:[
+          {name:"Atún claro en aceite", detail:"Lata de 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
+          {name:"Atún claro en girasol", detail:"Lata de 160 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
+          {name:"Atún claro ventresca en aceite de oliva", detail:"Lata de 115 g", image:D+"calvo-ali-ventresca.png", width:299, height:229},
+          {name:"Atún claro en girasol", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211, tag:"PVP 3 €"},
+          {name:"Atún claro en escabeche", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-escabeche-pack.png", width:520, height:219, tag:"PVP 3 €"},
+          {name:"Atún claro al natural", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-natural-pack.png", width:520, height:219, tag:"PVP 3 €"},
+          {name:"Atún claro en girasol · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211, tag:"PVP 3 €"},
+          {name:"Atún en aceite de oliva · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-lata.png", width:520, height:213, tag:"PVP 3,50 €"},
+          {name:"Atún en aceite de oliva · Vuelca Fácil", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-vuelca-facil.png", width:520, height:211, tag:"PVP 3,50 €"},
+          {name:"Atún con aguacate", detail:"Pack de 3 × 70 g", tag:"PVP 3 €"},
+          {name:"Atún salpicón", detail:"Pack de 3 × 70 g", tag:"PVP 3 €"}
+        ]},
+        {title:"Calamares", items:[
+          {name:"Calamares en salsa americana", detail:"Pack de 3", image:D+"calvo-ali-calamares-americana-pack.png", width:520, height:218},
+          {name:"Calamares en salsa americana", detail:"Lata de 115 g", image:D+"calvo-ali-calamares-americana.png", width:520, height:396},
+          {name:"Calamares en tinta", detail:"Lata de 115 g", image:D+"calvo-ali-calamares-tinta.png", width:520, height:395},
+          {name:"Calamares en tinta", detail:"Pack de 3 × 80 g", image:D+"calvo-ali-calamares-tinta-pack.png", width:520, height:218}
+        ]},
+        {title:"Mejillones", items:[
+          {name:"Mejillones en escabeche 8/12", detail:"Lata de 115 g", image:D+"calvo-ali-mejillones-8-12.png", width:520, height:394},
+          {name:"Mejillones en escabeche nacionales", detail:"Pack de 3 + 1", image:D+"calvo-ali-mejillones-escabeche-pack.png", width:520, height:223},
+          {name:"Mejillones gigantes 6/8", detail:"Lata", image:D+"calvo-ali-mejillones-8-12.png", width:520, height:394},
+          {name:"Mejillones en escabeche 13/18", detail:"Pack de 2 latas", image:D+"calvo-ali-mejillones-13-18.png", width:520, height:394, tag:"PVP 3,50 €"}
+        ]},
+        {title:"Ensaladas", items:[
+          {name:"Ensalada mexicana", detail:"Envase de 150 g", image:D+"calvo-ali-ensalada-mexicana.png", width:201, height:226}
+        ]}
+      ]
+    },
+    {
       template: 'lineup', id: 'gallina-blanca', family: 'Gallina Blanca', color: '#fff0b8', ink: '#6b1a12',
       eyebrow: 'Caldos', title: 'Gallina Blanca. Caldos profesionales.',
       logo: {image:D+'gallina-blanca-logo.png', width:726, height:185, alt:'Gallina Blanca'},

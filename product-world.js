@@ -67,6 +67,15 @@
           </div>
         </div></div></section>`;
     },
+    listado(item, index) {
+      /* listado de artículos por grupos (item.groups), con foto opcional en cada tarjeta */
+      const n = item.groups.reduce((a, g) => a + g.items.length, 0);
+      return `<section${sid(item)} class="pw-scene pw-l" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
+        <div class="pw-l-inner">${label(item,index)}
+          <div class="pw-l-head">${item.logo?`<img class="pw-l-logo" src="${esc(item.logo.image)}" alt="${esc(item.logo.alt)}" width="${Number(item.logo.width)||300}" height="${Number(item.logo.height)||100}" decoding="async">`:''}<div><p class="pw-overline">${esc(item.eyebrow)}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2><p>${esc(item.description)} <b>${n} referencias.</b></p></div></div>
+          ${item.groups.map(g => `<h3 class="pw-l-group">${esc(g.title)} <span>${g.items.length} ${g.items.length === 1 ? 'referencia' : 'referencias'}</span></h3><ul class="pw-l-grid">${g.items.map(p => `<li class="pw-l-card${p.image?' has-img':''}">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.alt || p.name)}" width="${Number(p.width)||300}" height="${Number(p.height)||300}" loading="lazy" decoding="async">`:''}<div><b>${esc(p.name)}</b><small>${esc(p.detail)}</small>${p.tag?`<span class="pw-l-tag">${esc(p.tag)}</span>`:''}</div></li>`).join('')}</ul>`).join('')}
+        </div></section>`;
+    },
     ambiente(item, index) {
       return `<section${sid(item)} class="pw-scene pw-amb" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-label="${esc(item.alt)}">${item.label?`<div class="pw-amb-label">${label(item,index)}</div>`:''}<img src="${esc(item.image)}" alt="${esc(item.alt)}" width="${Number(item.width)||1200}" height="${Number(item.height)||500}" loading="lazy" decoding="async"></section>`;
     },
