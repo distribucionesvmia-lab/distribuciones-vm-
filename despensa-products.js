@@ -6,6 +6,7 @@ window.ProductWorld.init({
   sections: [
     {
       template: 'editorial', id: 'calvo', gridId: 'calvo-recetas', family: 'Calvo', color: '#fbf6e8', ink: '#1f5a3a', columns: 3,
+      logo: {image:'assets/despensa/calvo-logo.png', width:558, height:240, alt:'Calvo'},
       eyebrow: 'La colección en la mesa', title: 'Conservas con receta.',
       description: 'Las referencias de la edición limitada, presentadas junto a platos pensados para cada una.',
       products: [
@@ -65,6 +66,7 @@ window.ProductWorld.init({
     },
     {
       template: 'range', family: 'Carbonell · Koipe', color: '#fff8e6', ink: '#1f6b43',
+      logo: {image:'assets/despensa/carbonell-logo.png', width:700, height:375, alt:'Carbonell, desde 1866'},
       eyebrow: 'Aceites', title: 'Carbonell. «Somos lo que cocinamos.»',
       description: 'Virgen Extra 5 L y gama profesional, en el formato que pide tu negocio. Koipe, al lado, para cuando la cocina pide aceite de semillas (Koipe Profesional y Koipe Sol).',
       products: [

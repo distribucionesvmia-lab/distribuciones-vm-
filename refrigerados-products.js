@@ -21,10 +21,8 @@
       ], mosaic:true },
     { id:'revilla', n:'04', chip:'Revilla', kicker:'Grupo Campofrío', title:'Revilla',
       lead:'Chorizo y salchichón tradicionales por kilo para hostelería, y sobres de chorizo, salami y salchichón para alimentación.',
-      media:[
-        {src:X+'revilla-logo.png', w:476, h:225, alt:'Revilla', cls:'rf-m-brand'},
-        {src:X+'revilla_salchichon-chorizo-torreznos-y-salami.png', w:720, h:720, alt:'Embutidos Revilla', cls:'rf-m-hero'}
-      ] },
+      logo:{src:X+'revilla-logo.png', w:476, h:225, alt:'Revilla'},
+      media:[{src:X+'revilla_salchichon-chorizo-torreznos-y-salami.png', w:720, h:720, alt:'Embutidos Revilla', cls:'rf-m-hero'}] },
     { id:'smart-solutions', n:'05', chip:'Smart Solutions · preparados', kicker:'Alimentos preparados', title:'Smart Solutions',
       lead:'Platos preparados listos para la cocina: callos, ensaladilla, tortilla, fuet, casquería cocida y torrezno.',
       media:[
@@ -154,7 +152,7 @@
       const body = (h.length && a.length)
         ? `<div class="rf-sub"><h3>Hostelería<small>Piezas, formatos grandes y uso profesional</small></h3>${list(h, showBrand)}</div><div class="rf-sub"><h3>Alimentación<small>Sobres y formatos de consumo</small></h3>${list(a, showBrand)}</div>${r.length ? list(r, showBrand) : ''}`
         : list(items, showBrand);
-      return `<section class="rf-block" id="bloque-${b.id}" aria-labelledby="bloque-${b.id}-t"><div class="rf-head"><div class="rf-head-copy"><p class="rf-num">${b.n} <span>${esc(b.kicker)}</span></p><h2 id="bloque-${b.id}-t">${esc(b.title)}</h2><p class="rf-lead">${esc(b.lead)}</p><p class="rf-count-b">${items.length} ${items.length === 1 ? 'referencia' : 'referencias'}</p></div>${media(b)}</div>${body}</section>`;
+      return `<section class="rf-block" id="bloque-${b.id}" aria-labelledby="bloque-${b.id}-t"><div class="rf-head"><div class="rf-head-copy">${b.logo ? `<img class="rf-head-logo" src="${esc(b.logo.src)}" alt="${esc(b.logo.alt)}" width="${b.logo.w}" height="${b.logo.h}" decoding="async">` : ''}<p class="rf-num">${b.n} <span>${esc(b.kicker)}</span></p><h2 id="bloque-${b.id}-t">${esc(b.title)}</h2><p class="rf-lead">${esc(b.lead)}</p><p class="rf-count-b">${items.length} ${items.length === 1 ? 'referencia' : 'referencias'}</p></div>${media(b)}</div>${body}</section>`;
     }).join('') || '<p class="rf-empty">No hay referencias con esa búsqueda. Prueba con otra palabra.</p>';
     count.textContent = `${total} ${total === 1 ? 'referencia' : 'referencias'}`;
   }

@@ -577,3 +577,5 @@ a.pw-e-sug:hover{transform:translateY(-2px)}
 
 /* logo de marca en la escena hero: por debajo de la línea de la sección y sin tapar la rueda de productos */
 @media(min-width:761px){.pw-a-logo[src*="bezoya-logo"]{top:9%;right:4%;width:clamp(120px,13vw,210px)}}
+.pw-b-logo{flex:none;align-self:flex-start;width:clamp(96px,10vw,150px);height:auto}
+@media(max-width:760px){.pw-b-logo{width:88px}}
