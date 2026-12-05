@@ -39,10 +39,10 @@ window.ProductWorld.init({
       ]
     },
     {
-      template: 'destacado', id: 'calvo-mejillones', family: 'Calvo · Mejillones', color: '#c75b12', ink: '#ffffff', dark: true,
+      template: 'destacado', id: 'calvo-mejillones', family: 'Calvo · Mejillones', color: '#c4821b', ink: '#ffffff', dark: true,
       cta: {label:'Ver referencias', href:'#calvo-alimentacion'},
       tabs: [
-        {tab:'Escabeche', title:'Mejillones en escabeche', text:'Sabor tradicional y auténtico, con mejillones gallegos cultivados en las Rías y cocidos en escabeche a base de aceite de girasol, vinagre de vino, sal y aroma natural. Piezas medianas de textura firme y jugosa, perfectas para aperitivos, ensaladas o platos principales. Una opción sabrosa, práctica y de calidad para cualquier ocasión.', pack:{image:D+'calvo-dest-mej-pack.png', width:760, height:577, alt:'Lata de mejillones en escabeche Calvo, 8/12 piezas'}, photos:[{image:D+'calvo-dest-mej-plato2.jpg', width:640, height:885, alt:'Cestillos de filo con crema de mejillones en escabeche'}, {image:D+'calvo-dest-mej-plato.jpg', width:640, height:885, alt:'Ensalada de espinacas y mejillones'}]}
+        {tab:'Escabeche', title:'Mejillones en escabeche', text:'Sabor y disfrute con la receta de toda la vida. Perfectos para quienes disfrutan de los aperitivos con carácter y buscan un momento de puro placer. Su textura delicada y el característico sabor de nuestro escabeche clásico los convierten en una opción perfecta y deliciosa para los amantes de los productos del mar.', framed:true, pack:{image:D+'calvo-dest-mej-lata.png', width:408, height:304, alt:'Lata de mejillones en escabeche Calvo, 8/12 piezas'}, photos:[{image:D+'calvo-dest-mej-slide2.png', width:616, height:747, alt:'Mejillones en escabeche con tostas'}, {image:D+'calvo-dest-mej-slide1.png', width:528, height:691, alt:'Mejillones en escabeche con patatas fritas'}]}
       ]
     },
     {

@@ -76,7 +76,7 @@
             ${item.tabs.map((t,i) => `<div class="pw-h-panel${i===0?' is-current':''}" data-h="${i}"><h2${i===0?` id="pw-scene-${index}"`:''}>${esc(t.title)}</h2><p>${esc(t.text)}</p></div>`).join('')}
             ${item.cta?`<a class="pw-h-cta" href="${esc(item.cta.href)}">${esc(item.cta.label)}</a>`:''}
           </div>
-          <div class="pw-h-art">${item.tabs.map((t,i) => `<div class="pw-h-visual${i===0?' is-current':''}" data-h="${i}" aria-hidden="${i===0?'false':'true'}">${t.photos.map((f,k) => `<img class="pw-h-photo pw-h-photo-${k}" src="${esc(f.image)}" alt="${esc(f.alt)}" width="${Number(f.width)||640}" height="${Number(f.height)||885}" loading="lazy" decoding="async">`).join('')}<img class="pw-h-pack" src="${esc(t.pack.image)}" alt="${esc(t.pack.alt)}" width="${Number(t.pack.width)||1000}" height="${Number(t.pack.height)||480}" loading="lazy" decoding="async"></div>`).join('')}</div>
+          <div class="pw-h-art">${item.tabs.map((t,i) => `<div class="pw-h-visual${t.framed?' is-framed':''}${i===0?' is-current':''}" data-h="${i}" aria-hidden="${i===0?'false':'true'}">${t.photos.map((f,k) => `<img class="pw-h-photo pw-h-photo-${k}" src="${esc(f.image)}" alt="${esc(f.alt)}" width="${Number(f.width)||640}" height="${Number(f.height)||885}" loading="lazy" decoding="async">`).join('')}<img class="pw-h-pack" src="${esc(t.pack.image)}" alt="${esc(t.pack.alt)}" width="${Number(t.pack.width)||1000}" height="${Number(t.pack.height)||480}" loading="lazy" decoding="async"></div>`).join('')}</div>
         </div></section>`;
     },
     listado(item, index) {

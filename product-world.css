@@ -615,3 +615,7 @@ a.pw-e-sug:hover{transform:translateY(-2px)}
 .pw-l-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,40px);align-items:start}
 .pw-l-cols .pw-l-grid{grid-template-columns:1fr}
 @media(max-width:900px){.pw-l-cols{grid-template-columns:1fr}}
+.pw-h-visual.is-framed .pw-h-photo{border:0;border-radius:0;box-shadow:none;transform:none;object-fit:contain;filter:drop-shadow(0 14px 22px rgba(0,0,0,.3))}
+.pw-h-visual.is-framed .pw-h-photo-0{width:52%;right:2%;top:2%}
+.pw-h-visual.is-framed .pw-h-photo-1{width:48%;right:-4%;top:-2%}
+.pw-h-visual.is-framed .pw-h-pack{width:64%;left:-4%;bottom:6%}
