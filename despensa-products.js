@@ -39,6 +39,13 @@ window.ProductWorld.init({
       ]
     },
     {
+      template: 'destacado', id: 'calvo-mejillones', family: 'Calvo · Mejillones', color: '#c75b12', ink: '#ffffff', dark: true,
+      cta: {label:'Ver referencias', href:'#calvo-alimentacion'},
+      tabs: [
+        {tab:'Escabeche', title:'Mejillones en escabeche', text:'Sabor tradicional y auténtico, con mejillones gallegos cultivados en las Rías y cocidos en escabeche a base de aceite de girasol, vinagre de vino, sal y aroma natural. Piezas medianas de textura firme y jugosa, perfectas para aperitivos, ensaladas o platos principales. Una opción sabrosa, práctica y de calidad para cualquier ocasión.', pack:{image:D+'calvo-dest-mej-pack.png', width:760, height:577, alt:'Lata de mejillones en escabeche Calvo, 8/12 piezas'}, photos:[{image:D+'calvo-dest-mej-plato2.jpg', width:640, height:885, alt:'Cestillos de filo con crema de mejillones en escabeche'}, {image:D+'calvo-dest-mej-plato.jpg', width:640, height:885, alt:'Ensalada de espinacas y mejillones'}]}
+      ]
+    },
+    {
       template: 'listado', id: 'calvo-alimentacion', family: 'Calvo · Alimentación', color: '#eaf1f8', ink: '#143a5e',
       logo: {image:'assets/despensa/calvo-logo.png', width:558, height:240, alt:'Calvo'},
       eyebrow: 'Alimentación', title: 'Conservas Calvo para tienda y supermercado.',

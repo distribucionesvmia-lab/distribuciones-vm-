@@ -72,7 +72,7 @@
       return `<section${sid(item)} class="pw-scene pw-h${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
         <div class="pw-h-inner">
           <div class="pw-h-copy">
-            <div class="pw-h-tabs" role="tablist">${item.tabs.map((t,i) => `<button type="button" role="tab" class="pw-h-tab${i===0?' is-current':''}" data-h="${i}" aria-selected="${i===0}">${esc(t.tab)}</button>`).join('')}</div>
+            ${item.tabs.length>1?`<div class="pw-h-tabs" role="tablist">${item.tabs.map((t,i) => `<button type="button" role="tab" class="pw-h-tab${i===0?' is-current':''}" data-h="${i}" aria-selected="${i===0}">${esc(t.tab)}</button>`).join('')}</div>`:''}
             ${item.tabs.map((t,i) => `<div class="pw-h-panel${i===0?' is-current':''}" data-h="${i}"><h2${i===0?` id="pw-scene-${index}"`:''}>${esc(t.title)}</h2><p>${esc(t.text)}</p></div>`).join('')}
             ${item.cta?`<a class="pw-h-cta" href="${esc(item.cta.href)}">${esc(item.cta.label)}</a>`:''}
           </div>
