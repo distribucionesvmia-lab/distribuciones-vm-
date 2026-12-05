@@ -69,10 +69,10 @@
     },
     destacado(item, index) {
       /* banda destacada con pestañas (item.tabs): título, texto, pack inclinado sobre fotos de plato */
-      return `<section${sid(item)} class="pw-scene pw-h${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
+      return `<section${sid(item)} class="pw-scene pw-h${dark(item)}" style="--scene:${esc((item.tabs[0]&&item.tabs[0].color)||item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
         <div class="pw-h-inner">
           <div class="pw-h-copy">
-            ${item.tabs.length>1?`<div class="pw-h-tabs" role="tablist">${item.tabs.map((t,i) => `<button type="button" role="tab" class="pw-h-tab${i===0?' is-current':''}" data-h="${i}" aria-selected="${i===0}">${esc(t.tab)}</button>`).join('')}</div>`:''}
+            ${item.tabs.length>1?`<div class="pw-h-tabs" role="tablist">${item.tabs.map((t,i) => `<button type="button" role="tab" class="pw-h-tab${i===0?' is-current':''}" data-h="${i}" data-color="${esc(t.color||item.color)}" aria-selected="${i===0}">${esc(t.tab)}</button>`).join('')}</div>`:''}
             ${item.tabs.map((t,i) => `<div class="pw-h-panel${i===0?' is-current':''}" data-h="${i}"><h2${i===0?` id="pw-scene-${index}"`:''}>${esc(t.title)}</h2><p>${esc(t.text)}</p></div>`).join('')}
             ${item.cta?`<a class="pw-h-cta" href="${esc(item.cta.href)}">${esc(item.cta.label)}</a>`:''}
           </div>
@@ -126,6 +126,7 @@
     mount.addEventListener('click', e => {
       const b = e.target.closest && e.target.closest('.pw-h-tab'); if (!b) return;
       const scene = b.closest('.pw-h'), n = b.dataset.h;
+      if (b.dataset.color) scene.style.setProperty('--scene', b.dataset.color);
       scene.querySelectorAll('[data-h]').forEach(el => { const on = el.dataset.h === n; el.classList.toggle('is-current', on); if (el.matches('.pw-h-tab')) el.setAttribute('aria-selected', on); if (el.matches('.pw-h-visual')) el.setAttribute('aria-hidden', !on); });
     });
     /* enlace con #sección (por ejemplo, desde el asistente): se desplaza a la escena una vez montada la página */
