@@ -31,19 +31,31 @@ window.ProductWorld.init({
       ]
     },
     {
+      template: 'destacado', id: 'calvo-destacado', family: 'Calvo · Atún claro', color: '#00629f', ink: '#ffffff', dark: true,
+      cta: {label:'Ver referencias', href:'#calvo-alimentacion'},
+      tabs: [
+        {tab:'Oliva', title:'Atún claro en aceite de oliva', text:'Sabor tradicional y calidad excepcional. Nuestros lomos seleccionados y elaborados con aceite de oliva La Española son ideales para quienes valoran los ingredientes de siempre y buscan elevar los momentos cotidianos elaborando ensaladas y platos sabrosos con un toque auténtico. Una elección clásica para tus mejores recetas.', pack:{image:D+'calvo-dest-oliva-pack.png', width:1000, height:481, alt:'Pack de atún claro Calvo en aceite de oliva La Española'}, photos:[{image:D+'calvo-dest-oliva-plato.jpg', width:640, height:885, alt:'Ensalada con atún claro Calvo'}, {image:D+'calvo-dest-oliva-plato2.jpg', width:640, height:885, alt:'Ensalada de espinacas y aguacate'}]},
+        {tab:'Girasol', title:'Atún claro en aceite de girasol', text:'Versatilidad y sabor que se adapta a ti. Con solomillo de atún claro y textura inigualable, es perfecto para tu día a día. Una opción equilibrada, práctica y siempre deliciosa.', pack:{image:D+'calvo-dest-girasol-pack.png', width:1000, height:477, alt:'Pack de atún claro Calvo en aceite de girasol'}, photos:[{image:D+'calvo-dest-girasol-plato.jpg', width:640, height:885, alt:'Tosta con tomate y atún claro Calvo'}, {image:D+'calvo-dest-girasol-plato2.jpg', width:640, height:885, alt:'Tosta de tomate y atún sobre tabla'}]}
+      ]
+    },
+    {
       template: 'listado', id: 'calvo-alimentacion', family: 'Calvo · Alimentación', color: '#eaf1f8', ink: '#143a5e',
       logo: {image:'assets/despensa/calvo-logo.png', width:558, height:240, alt:'Calvo'},
       eyebrow: 'Alimentación', title: 'Conservas Calvo para tienda y supermercado.',
       description: 'Latas, packs y expositores de atún, calamares y mejillones, y la ensalada mexicana.',
       groups: [
-        {title:"Atún", items:[
+        {title:"Atún en girasol", half:true, items:[
           {name:"Atún claro en aceite", detail:"Lata de 80 g", image:D+"calvo-ali-atun-girasol-lata.png", width:229, height:220},
           {name:"Atún claro en girasol", detail:"Lata de 160 g", image:D+"calvo-ali-atun-girasol-160.png", width:400, height:440},
           {name:"Atún claro en girasol", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
-          {name:"Atún claro en girasol · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
+          {name:"Atún claro en girasol · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211}
+        ]},
+        {title:"Atún en oliva", half:true, items:[
           {name:"Atún en aceite de oliva · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-lata.png", width:520, height:213},
           {name:"Atún en aceite de oliva · Vuelca Fácil", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-vuelca-facil.png", width:520, height:211},
-          {name:"Atún claro ventresca en aceite de oliva", detail:"Lata de 115 g", image:D+"calvo-ali-ventresca.png", width:299, height:229},
+          {name:"Atún claro ventresca en aceite de oliva", detail:"Lata de 115 g", image:D+"calvo-ali-ventresca.png", width:299, height:229}
+        ]},
+        {title:"Atún en escabeche y al natural", items:[
           {name:"Atún claro en escabeche", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-escabeche-pack.png", width:520, height:219},
           {name:"Atún claro al natural", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-natural-pack.png", width:520, height:219}
         ]},

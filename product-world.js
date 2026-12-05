@@ -67,13 +67,25 @@
           </div>
         </div></div></section>`;
     },
+    destacado(item, index) {
+      /* banda destacada con pestañas (item.tabs): título, texto, pack inclinado sobre fotos de plato */
+      return `<section${sid(item)} class="pw-scene pw-h${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
+        <div class="pw-h-inner">
+          <div class="pw-h-copy">
+            <div class="pw-h-tabs" role="tablist">${item.tabs.map((t,i) => `<button type="button" role="tab" class="pw-h-tab${i===0?' is-current':''}" data-h="${i}" aria-selected="${i===0}">${esc(t.tab)}</button>`).join('')}</div>
+            ${item.tabs.map((t,i) => `<div class="pw-h-panel${i===0?' is-current':''}" data-h="${i}"><h2${i===0?` id="pw-scene-${index}"`:''}>${esc(t.title)}</h2><p>${esc(t.text)}</p></div>`).join('')}
+            ${item.cta?`<a class="pw-h-cta" href="${esc(item.cta.href)}">${esc(item.cta.label)}</a>`:''}
+          </div>
+          <div class="pw-h-art">${item.tabs.map((t,i) => `<div class="pw-h-visual${i===0?' is-current':''}" data-h="${i}" aria-hidden="${i===0?'false':'true'}">${t.photos.map((f,k) => `<img class="pw-h-photo pw-h-photo-${k}" src="${esc(f.image)}" alt="${esc(f.alt)}" width="${Number(f.width)||640}" height="${Number(f.height)||885}" loading="lazy" decoding="async">`).join('')}<img class="pw-h-pack" src="${esc(t.pack.image)}" alt="${esc(t.pack.alt)}" width="${Number(t.pack.width)||1000}" height="${Number(t.pack.height)||480}" loading="lazy" decoding="async"></div>`).join('')}</div>
+        </div></section>`;
+    },
     listado(item, index) {
       /* listado de artículos por grupos (item.groups), con foto opcional en cada tarjeta */
       const n = item.groups.reduce((a, g) => a + g.items.length, 0);
       return `<section${sid(item)} class="pw-scene pw-l" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
         <div class="pw-l-inner">${label(item,index)}
           <div class="pw-l-head">${item.logo?`<img class="pw-l-logo" src="${esc(item.logo.image)}" alt="${esc(item.logo.alt)}" width="${Number(item.logo.width)||300}" height="${Number(item.logo.height)||100}" decoding="async">`:''}<div><p class="pw-overline">${esc(item.eyebrow)}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2><p>${esc(item.description)} <b>${n} referencias.</b></p></div></div>
-          ${item.groups.map(g => `<h3 class="pw-l-group">${esc(g.title)} <span>${g.items.length} ${g.items.length === 1 ? 'referencia' : 'referencias'}</span></h3><ul class="pw-l-grid">${g.items.map(p => `<li class="pw-l-card${p.image?' has-img':''}">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.alt || p.name)}" width="${Number(p.width)||300}" height="${Number(p.height)||300}" loading="lazy" decoding="async">`:''}<div><b>${esc(p.name)}</b><small>${esc(p.detail)}</small>${p.tag?`<span class="pw-l-tag">${esc(p.tag)}</span>`:''}</div></li>`).join('')}</ul>`).join('')}
+          ${(() => { const blk = g => `<div class="pw-l-fam"><h3 class="pw-l-group">${esc(g.title)} <span>${g.items.length} ${g.items.length === 1 ? 'referencia' : 'referencias'}</span></h3><ul class="pw-l-grid">${g.items.map(p => `<li class="pw-l-card${p.image?' has-img':''}">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.alt || p.name)}" width="${Number(p.width)||300}" height="${Number(p.height)||300}" loading="lazy" decoding="async">`:''}<div><b>${esc(p.name)}</b><small>${esc(p.detail)}</small>${p.tag?`<span class="pw-l-tag">${esc(p.tag)}</span>`:''}</div></li>`).join('')}</ul></div>`; let out = '', i = 0; const G = item.groups; while (i < G.length) { if (G[i].half && G[i+1] && G[i+1].half) { out += `<div class="pw-l-cols">${blk(G[i])}${blk(G[i+1])}</div>`; i += 2; } else { out += blk(G[i]); i++; } } return out; })()}
         </div></section>`;
     },
     ambiente(item, index) {
@@ -111,6 +123,11 @@
       if (!templates[item.template]) throw new Error(`Plantilla desconocida: ${item.template}`);
       return templates[item.template](item, index);
     }).join('');
+    mount.addEventListener('click', e => {
+      const b = e.target.closest && e.target.closest('.pw-h-tab'); if (!b) return;
+      const scene = b.closest('.pw-h'), n = b.dataset.h;
+      scene.querySelectorAll('[data-h]').forEach(el => { const on = el.dataset.h === n; el.classList.toggle('is-current', on); if (el.matches('.pw-h-tab')) el.setAttribute('aria-selected', on); if (el.matches('.pw-h-visual')) el.setAttribute('aria-hidden', !on); });
+    });
     /* enlace con #sección (por ejemplo, desde el asistente): se desplaza a la escena una vez montada la página */
     if (location.hash.length > 1) {
       const ir = () => { const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); };
