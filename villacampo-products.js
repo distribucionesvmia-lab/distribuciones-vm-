@@ -5,7 +5,7 @@ window.VILLACAMPO_SECTIONS = [
   "family": "Villa Campo · Verduras al natural",
   "color": "#f1efd2",
   "ink": "#3d4a12",
-  "logo": {"image": "assets/despensa/villacampo-logo.png", "width": 547, "height": 469, "alt": "Villa Campo, Rioja"},
+  "logo": {"image": "assets/despensa/villacampo-logo.png?v=3", "width": 547, "height": 469, "alt": "Villa Campo, Rioja"},
   "eyebrow": "Verduras en lata y tarro",
   "title": "Villa Campo, conservas para hostelería.",
   "note": "«Conservas con sabor a campo y a mar». Formato lata 3 kg / especial hostelería. Imagen de la ficha del producto",
