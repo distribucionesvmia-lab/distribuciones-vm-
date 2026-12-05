@@ -42,7 +42,7 @@ window.ProductWorld.init({
       template: 'destacado', id: 'calvo-mejillones', family: 'Calvo · Mejillones', color: '#c4821b', ink: '#ffffff', dark: true,
       cta: {label:'Ver referencias', href:'#calvo-mejillones-lista'},
       tabs: [
-        {tab:'Escabeche', title:'Mejillones en escabeche', text:'Sabor y disfrute con la receta de toda la vida. Perfectos para quienes disfrutan de los aperitivos con carácter y buscan un momento de puro placer. Su textura delicada y el característico sabor de nuestro escabeche clásico los convierten en una opción perfecta y deliciosa para los amantes de los productos del mar.', framed:true, pack:{image:D+'calvo-dest-mej-lata.png', width:408, height:304, alt:'Lata de mejillones en escabeche Calvo, 8/12 piezas'}, photos:[{image:D+'calvo-dest-mej-slide2.png', width:616, height:747, alt:'Mejillones en escabeche con tostas'}, {image:D+'calvo-dest-mej-slide1.png', width:528, height:691, alt:'Mejillones en escabeche con patatas fritas'}]}
+        {tab:'Escabeche', title:'Mejillones en escabeche', text:'Sabor y disfrute con la receta de toda la vida. Perfectos para quienes disfrutan de los aperitivos con carácter y buscan un momento de puro placer. Su textura delicada y el característico sabor de nuestro escabeche clásico los convierten en una opción perfecta y deliciosa para los amantes de los productos del mar.', framed:true, pack:{image:D+'calvo-dest-mej-lata.png', width:408, height:304, alt:'Lata de mejillones en escabeche Calvo, 8/12 piezas'}, photos:[{image:D+'calvo-dest-mej-slide2.png?v=2', width:585, height:716, alt:'Mejillones en escabeche con tostas'}, {image:D+'calvo-dest-mej-slide1.png', width:499, height:658, alt:'Mejillones en escabeche con patatas fritas'}]}
       ]
     },
     {
