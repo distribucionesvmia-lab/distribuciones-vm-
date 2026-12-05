@@ -37,7 +37,7 @@ window.ProductWorld.init({
       description: 'Latas, packs y expositores de atún, calamares y mejillones, y la ensalada mexicana.',
       groups: [
         {title:"Atún", items:[
-          {name:"Atún claro en aceite", detail:"Lata de 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
+          {name:"Atún claro en aceite", detail:"Lata de 80 g", image:D+"calvo-ali-atun-girasol-lata.png", width:229, height:220},
           {name:"Atún claro en girasol", detail:"Lata de 160 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
           {name:"Atún claro en girasol", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
           {name:"Atún claro en girasol · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
