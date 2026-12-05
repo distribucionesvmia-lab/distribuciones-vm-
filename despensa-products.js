@@ -32,7 +32,7 @@ window.ProductWorld.init({
     },
     {
       template: 'destacado', id: 'calvo-destacado', family: 'Calvo · Atún claro', color: '#00629f', ink: '#ffffff', dark: true,
-      cta: {label:'Ver referencias', href:'#calvo-alimentacion'},
+      cta: {label:'Ver referencias', href:'#calvo-atun'},
       tabs: [
         {tab:'Oliva', color:'#5f6b17', title:'Atún claro en aceite de oliva', text:'Sabor tradicional y calidad excepcional. Nuestros lomos seleccionados y elaborados con aceite de oliva La Española son ideales para quienes valoran los ingredientes de siempre y buscan elevar los momentos cotidianos elaborando ensaladas y platos sabrosos con un toque auténtico. Una elección clásica para tus mejores recetas.', pack:{image:D+'calvo-dest-oliva-pack.png', width:1000, height:481, alt:'Pack de atún claro Calvo en aceite de oliva La Española'}, photos:[{image:D+'calvo-dest-oliva-plato2.jpg', width:640, height:885, alt:'Ensalada de espinacas y aguacate'}, {image:D+'calvo-dest-oliva-plato.jpg', width:640, height:885, alt:'Bol de ensalada con atún claro Calvo'}]},
         {tab:'Girasol', color:'#00629f', title:'Atún claro en aceite de girasol', text:'Versatilidad y sabor que se adapta a ti. Con solomillo de atún claro y textura inigualable, es perfecto para tu día a día. Una opción equilibrada, práctica y siempre deliciosa.', pack:{image:D+'calvo-dest-girasol-pack.png', width:1000, height:477, alt:'Pack de atún claro Calvo en aceite de girasol'}, photos:[{image:D+'calvo-dest-girasol-plato.jpg', width:640, height:885, alt:'Tosta con tomate y atún claro Calvo'}, {image:D+'calvo-dest-girasol-plato2.jpg', width:640, height:885, alt:'Tosta de tomate y atún sobre tabla'}]}
@@ -40,7 +40,7 @@ window.ProductWorld.init({
     },
     {
       template: 'destacado', id: 'calvo-mejillones', family: 'Calvo · Mejillones', color: '#c4821b', ink: '#ffffff', dark: true,
-      cta: {label:'Ver referencias', href:'#calvo-alimentacion'},
+      cta: {label:'Ver referencias', href:'#calvo-mejillones-lista'},
       tabs: [
         {tab:'Escabeche', title:'Mejillones en escabeche', text:'Sabor y disfrute con la receta de toda la vida. Perfectos para quienes disfrutan de los aperitivos con carácter y buscan un momento de puro placer. Su textura delicada y el característico sabor de nuestro escabeche clásico los convierten en una opción perfecta y deliciosa para los amantes de los productos del mar.', framed:true, pack:{image:D+'calvo-dest-mej-lata.png', width:408, height:304, alt:'Lata de mejillones en escabeche Calvo, 8/12 piezas'}, photos:[{image:D+'calvo-dest-mej-slide2.png', width:616, height:747, alt:'Mejillones en escabeche con tostas'}, {image:D+'calvo-dest-mej-slide1.png', width:528, height:691, alt:'Mejillones en escabeche con patatas fritas'}]}
       ]
@@ -51,7 +51,7 @@ window.ProductWorld.init({
       eyebrow: 'Alimentación', title: 'Conservas Calvo para tienda y supermercado.',
       description: 'Latas, packs y expositores de atún, calamares y mejillones, y la ensalada mexicana.',
       groups: [
-        {title:"Atún en girasol", half:true, items:[
+        {title:"Atún en girasol", id:"calvo-atun", half:true, items:[
           {name:"Atún claro en aceite", detail:"Lata de 80 g", image:D+"calvo-ali-atun-girasol-lata.png", width:229, height:220},
           {name:"Atún claro en girasol", detail:"Lata de 160 g", image:D+"calvo-ali-atun-girasol-160.png", width:400, height:440},
           {name:"Atún claro en girasol", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
@@ -72,7 +72,7 @@ window.ProductWorld.init({
           {name:"Calamares en tinta", detail:"Lata de 115 g", image:D+"calvo-ali-calamares-tinta.png", width:520, height:395},
           {name:"Calamares en tinta", detail:"Pack de 3 × 80 g", image:D+"calvo-ali-calamares-tinta-pack.png", width:520, height:218}
         ]},
-        {title:"Mejillones", items:[
+        {title:"Mejillones", id:"calvo-mejillones-lista", items:[
           {name:"Mejillones en escabeche 8/12", detail:"Lata de 115 g", image:D+"calvo-ali-mejillones-8-12.png", width:520, height:394},
           {name:"Mejillones gigantes 6/8", detail:"Lata", image:D+"calvo-ali-mejillones-8-12.png", width:520, height:394},
           {name:"Mejillones en escabeche 13/18", detail:"Pack de 2 latas", image:D+"calvo-ali-mejillones-13-18.png", width:520, height:394},
