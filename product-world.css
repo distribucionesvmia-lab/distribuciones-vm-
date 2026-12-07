@@ -620,3 +620,7 @@ a.pw-e-sug:hover{transform:translateY(-2px)}
 .pw-h-visual.is-framed .pw-h-photo-1{width:48%;right:-4%;top:-2%}
 .pw-h-visual.is-framed .pw-h-pack{width:64%;left:-4%;bottom:6%}
 .pw-l-fam{scroll-margin-top:calc(110px + var(--nb,0px))}
+/* logos redondos (Villa Campo): más bajos para que no choquen con la línea del rótulo en pantallas de poca altura */
+.pw-e-logo[src*="villacampo"]{width:auto;height:clamp(64px,11vh,104px);margin:10px 0 10px;position:relative;z-index:2}
+.pw-e .pw-scene-label{position:relative;z-index:1}
+@media(max-width:760px){.pw-e-logo[src*="villacampo"]{width:auto;height:76px}}
