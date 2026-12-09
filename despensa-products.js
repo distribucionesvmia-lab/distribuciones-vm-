@@ -183,12 +183,13 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'basicos-cocina', family: 'Básicos de cocina', color: '#f7e6d3', ink: '#7a1d10',
       eyebrow: 'Tomate, arroz, azúcar, harina y vino', title: 'Los básicos de tu cocina.',
-      note: 'Tomate frito y triturado Orlando, arroz Sos, azúcar de la Azucarera, maicena, harina Gallo y vino Don Simón en brik: lo de todos los días, en formato de hostelería. Imágenes pendientes de las marcas.',
+      note: 'Tomate frito y triturado Orlando, arroz Sos y Brillante, azúcar de la Azucarera, maicena, harina Gallo y vino Don Simón en brik: lo de todos los días, en formato de hostelería. Imágenes pendientes de las marcas.',
       variants: [
         {name:'Tomate frito Orlando · brik de 2,1 L', description:'Tomate frito Orlando en brik de 2,1 litros.'},
         {name:'Tomate triturado Orlando · brik de 2,1 L', description:'Tomate triturado Orlando en brik de 2,1 litros.'},
         {name:'Tomate frito Orlando · lata de 4,1 kg', description:'Tomate frito Orlando en lata de 4,1 kilos.'},
-        {name:'Arroz Sos', description:'Arroz de la marca Sos.'},
+        {name:'Arroz Sos', description:'Arroz de la marca Sos, en paquete.', image:D+'arroz-sos-1kg.jpg', width:419, height:760, alt:'Paquete de arroz Sos'},
+        {name:'Arroz Brillante · 1 kg', description:'Arroz largo parboiled Brillante, categoría I, en caja de 1 kilo.', image:D+'arroz-brillante-1kg.jpg', width:588, height:760, alt:'Caja de 1 kg de arroz Brillante'},
         {name:'Azúcar Azucarera · 1 kg', description:'Azúcar blanco de La Azucarera, en formato de 1 kilo.'},
         {name:'Maicena', description:'Maicena, para espesar salsas, cremas y postres.'},
         {name:'Harina Gallo · 1 kg', description:'Harina Gallo en formato de 1 kilo.'},
