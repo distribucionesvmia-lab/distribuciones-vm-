@@ -107,13 +107,15 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'pasta-el-pavo', family: 'Pasta El Pavo', color: '#f6e3b4', ink: '#6b1a12',
       eyebrow: 'Pasta para hostelería', title: 'Pasta El Pavo, en formato de cocina.',
-      note: 'Pasta El Pavo en bolsa de 5 kg, caja de 6 kg, formato de 1 kg y vegetal en 3 kg. Imágenes pendientes de la marca.',
+      note: 'Pasta El Pavo en bolsa de 5 kg, espagueti en caja de 6 kg (bolsas de 1 kg) y vegetal en sacos de 3 kg. Imágenes pendientes de la marca.',
       variants: [
+        {name:'Macarrón · bolsa de 5 kg', description:'Pasta El Pavo, macarrón, bolsa de 5 kilos.'},
         {name:'Garbanzo · bolsa de 5 kg', description:'Pasta El Pavo, garbanzo, bolsa de 5 kilos.'},
         {name:'Fideo · bolsa de 5 kg', description:'Pasta El Pavo, fideo, bolsa de 5 kilos.'},
-        {name:'Espagueti · caja de 6 kg', description:'Pasta El Pavo, espagueti, caja de 6 kilos (formato de 1 kg).'},
-        {name:'Espagueti · formato de 1 kg', description:'Pasta El Pavo, espagueti, paquete de 1 kilo.'},
-        {name:'Vegetal · 3 kg', description:'Pasta El Pavo, vegetal, formato de 3 kilos.'}
+        {name:'Espagueti · caja de 6 kg', description:'Pasta El Pavo, espagueti: caja de 6 kilos con 6 bolsas de 1 kilo cada una.'},
+        {name:'Vegetal espirales · saco de 3 kg', description:'Pasta vegetal El Pavo, espirales, saco de 3 kilos.'},
+        {name:'Vegetal macarrón · saco de 3 kg', description:'Pasta vegetal El Pavo, macarrón, saco de 3 kilos.'},
+        {name:'Vegetal pajaritas · saco de 3 kg', description:'Pasta vegetal El Pavo, pajaritas, saco de 3 kilos.'}
       ]
     },
     {
