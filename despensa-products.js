@@ -117,13 +117,24 @@ window.ProductWorld.init({
     },
     ...(window.HELIOS_SECTIONS || []),
     {
-      template: 'lineup', id: 'don-simon', family: 'Don Simón', color: '#fff1d6', ink: '#7a3a00',
-      eyebrow: 'Caldos y zumos en brik', title: 'Don Simón. Caldos y zumos.',
-      note: 'Caldos en brik y zumos de naranja, piña y melocotón, en formato de litro y en formato pequeño. Imágenes pendientes de la marca.',
+      template: 'range', id: 'don-simon', family: 'Don Simón', color: '#f0e2c8', ink: '#6e1325',
+      logo: {image:D+'don-simon-logo.png', width:492, height:260, alt:'Don Simón'},
+      eyebrow: 'Caldos naturales', title: 'Caldos Don Simón.',
+      description: 'Caldos 100 % naturales, con verduras frescas y aceite de oliva virgen extra, sin colorantes ni conservantes. En brik de 1 litro: se toman calientes, o sirven de base para pasta, arroces y guisos.',
+      products: [
+        {name:'Caldo de pollo', description:'Caldo natural de pollo con verduras, en brik de 1 litro.', image:D+'don-simon-caldo-pollo.png', width:285, height:900, alt:'Brik de caldo de pollo Don Simón de 1 litro'},
+        {name:'Caldo de cocido', description:'Caldo natural de cocido con verduras, en brik de 1 litro.', image:D+'don-simon-caldo-cocido.png', width:283, height:900, alt:'Brik de caldo de cocido Don Simón de 1 litro'},
+        {name:'Caldo para paella y fideuá', description:'Caldo natural para paella o fideuá, en brik de 1 litro.', image:D+'don-simon-caldo-paella.png', width:287, height:900, alt:'Brik de caldo para paella y fideuá Don Simón de 1 litro'},
+        {name:'Caldo de pescado y marisco', description:'Caldo natural de pescado con verduras, en brik de 1 litro.', image:D+'don-simon-caldo-pescado.png', width:285, height:900, alt:'Brik de caldo de pescado y marisco Don Simón de 1 litro'}
+      ]
+    },
+    {
+      template: 'lineup', id: 'don-simon-zumos', family: 'Don Simón · Zumos', color: '#ffe9bd', ink: '#7a3a00',
+      eyebrow: 'Zumos de naranja, piña y melocotón', title: 'Zumos Don Simón.',
+      note: 'Zumo exprimido de naranja, con y sin pulpa, zumos de concentrado en formato de litro, y zumos pequeños de piña y de melocotón. Imágenes pendientes de la marca.',
       variants: [
-        {name:'Caldos · brik', description:'Caldos Don Simón en brik, listos para cocinar.'},
-        {name:'Zumo exprimido de naranja con pulpa · brik de 1 L', description:'Zumo de naranja exprimido, con pulpa.'},
-        {name:'Zumo exprimido de naranja sin pulpa · brik de 1 L', description:'Zumo de naranja exprimido, sin pulpa.'},
+        {name:'Zumo exprimido de naranja con pulpa · 1 L', description:'Zumo de naranja 100 % exprimido, con pulpa.', image:D+'don-simon-naranja-pulpa.png', width:300, height:900, alt:'Zumo exprimido de naranja con pulpa Don Simón'},
+        {name:'Zumo exprimido de naranja sin pulpa · 1 L', description:'Zumo de naranja 100 % exprimido, sin pulpa.'},
         {name:'Zumo concentrado de naranja · 1 L', description:'Zumo de naranja, de concentrado, en formato de 1 litro.'},
         {name:'Zumo concentrado de piña · 1 L', description:'Zumo de piña, de concentrado, en formato de 1 litro.'},
         {name:'Zumo concentrado de melocotón · 1 L', description:'Zumo de melocotón, de concentrado, en formato de 1 litro.'},
