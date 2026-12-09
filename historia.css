@@ -168,3 +168,8 @@
  .hi-cartel{min-width:140px;padding:8px 14px 10px}
  .hi-cartel b{font-size:.92rem}
 }
+
+/* foto única y pequeña dentro de la tarjeta (nave 2001) */
+.hi-gal.hi-foto{position:relative;display:block;aspect-ratio:16/9;max-width:230px;margin:12px 0 0;padding:0;overflow:hidden;border-radius:10px;background:transparent}
+.hi-gal.hi-foto figure{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;flex:none;margin:0;opacity:1;background:transparent}
+.hi-gal.hi-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;padding:0}
