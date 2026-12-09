@@ -109,11 +109,18 @@ window.ProductWorld.init({
     ...(window.HELIOS_SECTIONS || []),
     ...(window.VILLACAMPO_SECTIONS || []),
     {
-      template: 'hero', family: 'Prima', color: '#cf0122', ink: '#ffffff', dark: true,
+      template: 'hero', family: 'Prima', id: 'prima-hosteleria', color: '#cf0122', ink: '#ffffff', dark: true,
       eyebrow: 'Salsas Prima', title: 'Salseo del bueno.',
       description: 'Una amplia variedad de deliciosas salsas elaboradas de forma responsable con tu salud, con ingredientes de aquí y la experiencia de más de 40 años a tu lado, acompañando tus platos y trabajando para mejorar cada día. Formatos Prima pensados para hostelería, con el sabor de siempre y tomate 100 % origen España.',
-      bodegon: {image:'assets/despensa/prima/prima-bodegon-hosteleria.png', width:1055, height:406, alt:'Formatos de hostelería de Prima: salsa brava y kétchup de 1,8 kg en botella, y cubos de alioli, cheddar y mayonesa de 1,8, 2,9 y 4,4 kg'},
-      bottom: '05 — Gama de salsas',
+      bottom: 'Cubos, garrafas y botellas de 1,8 kg',
+      logo: {image:D+'prima-logo.png', width:430, height:280, alt:'Prima'},
+      product: {name:'Formatos de hostelería Prima', image:'assets/despensa/prima/prima-bodegon-hosteleria.png', width:1055, height:406, wide:true, alt:'Formatos de hostelería de Prima: salsa brava y kétchup de 1,8 kg en botella, y cubos de alioli, cheddar y mayonesa de 1,8, 2,9 y 4,4 kg'}
+    },
+    {
+      template: 'hero', family: 'Prima · Botes', id: 'prima-botes-400', color: '#cf0122', ink: '#ffffff', dark: true,
+      eyebrow: 'Salsas Prima · bote de 400 g', title: 'Salseo del bueno.',
+      description: 'Las salsas de siempre en bote de 400 g: kétchup, mayonesa, mostaza, salsa brava, alioli, barbacoa y la gama Cero. Tomate 100 % origen España.',
+      bottom: 'Gama de salsas en bote',
       logo: {image:D+'prima-logo.png', width:430, height:280, alt:'Prima'},
       product: {name:'Gama de salsas Prima', image:D+'prima-gama.png', width:1640, height:517, wide:true, alt:'Gama de salsas Prima: mayonesas, kétchup, mostazas y otras salsas'}
     },
@@ -170,7 +177,7 @@ window.ProductWorld.init({
       video: {src:'assets/video/luengo-nuestra-casa-es-tu-casa.mp4', poster:'assets/video/luengo-poster.png', title:'Legumbres Luengo. Nuestra casa es tu casa', author:'Legumbres Luengo'}
     },
     {
-      template: 'lineup', family: 'Luengo', color: '#f3ead7', ink: '#4a3416',
+      template: 'lineup', family: 'Luengo', id: 'luengo-hosteleria', color: '#f3ead7', ink: '#4a3416',
       eyebrow: 'Legumbres secas y cocidas', title: 'Luengo. «Cuando son Luengo, tú lo sabes.»',
       note: 'Más de cien años de legumbres: alubia, garbanzo y lenteja, en saco, frasco y lata de hostelería. Sabor, calidad y textura que se reconocen en el plato. Imagen de la ficha del producto · puede diferir del formato',
       variants: [
@@ -179,13 +186,20 @@ window.ProductWorld.init({
         {name:'Garbanzo pedrosillano · 5 kg', description:'Garbanzo pedrosillano seco en formato de 5 kg.', image:D+'luengo-garbanzo-pedrosillano-5kg.png', width:233, height:400, alt:'Saco de garbanzo pedrosillano Luengo de 5 kg'},
         {name:'Lenteja castellana · 5 kg', description:'Lenteja castellana seca, de grano grande, en formato de 5 kg.', image:'assets/despensa/extra/luengo_lenteja-castellana-5kg.png', width:720, height:720, alt:'Luengo Lenteja castellana 5 kg'},
         {name:'Lenteja pardina · 5 kg', description:'Lenteja pardina seca, de grano pequeño y piel fina, en formato de 5 kg.', image:D+'luengo-lenteja-pardina-5kg.png', width:264, height:510, alt:'Lentejas pardina Luengo'},
+        {name:'Alubia blanca cocida · lata de 3 kg', description:'Alubias blancas cocidas en formato de hostelería.', image:'assets/despensa/extra/luengo_alubia-blanca-cocida-lata-3kg.png', width:720, height:720, alt:'Luengo Alubia blanca cocida lata 3 kg'},
+        {name:'Garbanzos cocidos · lata de 3 kg', description:'Garbanzos cocidos en formato de hostelería.', image:'assets/despensa/extra/luengo_garbanzos-cocidos-lata-3kg.png', width:719, height:719, alt:'Luengo Garbanzos cocidos lata 3 kg'}
+      ]
+    },
+    {
+      template: 'lineup', family: 'Luengo · Frascos', id: 'luengo-frascos', color: '#f3ead7', ink: '#4a3416',
+      eyebrow: 'Legumbres cocidas', title: 'Luengo, listas para la mesa.',
+      note: 'Alubia, garbanzo y lenteja cocidas en frasco de cristal de 570 g: abrir, calentar y servir. Imagen de la ficha del producto · puede diferir del formato',
+      variants: [
         {name:'Alubia blanca cocida · frasco de 570 g', description:'Alubias blancas cocidas en conserva, listas para consumir.', image:D+'luengo-alubia-blanca-cocida-570g.png', width:640, height:1144, alt:'Frasco de alubia blanca cocida Luengo'},
         {name:'Alubia de granja cocida · frasco de 570 g', description:'Alubias de granja cocidas en conserva.', image:D+'luengo-alubia-granja-cocida-570g.png', width:640, height:1253, alt:'Luengo Alubia de granja cocida frasco 570 g'},
         {name:'Alubia roja cocida · frasco de 570 g', description:'Alubias rojas cocidas en conserva.', image:D+'luengo-alubia-roja-cocida-570g.png', width:640, height:1155, alt:'Luengo Alubia roja cocida frasco 570 g'},
         {name:'Garbanzos cocidos · frasco de 570 g', description:'Garbanzos cocidos en conserva, listos para añadir a guisos o ensaladas.', image:D+'luengo-garbanzo-cocido-570g.png', width:640, height:1153, alt:'Frasco de garbanzos cocidos Luengo'},
-        {name:'Lentejas cocidas · frasco de 570 g', description:'Lentejas cocidas en conserva, listas para consumir.', image:D+'luengo-lentejas-cocidas-570g.png', width:640, height:1159, alt:'Luengo Lentejas cocidas frasco 570 g'},
-        {name:'Alubia blanca cocida · lata de 3 kg', description:'Alubias blancas cocidas en formato de hostelería.', image:'assets/despensa/extra/luengo_alubia-blanca-cocida-lata-3kg.png', width:720, height:720, alt:'Luengo Alubia blanca cocida lata 3 kg'},
-        {name:'Garbanzos cocidos · lata de 3 kg', description:'Garbanzos cocidos en formato de hostelería.', image:'assets/despensa/extra/luengo_garbanzos-cocidos-lata-3kg.png', width:719, height:719, alt:'Luengo Garbanzos cocidos lata 3 kg'}
+        {name:'Lentejas cocidas · frasco de 570 g', description:'Lentejas cocidas en conserva, listas para consumir.', image:D+'luengo-lentejas-cocidas-570g.png', width:640, height:1159, alt:'Luengo Lentejas cocidas frasco 570 g'}
       ]
     },
     {
