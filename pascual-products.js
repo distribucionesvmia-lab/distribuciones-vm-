@@ -168,12 +168,13 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'vivesoy-bebidas', family: 'Vivesoy Bebidas', color: '#e9eacb', ink: '#214b32',
       eyebrow: 'Bebidas vegetales · alimentación', title: 'Vivesoy. Bebidas vegetales.',
-      note: 'Bebida de soja, avena y almendra Vivesoy, también en formato de 200 ml. Imágenes pendientes de la marca.',
+      note: 'Bebida de soja, avena y almendra Vivesoy, también en formato de 200 ml.',
       variants: [
         {name:'Bebida de soja original · Vivesoy', description:'Bebida de soja Vivesoy, sabor original.'},
         {name:'Bebida de soja sin azúcar · Vivesoy', description:'Bebida de soja Vivesoy sin azúcares añadidos.'},
-        {name:'Bebida de avena · Vivesoy', description:'Bebida de avena Vivesoy.'},
-        {name:'Bebida de almendra · Vivesoy', description:'Bebida de almendra Vivesoy.'},
+        {name:'Bebida de avena sin azúcar · 1 L', description:'Bebida de avena Vivesoy sin azúcar, 100 % cultivo local, en brik de 1 litro.', image:'assets/pascual/vivesoy-avena-sin-azucar-1l.png', width:263, height:760, alt:'Brik de 1 litro de bebida de avena sin azúcar Vivesoy'},
+        {name:'Bebida de almendra original · 1 L', description:'Bebida de almendras Vivesoy original, 100 % cultivo local, en brik de 1 litro.', image:'assets/pascual/vivesoy-almendra-original-1l.png', width:261, height:760, alt:'Brik de 1 litro de bebida de almendras original Vivesoy'},
+        {name:'Bebida de almendra sin azúcar · 1 L', description:'Bebida de almendras Vivesoy sin azúcar, 100 % cultivo local, en brik de 1 litro.', image:'assets/pascual/vivesoy-almendra-sin-azucar-1l.png', width:257, height:760, alt:'Brik de 1 litro de bebida de almendras sin azúcar Vivesoy'},
         {name:'Bebida de soja original · 200 ml', description:'Bebida de soja Vivesoy original en formato individual de 200 ml.', image:'assets/despensa/vivesoy-soja-superior-pack3.png', width:300, height:264, alt:'Pack de 3 briks pequeños de bebida de soja Vivesoy'}
       ]
     },
