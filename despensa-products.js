@@ -192,7 +192,8 @@ window.ProductWorld.init({
         {name:'Azúcar Azucarera · 1 kg', description:'Azúcar blanco de La Azucarera, en formato de 1 kilo.'},
         {name:'Maicena', description:'Maicena, para espesar salsas, cremas y postres.'},
         {name:'Harina Gallo · 1 kg', description:'Harina Gallo en formato de 1 kilo.'},
-        {name:'Vino Don Simón · brik', description:'Vino Don Simón en brik.'}
+        {name:'Vino blanco Don Simón · brik de 1 L', description:'Vino blanco Don Simón en brik de 1 litro.', image:D+'don-simon-vino-blanco-1l.png', width:379, height:760, alt:'Brik de 1 litro de vino blanco Don Simón'},
+        {name:'Vino tinto Don Simón · brik de 1 L', description:'Vino tinto Don Simón en brik de 1 litro.', image:D+'don-simon-vino-tinto-1l.png', width:380, height:760, alt:'Brik de 1 litro de vino tinto Don Simón'}
       ]
     },
     {
