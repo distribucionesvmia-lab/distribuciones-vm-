@@ -143,6 +143,8 @@
     });
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
     const mobile = window.matchMedia('(max-width: 760px)');
+    /* tablet táctil: sin escenas fijadas; scroll nativo y todas las variedades visibles */
+    const tablet = window.matchMedia('(hover: none) and (pointer: coarse) and (max-width: 1400px)');
     /* tarjeta lateral con ventajas: la ventaja activa depende de lo que se ha recorrido de la sección (en pantallas estrechas o con «reducir animaciones» se ven todas seguidas) */
     (function setupSide() {
       const sides = [...mount.querySelectorAll('.pw-c-side')];
@@ -239,7 +241,7 @@
         const eList = scene.querySelector('.pw-e-list'); if (eList) eList.scrollTop = 0;
         if (scene.classList.contains('pw-d')) scene.style.setProperty('--scene',scene.querySelector('.pw-d-frame')?.style.getPropertyValue('--frame-color') || '');
       });
-      const staticMode = reduce.matches || mobile.matches || !window.gsap || !window.ScrollTrigger;
+      const staticMode = reduce.matches || mobile.matches || tablet.matches || !window.gsap || !window.ScrollTrigger;
       document.body.classList.toggle('pw-static', staticMode && !mobile.matches);
       if (mobile.matches && !reduce.matches && 'IntersectionObserver' in window) setupMobile();
       if (staticMode) return;
@@ -283,6 +285,7 @@
     reset();
     reduce.addEventListener('change',reset);
     mobile.addEventListener('change',reset);
+    tablet.addEventListener('change',reset);
     window.addEventListener('load',()=>window.ScrollTrigger?.refresh(),{once:true});
   }
 

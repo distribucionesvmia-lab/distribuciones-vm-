@@ -667,3 +667,28 @@ html[data-despensa]{scroll-behavior:auto}
  html[data-despensa] .pw-a{height:190vh}
 }
 @media(prefers-reduced-motion:reduce){html[data-despensa] .pw-e,html[data-despensa] .pw-e.is-scroll,html[data-despensa] .pw-b,html[data-despensa] .pw-a{height:auto}}
+/* Tablet táctil (modo estático): mismas reglas que movimiento reducido */
+body.pw-static .pw-a{height:auto}
+body.pw-static .pw-a .pw-sticky{position:relative;top:auto;height:auto}
+body.pw-static .pw-d-frame{background:var(--frame-color)}
+body.pw-static .pw-b{height:auto}
+body.pw-static .pw-e{height:auto}
+body.pw-static .pw-e .pw-sticky{position:relative;top:auto;height:auto}
+body.pw-static .pw-e-grid{height:auto}
+body.pw-static .pw-e-art{min-height:420px}
+body.pw-static .pw-e-image,body.pw-static .pw-e-disc{transform:none}
+body.pw-static .pw-e-list li{opacity:1}
+body.pw-static .pw-e-list small{max-height:none;opacity:1;margin-top:4px}
+body.pw-static .pw-e-art:has(.pw-e-multi){display:none}
+body.pw-static .pw-e-list li:has(.pw-e-thumb){grid-template-columns:2.6rem 1fr 72px;column-gap:10px}
+body.pw-static .pw-e-thumb{display:block;grid-column:3;grid-row:1 / span 2;width:72px;height:72px;object-fit:contain;mix-blend-mode:multiply}
+body.pw-static .pw-e.is-scroll{height:auto}
+body.pw-static .pw-e.is-scroll .pw-e-list{max-height:none;overflow:visible;-webkit-mask-image:none;mask-image:none}
+body.pw-static .pw-a-orbit,body.pw-static .pw-a-orbit li img{animation:none}
+body.pw-static html[data-despensa] .pw-e,body.pw-static html[data-despensa] .pw-e.is-scroll,body.pw-static html[data-despensa] .pw-b,html[data-despensa] body.pw-static .pw-e,html[data-despensa] body.pw-static .pw-e.is-scroll,html[data-despensa] body.pw-static .pw-b,html[data-despensa] body.pw-static .pw-a{height:auto}
+body.pw-static .pw-c-side-frames{gap:22px}body.pw-static .pw-c-side-frame{grid-area:auto;opacity:1;visibility:visible;transform:none}body.pw-static .pw-c-side-rail{display:none}
+/* Tablet (modo estático): las listas con fotos ocupan todo el ancho, con miniaturas más grandes */
+body.pw-static .pw-e-grid:has(.pw-e-multi){display:block}
+body.pw-static .pw-e-grid:has(.pw-e-multi) .pw-e-head{margin-bottom:18px}
+body.pw-static .pw-e-list li:has(.pw-e-thumb){grid-template-columns:2.6rem 1fr 120px;min-height:120px;align-items:center}
+body.pw-static .pw-e-thumb{width:120px;height:120px}
