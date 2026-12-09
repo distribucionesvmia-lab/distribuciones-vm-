@@ -701,3 +701,6 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 @media(max-width:999px){.pw-a.is-wide .pw-a-product[src*="yogures-bodegon-hosteleria-2"]{width:100%;max-height:none;right:0}}
 
 .pw-e-fondo.is-current{opacity:.62}
+/* Batidos de vidrio: botellas algo más grandes y fondo de salpicadura más intenso */
+@media(min-width:761px){#batidos-vidrio .pw-e-multi{max-height:min(84%,calc(100svh - 66px - 215px));max-width:min(40vw,560px)}}
+#batidos-vidrio .pw-e-fondo.is-current{opacity:.72}
