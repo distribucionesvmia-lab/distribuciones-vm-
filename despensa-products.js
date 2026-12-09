@@ -2,7 +2,7 @@
 const D = 'assets/despensa/';
 window.ProductWorld.init({
   mount: '#familias',
-  order: ['Carbonell','Gallina Blanca','Helios','Calvo','Don Simón','Villa Campo','Luengo','Prima','Borges','Carmencita','La Ballena'],
+  order: ['Carbonell','Gallina Blanca','Helios','Calvo','Don Simón','Villa Campo','Luengo','Prima','Básicos de cocina','Borges','Carmencita','La Ballena'],
   sections: [
     {
       template: 'editorial', id: 'calvo-alimentacion-recetas', gridId: 'calvo-recetas', family: 'Calvo', color: '#fbf6e8', ink: '#1f5a3a', columns: 3,
@@ -159,6 +159,21 @@ window.ProductWorld.init({
         {name:'Kétchup Prima · bolsita monodosis', description:'Kétchup Prima en bolsita individual.'},
         {name:'Mayonesa Prima · bolsita monodosis', description:'Mayonesa Prima en bolsita individual.'},
         {name:'Mostaza Prima · bolsita monodosis', description:'Mostaza Prima en bolsita individual.'}
+      ]
+    },
+    {
+      template: 'lineup', id: 'basicos-cocina', family: 'Básicos de cocina', color: '#f7e6d3', ink: '#7a1d10',
+      eyebrow: 'Tomate, arroz, azúcar, harina y vino', title: 'Los básicos de tu cocina.',
+      note: 'Tomate frito y triturado Orlando, arroz Sos, azúcar de la Azucarera, maicena, harina Gallo y vino Don Simón en brik: lo de todos los días, en formato de hostelería. Imágenes pendientes de las marcas.',
+      variants: [
+        {name:'Tomate frito Orlando · brik de 2 L', description:'Tomate frito Orlando en brik de 2 litros.'},
+        {name:'Tomate triturado Orlando · brik de 2 L', description:'Tomate triturado Orlando en brik de 2 litros.'},
+        {name:'Tomate frito Orlando · lata de 4,1 kg', description:'Tomate frito Orlando en lata de 4,1 kilos.'},
+        {name:'Arroz Sos', description:'Arroz de la marca Sos.'},
+        {name:'Azúcar Azucarera · 1 kg', description:'Azúcar blanco de La Azucarera, en formato de 1 kilo.'},
+        {name:'Maicena', description:'Maicena, para espesar salsas, cremas y postres.'},
+        {name:'Harina Gallo · 1 kg', description:'Harina Gallo en formato de 1 kilo.'},
+        {name:'Vino Don Simón · brik', description:'Vino Don Simón en brik.'}
       ]
     },
     {
