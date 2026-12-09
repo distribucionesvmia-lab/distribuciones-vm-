@@ -23,8 +23,8 @@
     try { fetch(url, { method: 'POST', body: cuerpo, keepalive: true, mode: 'no-cors' }); } catch (e) { /* no pasa nada */ }
   }
 
-  /* solo se cuenta si el visitante ha aceptado en el aviso de cookies (cookies.js) */
-  function aceptado() { return !!(window.DVM_COOKIES && window.DVM_COOKIES.estado() === 'si'); }
+  /* se cuenta toda visita (anónima, sin cookies); solo se omite si el navegador pide no ser rastreado */
+  function aceptado() { return true; }
   var origen = (q.get('o') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30);
   var viene = '';
   try { viene = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) { viene = ''; }

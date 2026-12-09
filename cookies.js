@@ -38,7 +38,7 @@
     caja.setAttribute('aria-label', 'Aviso de cookies');
     caja.innerHTML =
       '<p class="dvm-cookies-t"><b>Cookies y estadísticas</b></p>' +
-      '<p>Esta web no usa cookies de publicidad ni de seguimiento. Con tu permiso, contamos las visitas con un contador propio, anónimo y sin cookies, para mejorar la web. Puedes cambiarlo cuando quieras en «Cookies», al final de la página. <a href="privacidad.html">Más información</a></p>' +
+      '<p>Esta web no usa cookies de publicidad ni de seguimiento. Contamos las visitas con un contador propio, anónimo y sin cookies, para mejorar la web. Puedes cambiarlo cuando quieras en «Cookies», al final de la página. <a href="privacidad.html">Más información</a></p>' +
       '<div class="dvm-cookies-b"><button type="button" data-c="no">Rechazar</button><button type="button" data-c="si">Aceptar</button></div>';
     caja.addEventListener('click', function (e) {
       var b = e.target.closest && e.target.closest('button[data-c]');
