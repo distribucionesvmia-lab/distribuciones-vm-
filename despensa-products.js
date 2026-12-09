@@ -2,7 +2,7 @@
 const D = 'assets/despensa/';
 window.ProductWorld.init({
   mount: '#familias',
-  order: ['Carbonell','Gallina Blanca','Helios','Calvo','Villa Campo','Luengo','Prima','Borges','Carmencita','La Ballena'],
+  order: ['Carbonell','Gallina Blanca','Helios','Calvo','Don Simón','Villa Campo','Luengo','Prima','Borges','Carmencita','La Ballena'],
   sections: [
     {
       template: 'editorial', id: 'calvo-alimentacion-recetas', gridId: 'calvo-recetas', family: 'Calvo', color: '#fbf6e8', ink: '#1f5a3a', columns: 3,
@@ -116,6 +116,21 @@ window.ProductWorld.init({
       ]
     },
     ...(window.HELIOS_SECTIONS || []),
+    {
+      template: 'lineup', id: 'don-simon', family: 'Don Simón', color: '#fff1d6', ink: '#7a3a00',
+      eyebrow: 'Caldos y zumos en brik', title: 'Don Simón. Caldos y zumos.',
+      note: 'Caldos en brik y zumos de naranja, piña y melocotón, en formato de litro y en formato pequeño. Imágenes pendientes de la marca.',
+      variants: [
+        {name:'Caldos · brik', description:'Caldos Don Simón en brik, listos para cocinar.'},
+        {name:'Zumo exprimido de naranja con pulpa · brik de 1 L', description:'Zumo de naranja exprimido, con pulpa.'},
+        {name:'Zumo exprimido de naranja sin pulpa · brik de 1 L', description:'Zumo de naranja exprimido, sin pulpa.'},
+        {name:'Zumo concentrado de naranja · 1 L', description:'Zumo de naranja, de concentrado, en formato de 1 litro.'},
+        {name:'Zumo concentrado de piña · 1 L', description:'Zumo de piña, de concentrado, en formato de 1 litro.'},
+        {name:'Zumo concentrado de melocotón · 1 L', description:'Zumo de melocotón, de concentrado, en formato de 1 litro.'},
+        {name:'Zumo de piña · formato pequeño', description:'Zumo de piña en brik pequeño.'},
+        {name:'Zumo de melocotón · formato pequeño', description:'Zumo de melocotón en brik pequeño.'}
+      ]
+    },
     ...(window.VILLACAMPO_SECTIONS || []),
     {
       template: 'hero', family: 'Prima', id: 'prima-hosteleria', color: '#cf0122', ink: '#ffffff', dark: true,
