@@ -187,7 +187,7 @@ window.ProductWorld.init({
       variants: [
         {name:'Tomate frito Orlando · brik de 2,1 L', description:'Tomate frito Orlando en brik de 2,1 litros.', image:D+'orlando-tomate-frito-brik.jpg', width:372, height:760, alt:'Brik de tomate frito Orlando'},
         {name:'Tomate triturado Orlando · brik de 2,1 L', description:'Tomate triturado Orlando en brik de 2,1 litros.', image:D+'orlando-tomate-triturado-brik.jpg', width:361, height:700, alt:'Brik de tomate natural triturado extra Orlando, solución hostelería'},
-        {name:'Tomate frito Orlando · lata de 4,1 kg', description:'Tomate frito Orlando en lata de 4,1 kilos.'},
+        {name:'Tomate frito Orlando · lata de 4,1 kg', description:'Tomate frito Orlando en lata de 4,1 kilos.', image:D+'orlando-tomate-frito-lata.jpg', width:361, height:600, alt:'Lata de tomate frito Orlando'},
         {name:'Arroz Sos', description:'Arroz de la marca Sos, en paquete.', image:D+'arroz-sos-1kg.jpg', width:419, height:760, alt:'Paquete de arroz Sos'},
         {name:'Arroz Brillante · 1 kg', description:'Arroz largo parboiled Brillante, categoría I, en caja de 1 kilo.', image:D+'arroz-brillante-1kg.jpg', width:588, height:760, alt:'Caja de 1 kg de arroz Brillante'},
         {name:'Azúcar Azucarera · 1 kg', description:'Azúcar blanco de La Azucarera, en formato de 1 kilo.', image:D+'azucar-azucarera-1kg.jpg', width:496, height:760, alt:'Paquete de azúcar blanco Azucarera de 1 kg'},
