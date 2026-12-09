@@ -2,7 +2,7 @@
 const D = 'assets/despensa/';
 window.ProductWorld.init({
   mount: '#familias',
-  order: ['Carbonell','Gallina Blanca','Helios','Calvo','Don Simón','Villa Campo','Luengo','Prima','Básicos de cocina','Borges','Carmencita','La Ballena'],
+  order: ['Carbonell','Gallina Blanca','Helios','Calvo','Don Simón','Villa Campo','Luengo','Prima','Básicos de cocina','Pasta Gallo','Cervezas y refrescos','Borges','Carmencita','La Ballena'],
   sections: [
     {
       template: 'editorial', id: 'calvo-alimentacion-recetas', gridId: 'calvo-recetas', family: 'Calvo', color: '#fbf6e8', ink: '#1f5a3a', columns: 3,
@@ -174,6 +174,30 @@ window.ProductWorld.init({
         {name:'Maicena', description:'Maicena, para espesar salsas, cremas y postres.'},
         {name:'Harina Gallo · 1 kg', description:'Harina Gallo en formato de 1 kilo.'},
         {name:'Vino Don Simón · brik', description:'Vino Don Simón en brik.'}
+      ]
+    },
+    {
+      template: 'lineup', id: 'pasta-gallo', family: 'Pasta Gallo', color: '#fbe9a8', ink: '#7a1d10',
+      eyebrow: 'Paquete de 500 g', title: 'Pasta Gallo, de toda la vida.',
+      note: 'Pasta Gallo en paquete de 500 g, en seis formatos para cada plato. Imágenes pendientes de la marca.',
+      variants: [
+        {name:'Pluma · 500 g', description:'Pasta Gallo, pluma, paquete de 500 g.'},
+        {name:'Espagueti · 500 g', description:'Pasta Gallo, espagueti, paquete de 500 g.'},
+        {name:'Tallarín · 500 g', description:'Pasta Gallo, tallarín, paquete de 500 g.'},
+        {name:'Vegetal · 500 g', description:'Pasta Gallo, pasta vegetal, paquete de 500 g.'},
+        {name:'Tiburón · 500 g', description:'Pasta Gallo, tiburón, paquete de 500 g.'},
+        {name:'Fideo · 500 g', description:'Pasta Gallo, fideo, paquete de 500 g.'}
+      ]
+    },
+    {
+      template: 'lineup', id: 'cerveza-refrescos', family: 'Cervezas y refrescos', color: '#e4eef5', ink: '#7a1d10',
+      eyebrow: 'Cerveza y refrescos en lata', title: 'Bien fría, en lata.',
+      note: 'Mahou en lata y en litrona de cristal, y Coca-Cola Zero Zero en pack de 12. Imágenes pendientes de las marcas.',
+      variants: [
+        {name:'Mahou 5 Estrellas · lata, pack de 12', description:'Cerveza Mahou 5 Estrellas en lata, pack de 12.'},
+        {name:'Mahou Clásica · lata, pack de 12', description:'Cerveza Mahou Clásica en lata, pack de 12.'},
+        {name:'Mahou · litrona de cristal, 1 L', description:'Cerveza Mahou en botella de cristal de 1 litro.'},
+        {name:'Coca-Cola Zero Zero · lata, pack de 12', description:'Coca-Cola Zero Zero en lata, pack de 12.'}
       ]
     },
     {
