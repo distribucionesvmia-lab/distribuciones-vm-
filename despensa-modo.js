@@ -14,6 +14,13 @@
       ['bifrutas-hogar', 'a'], ['bifrutas', 'h'], ['zumos', 'h']
     ]
   };
+  /* portada de cada vista: la de Alimentación no puede ser la de Hostelería */
+  var PORTADA = {
+    despensa: { a: { src: 'assets/despensa/portada-despensa-alimentacion.jpg', w: 1800, h: 800, alt: 'Mermeladas, tomate, pisto y conservas Helios sobre una repisa roja',
+      txt: 'Marcas de siempre para tu tienda: conservas, mermeladas, tomate, legumbres, caldos y zumos.' } },
+    pascual: { a: { src: 'assets/pascual/portada-pascual-alimentacion.jpg', w: 1800, h: 800, alt: 'Leche Pascual en brik entera, semidesnatada y desnatada, Movit y batidos',
+      txt: 'Leche en brik, Movit, batidos, yogures, flanes y natillas de Grupo Pascual.' } }
+  };
   var DEFECTO = { despensa: 'ha', pascual: 'h' };
   var AUD = MAPAS[PAGINA];
   var mount = document.getElementById('familias');
@@ -27,7 +34,17 @@
     for (var i = 0; i < AUD.length; i++) if (id.indexOf(AUD[i][0]) === 0) return AUD[i][1];
     return DEFECTO[PAGINA];
   }
+  var op = document.querySelector('.pw-opening'), opImg = op && op.querySelector('.pw-opening-bg'), opTxt = op && op.querySelector('.pw-opening-copy > p:not(.pw-kicker)'), opMore = op && op.querySelector('.pw-more-text');
+  var ORIG = opImg ? { src: opImg.getAttribute('src'), w: opImg.getAttribute('width'), h: opImg.getAttribute('height'), alt: opImg.getAttribute('alt'), txt: opTxt ? opTxt.textContent : '' } : null;
+  function portada(mode) {
+    if (!opImg) return;
+    var c = (PORTADA[PAGINA] || {})[mode] || ORIG;
+    if (opImg.getAttribute('src') !== c.src) { opImg.setAttribute('src', c.src); opImg.setAttribute('width', c.w); opImg.setAttribute('height', c.h); opImg.setAttribute('alt', c.alt); }
+    if (opTxt) opTxt.textContent = c.txt;
+    if (opMore) opMore.hidden = mode !== 'h';
+  }
   function apply(mode, scroll) {
+    portada(mode);
     var scenes = mount.querySelectorAll(':scope > .pw-scene');
     if (!scenes.length) return false;
     var vis = [];

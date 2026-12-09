@@ -133,8 +133,8 @@ window.ProductWorld.init({
       eyebrow: 'Zumos de naranja, piña y melocotón', title: 'Zumos Don Simón.',
       note: 'Zumo exprimido de naranja, con y sin pulpa, zumos de concentrado en formato de litro, y zumos pequeños de piña y de melocotón. Imágenes pendientes de la marca.',
       variants: [
-        {name:'Zumo exprimido de naranja con pulpa · 1 L', description:'Zumo de naranja 100 % exprimido, con pulpa.', image:D+'don-simon-naranja-pulpa.png', width:300, height:900, alt:'Zumo exprimido de naranja con pulpa Don Simón'},
-        {name:'Zumo exprimido de naranja sin pulpa · 1 L', description:'Zumo de naranja 100 % exprimido, sin pulpa.'},
+        {name:'Zumo exprimido de naranja con pulpa · brik de 1 L', description:'Zumo de naranja 100 % exprimido, con pulpa, en brik.'},
+        {name:'Zumo exprimido de naranja sin pulpa · brik de 1 L', description:'Zumo de naranja 100 % exprimido, sin pulpa, en brik.'},
         {name:'Zumo concentrado de naranja · 1 L', description:'Zumo de naranja, de concentrado, en formato de 1 litro.'},
         {name:'Zumo concentrado de piña · 1 L', description:'Zumo de piña, de concentrado, en formato de 1 litro.'},
         {name:'Zumo concentrado de melocotón · 1 L', description:'Zumo de melocotón, de concentrado, en formato de 1 litro.'},

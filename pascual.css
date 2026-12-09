@@ -23,3 +23,4 @@
 #yogures .pw-e-multi[alt^="Pack"]{width:clamp(300px,26vw,390px);height:auto;max-width:none;max-height:none}
 #yogures .pw-e-multi[alt^="Envase"]{height:min(78%,560px);width:auto;max-width:none;max-height:none}
 @media(max-width:760px){#yogures .pw-e-multi[alt^="Pack"]{width:min(78vw,340px)}}
+@media(min-width:761px){.pw-photo .pw-opening-bg[src*="portada-pascual-alimentacion"]{left:0;width:100%;object-position:100% 50%;-webkit-mask-image:none;mask-image:none}}

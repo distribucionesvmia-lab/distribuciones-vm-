@@ -638,3 +638,6 @@ a.pw-e-sug:hover{transform:translateY(-2px)}
 @media(min-width:761px){html[data-despensa] .pw-sticky{top:calc(66px + var(--nb,0px) + var(--dsn,0px));height:calc(100svh - 66px - var(--nb,0px) - var(--dsn,0px))}}
 @media(min-width:761px) and (max-width:1050px){html[data-despensa] .pw-sticky{top:calc(93px + var(--nb,0px) + var(--dsn,0px));height:calc(100svh - 93px - var(--nb,0px) - var(--dsn,0px))}}
 #calvo-coleccion.pw-c-grid{grid-template-columns:minmax(0,860px);justify-content:center}#calvo-coleccion .pw-c-item:nth-child(2){margin-top:0}
+
+.pw-opening-bg[src*="alimentacion"]{object-position:92% 50%}
+.pw-opening-bg[src*="portada-pascual-alimentacion"]{object-position:100% 50%}
