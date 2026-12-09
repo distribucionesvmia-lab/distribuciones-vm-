@@ -183,7 +183,7 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'basicos-cocina', family: 'Básicos de cocina', color: '#f7e6d3', ink: '#7a1d10',
       eyebrow: 'Tomate, arroz, azúcar, harina y vino', title: 'Los básicos de tu cocina.',
-      note: 'Tomate frito y triturado Orlando, arroz Sos y Brillante, azúcar de la Azucarera, maicena, harina Gallo y vino Don Simón en brik: lo de todos los días, en formato de hostelería. Imágenes pendientes de las marcas.',
+      note: 'Tomate frito y triturado Orlando, arroz Sos y Brillante, azúcar de la Azucarera, sal La Ballena, maicena, harina Gallo y vino Don Simón en brik: lo de todos los días, en formato de hostelería. Imágenes pendientes de las marcas.',
       variants: [
         {name:'Tomate frito Orlando · brik de 2,1 L', description:'Tomate frito Orlando en brik de 2,1 litros.', image:D+'orlando-tomate-frito-brik.jpg', width:372, height:760, alt:'Brik de tomate frito Orlando'},
         {name:'Tomate triturado Orlando · brik de 2,1 L', description:'Tomate triturado Orlando en brik de 2,1 litros.', image:D+'orlando-tomate-triturado-brik.jpg?v=3', width:349, height:760, alt:'Brik de tomate triturado Orlando'},
@@ -191,6 +191,8 @@ window.ProductWorld.init({
         {name:'Arroz Sos', description:'Arroz de la marca Sos, en paquete.', image:D+'arroz-sos-1kg.jpg', width:419, height:760, alt:'Paquete de arroz Sos'},
         {name:'Arroz Brillante · 1 kg', description:'Arroz largo parboiled Brillante, categoría I, en caja de 1 kilo.', image:D+'arroz-brillante-1kg.jpg', width:588, height:760, alt:'Caja de 1 kg de arroz Brillante'},
         {name:'Azúcar Azucarera · 1 kg', description:'Azúcar blanco de La Azucarera, en formato de 1 kilo.', image:D+'azucar-azucarera-1kg.jpg', width:496, height:760, alt:'Paquete de azúcar blanco Azucarera de 1 kg'},
+        {name:'Sal marina fina · La Ballena 1 kg', description:'Sal marina de grano fino La Ballena, para sazonar en la cocina diaria.', image:D+'ballena-sal-fina.png', width:296, height:409, alt:'Caja de sal marina fina La Ballena de 1 kg'},
+        {name:'Sal marina gruesa · La Ballena 1 kg', description:'Sal marina de grano grueso La Ballena, para cocinar y sazonar.', image:D+'ballena-sal-gruesa.png', width:278, height:389, alt:'Caja de sal marina gruesa La Ballena de 1 kg'},
         {name:'Maicena', description:'Maicena, para espesar salsas, cremas y postres.', image:D+'maicena-250g.jpg', width:454, height:760, alt:'Caja de Maizena, harina fina de maíz'},
         {name:'Harina Gallo · 1 kg', description:'Harina de trigo Gallo en formato de 1 kilo.', image:D+'harina-gallo-1kg.jpg', width:340, height:760, alt:'Paquete de harina de trigo Gallo de 1 kg'},
         {name:'Vino blanco Don Simón · brik de 1 L', description:'Vino blanco Don Simón en brik de 1 litro.', image:D+'don-simon-vino-blanco-1l.png', width:379, height:760, alt:'Brik de 1 litro de vino blanco Don Simón'},
