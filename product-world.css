@@ -633,3 +633,7 @@ a.pw-e-sug:hover{transform:translateY(-2px)}
 .sh-sub.ds-modo a[aria-current]{background:#d41317;border-color:#d41317;color:#fff}
 @media(hover:hover) and (pointer:fine){.sh-sub.ds-modo a:hover{border-color:#d41317}.sh-sub.ds-modo a[aria-current]:hover{color:#fff}}
 @media(max-width:520px){.sh-sub.ds-modo a{padding:6px 12px;font-size:.85rem;gap:7px}.sh-sub.ds-modo a svg{width:24px;height:24px}}
+
+/* las escenas fijas de la Despensa empiezan debajo de la mini cabecera Hostelería / Alimentación */
+@media(min-width:761px){html[data-despensa] .pw-sticky{top:calc(66px + var(--nb,0px) + var(--dsn,0px));height:calc(100svh - 66px - var(--nb,0px) - var(--dsn,0px))}}
+@media(min-width:761px) and (max-width:1050px){html[data-despensa] .pw-sticky{top:calc(93px + var(--nb,0px) + var(--dsn,0px));height:calc(100svh - 93px - var(--nb,0px) - var(--dsn,0px))}}

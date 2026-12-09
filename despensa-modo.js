@@ -53,6 +53,18 @@
     }
     return null;
   }
+  /* la mini cabecera se queda siempre justo debajo de la cabecera fija (en móvil la cabecera es más alta) */
+  function colocar() {
+    var h = document.querySelector('.site-header');
+    if (!h) return;
+    var t = parseFloat(getComputedStyle(h).top) || 0;
+    nav.style.top = Math.round(t + h.offsetHeight) + 'px';
+    document.documentElement.style.setProperty('--dsn', nav.offsetHeight + 'px');
+  }
+  colocar();
+  ['load', 'resize', 'orientationchange'].forEach(function (ev) { window.addEventListener(ev, colocar); });
+  setTimeout(colocar, 400); setTimeout(colocar, 1500);
+  if (window.ResizeObserver) { var ro = new ResizeObserver(colocar); var hh = document.querySelector('.site-header'); if (hh) ro.observe(hh); }
   var mode = fromHash() || 'h';
   function init() {
     if (!apply(mode)) return false;
