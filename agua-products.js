@@ -59,7 +59,7 @@ window.ProductWorld.init({
       ]
     },
     {
-      template:'story', family:'Pedras', color:'#dcead3', ink:'#173b30',
+      template:'story', id:'pedras', family:'Pedras', color:'#dcead3', ink:'#173b30',
       eyebrow:'Agua con gas y sabores', title:'Un agua con gas 100 % natural.',
       frames:[
         {name:'Pedras Limón',description:'Una propuesta con limón para ampliar la carta de bebidas.',image:'assets/agua/pedras-limao-botella.png',width:126,height:408,alt:'Botella Pedras con limón',color:'#f1e9aa'},
