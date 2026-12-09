@@ -165,11 +165,18 @@ window.ProductWorld.init({
       note: 'En Tropical, Paraíso, Pacífico y Mediterráneo',
       variants: [
         {name:'Tropical · 330 ml', description:'Bifrutas Sabor Original Tropical, con vitaminas A, C y E, en brik de 330 ml.', image:'assets/pascual/bifrutas-tropical-330ml.png', width:216, height:508, alt:'Brik de Bifrutas Sabor Original Tropical de 330 ml'},
-        {name:'Tropical · pack de 6 × 200 ml', description:'Bifrutas Sabor Original Tropical, con vitaminas A, C y E, en pack de 6 briks de 200 ml.', image:'assets/pascual/bifrutas-tropical-pack6-200ml.png', width:700, height:516, alt:'Pack de 6 briks de Bifrutas Sabor Original Tropical de 200 ml'},
-        {name:'Tropical · 1 L', description:'Bifrutas Sabor Original Tropical, con vitaminas A, C y E, en brik de 1 litro.', image:'assets/pascual/bifrutas-tropical-brik-grande.png', width:188, height:500, alt:'Brik de 1 litro de Bifrutas Sabor Original Tropical'},
         {name:'Paraíso · 330 ml', description:'Bifrutas Sabor Original Paraíso, con vitaminas A, C y E, en brik de 330 ml.', image:'assets/pascual/bifrutas-paraiso-330ml.png', width:213, height:502, alt:'Brik de Bifrutas Sabor Original Paraíso de 330 ml'},
         {name:'Pacífico · 330 ml', description:'Bifrutas Sabor Original Pacífico, con vitaminas A, C y E, en brik de 330 ml.', image:'assets/pascual/bifrutas-pacifico-330ml.png', width:215, height:510, alt:'Brik de Bifrutas Sabor Original Pacífico de 330 ml'},
-        {name:'Mediterráneo · 330 ml', description:'Bifrutas Sabor Original Mediterráneo, con vitaminas A, C y E, en brik de 330 ml.', image:'assets/pascual/bifrutas-mediterraneo-330ml.png', width:215, height:509, alt:'Brik de Bifrutas Sabor Original Mediterráneo de 330 ml'},
+        {name:'Mediterráneo · 330 ml', description:'Bifrutas Sabor Original Mediterráneo, con vitaminas A, C y E, en brik de 330 ml.', image:'assets/pascual/bifrutas-mediterraneo-330ml.png', width:215, height:509, alt:'Brik de Bifrutas Sabor Original Mediterráneo de 330 ml'}
+      ]
+    },
+    {
+      template: 'lineup', id: 'bifrutas-hogar', family: 'Bifrutas', color: '#ffd9b0', ink: '#6b2f0e',
+      eyebrow: 'Sabor Original', title: 'Bifrutas, en 200 ml y en litro.',
+      note: 'Packs de 6 briks de 200 ml y brik de 1 litro',
+      variants: [
+        {name:'Tropical · pack de 6 × 200 ml', description:'Bifrutas Sabor Original Tropical, con vitaminas A, C y E, en pack de 6 briks de 200 ml.', image:'assets/pascual/bifrutas-tropical-pack6-200ml.png', width:700, height:516, alt:'Pack de 6 briks de Bifrutas Sabor Original Tropical de 200 ml'},
+        {name:'Tropical · 1 L', description:'Bifrutas Sabor Original Tropical, con vitaminas A, C y E, en brik de 1 litro.', image:'assets/pascual/bifrutas-tropical-brik-grande.png', width:188, height:500, alt:'Brik de 1 litro de Bifrutas Sabor Original Tropical'},
         {name:'Mediterráneo · pack de 6 × 200 ml', description:'Bifrutas Sabor Original Mediterráneo, con vitaminas A, C y E, en pack de 6 briks de 200 ml.', image:'assets/pascual/bifrutas-mediterraneo-pack6-200ml.png', width:700, height:516, alt:'Pack de 6 briks de Bifrutas Sabor Original Mediterráneo de 200 ml'}
       ]
     },
