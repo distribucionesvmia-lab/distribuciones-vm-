@@ -107,16 +107,15 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'pasta-el-pavo', family: 'Pasta El Pavo', color: '#f6e3b4', ink: '#6b1a12',
       eyebrow: 'Pasta para hostelería', title: 'Pasta El Pavo, en formato de cocina.',
-      note: 'Pasta El Pavo en bolsa de 5 kg, espagueti en caja de 6 kg (bolsas de 1 kg) vegetal en sacos de 3 kg y lasaña al huevo Gallo de 4,2 kg. Imágenes pendientes de la marca.',
+      note: 'Pasta El Pavo en bolsa de 5 kg, espagueti en caja de 6 kg (bolsas de 1 kg) vegetal en sacos de 3 kg y lasaña al huevo Gallo Horeca de 4,2 kg. Imágenes pendientes de la marca.',
       variants: [
         {name:'Macarrón · bolsa de 5 kg', description:'Pasta El Pavo, macarrón, bolsa de 5 kilos.'},
-        {name:'Garbanzo · bolsa de 5 kg', description:'Pasta El Pavo, garbanzo, bolsa de 5 kilos.'},
         {name:'Fideo · bolsa de 5 kg', description:'Pasta El Pavo, fideo, bolsa de 5 kilos.'},
         {name:'Espagueti · caja de 6 kg', description:'Pasta El Pavo, espagueti: caja de 6 kilos con 6 bolsas de 1 kilo cada una.'},
         {name:'Vegetal espirales · saco de 3 kg', description:'Pasta vegetal El Pavo, espirales, saco de 3 kilos.'},
         {name:'Vegetal macarrón · saco de 3 kg', description:'Pasta vegetal El Pavo, macarrón, saco de 3 kilos.'},
         {name:'Vegetal pajaritas · saco de 3 kg', description:'Pasta vegetal El Pavo, pajaritas, saco de 3 kilos.'},
-        {name:'Lasaña al huevo Gallo · 300 placas, 4,2 kg', description:'Placas para lasaña al huevo Gallo: 300 placas, caja de 4,2 kilos.'}
+        {name:'Lasaña al huevo Gallo Horeca · 4,2 kg', description:'Placas de lasaña al huevo Gallo Horeca: 300 placas, caja de 4,2 kilos.'}
       ]
     },
     {
@@ -167,14 +166,12 @@ window.ProductWorld.init({
       product: {name:'Formatos de hostelería Prima', image:'assets/despensa/prima/prima-bodegon-hosteleria.png', width:1055, height:406, wide:true, alt:'Formatos de hostelería de Prima: salsa brava y kétchup de 1,8 kg en botella, y cubos de alioli, cheddar y mayonesa de 1,8, 2,9 y 4,4 kg'}
     },
     {
-      template: 'lineup', id: 'prima-monodosis', family: 'Prima · Monodosis', color: '#f4e9d2', ink: '#8a0a1c',
+      template: 'hero', family: 'Prima · Monodosis', id: 'prima-monodosis', color: '#cf0122', ink: '#ffffff', dark: true,
       eyebrow: 'Para la barra y el servicio', title: 'Prima, en bolsita monodosis.',
-      note: 'Salsas Prima en bolsita individual, para servir en mesa, barra, terraza y reparto a domicilio. Imágenes pendientes de la marca.',
-      variants: [
-        {name:'Kétchup Prima · bolsita monodosis', description:'Kétchup Prima en bolsita individual.'},
-        {name:'Mayonesa Prima · bolsita monodosis', description:'Mayonesa Prima en bolsita individual.'},
-        {name:'Mostaza Prima · bolsita monodosis', description:'Mostaza Prima en bolsita individual.'}
-      ]
+      description: 'Kétchup, mayonesa y mostaza Prima en bolsita individual, para servir en mesa, barra, terraza y reparto a domicilio.',
+      bottom: 'Kétchup, mayonesa y mostaza',
+      logo: {image:D+'prima-logo.png', width:430, height:280, alt:'Prima'},
+      product: {name:'Bolsitas monodosis Prima', image:'assets/despensa/prima/prima-monodosis-pendiente.png', width:1055, height:406, wide:true, alt:'Imagen pendiente de las bolsitas monodosis de Prima: kétchup, mayonesa y mostaza'}
     },
     {
       template: 'lineup', id: 'basicos-cocina', family: 'Básicos de cocina', color: '#f7e6d3', ink: '#7a1d10',

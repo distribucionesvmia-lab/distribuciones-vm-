@@ -163,6 +163,11 @@
     var mo = new MutationObserver(function () { if (init()) mo.disconnect(); });
     mo.observe(mount, { childList: true });
   }
+  /* las posiciones de las escenas cambian cuando cargan las imágenes: se recalculan para que el scroll no se descuadre */
+  document.documentElement.style.overflowAnchor = 'none';
+  var rt; function recalcular() { clearTimeout(rt); rt = setTimeout(function () { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); }, 250); }
+  window.addEventListener('load', recalcular);
+  mount.addEventListener('load', recalcular, true);
   nav.addEventListener('click', function (e) {
     var a = e.target.closest('a[data-modo]');
     if (!a) return;
