@@ -5,7 +5,7 @@ window.ProductWorld.init({
   order: ['Carbonell','Gallina Blanca','Helios','Calvo','Villa Campo','Luengo','Prima','Borges','Carmencita','La Ballena'],
   sections: [
     {
-      template: 'editorial', id: 'calvo', gridId: 'calvo-recetas', family: 'Calvo', color: '#fbf6e8', ink: '#1f5a3a', columns: 3,
+      template: 'editorial', id: 'calvo-alimentacion-recetas', gridId: 'calvo-recetas', family: 'Calvo', color: '#fbf6e8', ink: '#1f5a3a', columns: 3,
       logo: {image:'assets/despensa/calvo-logo.png', width:558, height:240, alt:'Calvo'},
       eyebrow: 'La colección en la mesa', title: 'Conservas con receta.',
       description: 'Las referencias de la edición limitada, presentadas junto a platos pensados para cada una.',
@@ -16,6 +16,15 @@ window.ProductWorld.init({
         {name:'Ventresca escabechada', description:'Ventresca de atún claro escabechada.', image:D+'calvo-receta-ventresca.png', width:482, height:440, cover:true, alt:'Lata Calvo de ventresca de atún claro escabechada junto a un plato servido'},
         {name:'Mejillones en salsa gallega', description:'Mejillones en salsa gallega, listos para una mesa navideña.', image:D+'calvo-receta-mejillones-gallega.png', width:483, height:440, cover:true, alt:'Latas Calvo de mejillones en salsa gallega y aperitivo servido'},
         {name:'La colección completa', description:'Las latas de la edición limitada.', image:D+'calvo-coleccion.png', width:685, height:444, cover:true, alt:'Colección de latas Calvo de edición limitada sobre una mesa'}
+      ]
+    },
+    {
+      template: 'editorial', id: 'calvo-hosteleria', gridId: 'calvo-coleccion', family: 'Calvo · Colección', color: '#fbf6e8', ink: '#1f5a3a', columns: 1,
+      logo: {image:'assets/despensa/calvo-logo.png', width:558, height:240, alt:'Calvo'},
+      eyebrow: 'Para la mesa gourmet', title: 'Conservas de autor.',
+      description: 'Latas de edición limitada que también se sirven en hostelería, para una carta o un aperitivo gourmet.',
+      products: [
+        {name:'La colección completa', description:'La lata grande abierta y, a su alrededor, las latas pequeñas de la edición limitada.', image:D+'calvo-coleccion.png', width:685, height:444, cover:true, alt:'Colección de latas Calvo de edición limitada sobre una mesa'}
       ]
     },
     {
