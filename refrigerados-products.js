@@ -207,10 +207,26 @@
       const a = e.target.closest('a[data-modo]');
       if (!a) return;
       e.preventDefault();
+      if (a.dataset.modo === modo) return;
+      /* sección actual: misma marca en la otra vista (o la más cercana) */
+      const bottom = (modoNav ? modoNav.getBoundingClientRect().bottom : 140) + 40;
+      let cur = null;
+      mount.querySelectorAll('.rf-block').forEach(sec => { const r = sec.getBoundingClientRect(); if (r.top <= bottom && r.bottom > bottom) cur = sec.id.replace('bloque-', ''); });
       modo = a.dataset.modo;
       history.replaceState(null, '', modo === 'h' ? '#hosteleria' : '#alimentacion');
       aplicarModo();
-      window.scrollTo({ top: 0 });
+      window.scrollTo(0, 0);
+      let tgt = null;
+      if (cur) {
+        const ids = blocks.map(b => b.id), par = { 'navidul': 'navidul-alimentacion', 'navidul-alimentacion': 'navidul' }, vis = [...mount.querySelectorAll('.rf-block')].map(x => x.id.replace('bloque-', ''));
+        tgt = [cur, par[cur]].find(x => x && vis.includes(x)) || vis.slice().sort((x, y) => Math.abs(ids.indexOf(x) - ids.indexOf(cur)) - Math.abs(ids.indexOf(y) - ids.indexOf(cur)))[0] || null;
+      }
+      if (tgt) [250, 700, 1400].forEach(ms => setTimeout(() => {
+        const t = document.getElementById('bloque-' + tgt); if (!t) return;
+        let y = 0, e = t; while (e) { y += e.offsetTop; e = e.offsetParent; }
+        const html = document.documentElement, prev = html.style.scrollBehavior; html.style.scrollBehavior = 'auto';
+        window.scrollTo(0, Math.max(0, y - (modoNav ? modoNav.getBoundingClientRect().bottom : 140) - 8)); html.style.scrollBehavior = prev;
+      }, ms));
     });
     window.addEventListener('hashchange', () => { const m = modoDeHash(); if (m && m !== modo) { modo = m; aplicarModo(); } });
   }

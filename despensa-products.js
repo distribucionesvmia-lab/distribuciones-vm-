@@ -107,7 +107,7 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'pasta-el-pavo', family: 'Pasta El Pavo', color: '#f6e3b4', ink: '#6b1a12',
       eyebrow: 'Pasta para hostelería', title: 'Pasta El Pavo, en formato de cocina.',
-      note: 'Pasta El Pavo en bolsa de 5 kg, espagueti en caja de 6 kg (bolsas de 1 kg) y vegetal en sacos de 3 kg. Imágenes pendientes de la marca.',
+      note: 'Pasta El Pavo en bolsa de 5 kg, espagueti en caja de 6 kg (bolsas de 1 kg) vegetal en sacos de 3 kg y lasaña al huevo Gallo de 4,2 kg. Imágenes pendientes de la marca.',
       variants: [
         {name:'Macarrón · bolsa de 5 kg', description:'Pasta El Pavo, macarrón, bolsa de 5 kilos.'},
         {name:'Garbanzo · bolsa de 5 kg', description:'Pasta El Pavo, garbanzo, bolsa de 5 kilos.'},
@@ -115,7 +115,8 @@ window.ProductWorld.init({
         {name:'Espagueti · caja de 6 kg', description:'Pasta El Pavo, espagueti: caja de 6 kilos con 6 bolsas de 1 kilo cada una.'},
         {name:'Vegetal espirales · saco de 3 kg', description:'Pasta vegetal El Pavo, espirales, saco de 3 kilos.'},
         {name:'Vegetal macarrón · saco de 3 kg', description:'Pasta vegetal El Pavo, macarrón, saco de 3 kilos.'},
-        {name:'Vegetal pajaritas · saco de 3 kg', description:'Pasta vegetal El Pavo, pajaritas, saco de 3 kilos.'}
+        {name:'Vegetal pajaritas · saco de 3 kg', description:'Pasta vegetal El Pavo, pajaritas, saco de 3 kilos.'},
+        {name:'Lasaña al huevo Gallo · 300 placas, 4,2 kg', description:'Placas para lasaña al huevo Gallo: 300 placas, caja de 4,2 kilos.'}
       ]
     },
     {

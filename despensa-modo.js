@@ -70,6 +70,65 @@
     if (window.ScrollTrigger) setTimeout(function () { window.ScrollTrigger.refresh(); }, 60);
     return true;
   }
+
+  /* Correlación entre vistas: al cambiar de Hostelería a Alimentación (o al revés) se va a la sección equivalente
+     (misma marca y mismo tipo de producto). [escena actual, escena destino] por prefijo de id. */
+  var CORR = {
+    despensa: {
+      h: [['gallina-blanca', 'don-simon'], ['pasta-el-pavo', 'pasta-gallo'], ['helios-formato-individual', 'helios-mermeladas-extra'],
+        ['helios-tomate-frito-3-kg', 'helios-tomate-frito-y-salsas'], ['calvo-hosteleria', 'calvo-alimentacion-recetas'], ['calvo-formatos', 'calvo-destacado'],
+        ['luengo-hosteleria', 'luengo-frascos'], ['prima-hosteleria', 'prima-botes-400'], ['prima-monodosis', 'prima-botes-400'], ['basicos-cocina', 'cerveza-refrescos']],
+      a: [['don-simon', 'gallina-blanca'], ['pasta-gallo', 'pasta-el-pavo'], ['helios-mermeladas', 'helios-formato-individual'],
+        ['helios-tomate-frito-y-salsas', 'helios-tomate-frito-3-kg'], ['calvo-alimentacion-recetas', 'calvo-hosteleria'], ['calvo-destacado', 'calvo-formatos'],
+        ['calvo-mejillones', 'calvo-formatos'], ['calvo-alimentacion', 'calvo-formatos'], ['luengo-frascos', 'luengo-hosteleria'],
+        ['prima-botes-400', 'prima-hosteleria'], ['cerveza-refrescos', 'basicos-cocina']]
+    },
+    pascual: {
+      h: [['leche-intense', 'leche-hogar'], ['leche-classic-10l', 'leche-brik'], ['bag-in-box-10l', 'leche-brik'], ['leche-classic-botella', 'leche-hogar'],
+        ['leche-extra-creme', 'leche-hogar'], ['vivesoy', 'vivesoy-bebidas'], ['batidos-vidrio', 'batidos-brik'], ['natas', 'natas-mantequilla-hogar'],
+        ['mantequillas', 'natas-mantequilla-hogar'], ['zumos', 'bifrutas-hogar'], ['bifrutas', 'bifrutas-hogar'], ['yogures-hosteleria', 'yogures']],
+      a: [['leche-hogar', 'leche-classic-botella'], ['leche-brik', 'leche-classic-botella'], ['sin-lactosa', 'vivesoy'], ['movit', 'leche-extra-creme'],
+        ['vivesoy-bebidas', 'vivesoy'], ['batidos-brik', 'batidos-vidrio'], ['natas-mantequilla-hogar', 'natas'], ['bifrutas-hogar', 'bifrutas'],
+        ['yogures', 'yogures-hosteleria'], ['flan-natillas', 'yogures-hosteleria']]
+    }
+  };
+  /* dentro de una escena de carrusel, el panel visible puede llevar a otra sección */
+  var PISTAS = { pascual: { h: [['vivesoy', /sin lactosa/i, 'sin-lactosa']] } };
+  function porPrefijo(lista, id) {
+    for (var i = 0; i < lista.length; i++) if (id.indexOf(lista[i][0]) === 0) return lista[i];
+    return null;
+  }
+  function escenaActual(m) {
+    var bottom = parseFloat(document.documentElement.style.getPropertyValue('--ds-bottom')) || 140, line = bottom + 40, best = null;
+    mount.querySelectorAll(':scope > .pw-scene').forEach(function (s) {
+      if (s.hidden) return;
+      var r = s.getBoundingClientRect();
+      if (r.top <= line && r.bottom > line) best = { el: s, r: r, line: line };
+    });
+    return best;
+  }
+  function destino(cur, nuevo) {
+    if (!cur) return null;
+    var id = cur.el.id, scenes = [].slice.call(mount.querySelectorAll(':scope > .pw-scene'));
+    var viejo = nuevo === 'a' ? 'h' : 'a';
+    if (audOf(id).indexOf(nuevo) > -1) return cur.el; // sirve en las dos vistas: se queda donde está
+    var pistas = (PISTAS[PAGINA] || {})[viejo] || [];
+    for (var i = 0; i < pistas.length; i++) {
+      if (id.indexOf(pistas[i][0]) !== 0) continue;
+      var panels = cur.el.querySelectorAll('.pw-b-panel');
+      if (!panels.length) continue;
+      var p = (cur.line - cur.r.top) / Math.max(1, cur.r.height - window.innerHeight);
+      var idx = Math.min(panels.length - 1, Math.max(0, Math.floor(p * panels.length)));
+      if (pistas[i][1].test(panels[idx].textContent)) { var t = document.getElementById(pistas[i][2]); if (t) return t; }
+    }
+    var par = porPrefijo((CORR[PAGINA] || {})[viejo] || [], id);
+    if (par) { var d = document.getElementById(par[1]); if (d && audOf(d.id).indexOf(nuevo) > -1) return d; }
+    var marca = id.split('-')[0], same = scenes.filter(function (s) { return audOf(s.id).indexOf(nuevo) > -1 && s.id.split('-')[0] === marca; });
+    if (same.length) return same[0];
+    var ia = scenes.indexOf(cur.el), mejor = null, dist = 1e9;
+    scenes.forEach(function (s, j) { if (audOf(s.id).indexOf(nuevo) > -1 && Math.abs(j - ia) < dist) { dist = Math.abs(j - ia); mejor = s; } });
+    return mejor;
+  }
   function fromHash() {
     var h = (location.hash || '').slice(1);
     if (h === 'hosteleria') return 'h';
@@ -108,10 +167,23 @@
     var a = e.target.closest('a[data-modo]');
     if (!a) return;
     e.preventDefault();
-    mode = a.getAttribute('data-modo');
+    var nuevo = a.getAttribute('data-modo');
+    if (nuevo === mode) return;
+    var tgtId = null, cur = escenaActual(mode);
+    if (cur) { var tt = destino(cur, nuevo); if (tt) tgtId = tt.id; }
+    mode = nuevo;
     apply(mode);
     history.replaceState(null, '', mode === 'h' ? '#hosteleria' : '#alimentacion');
-    window.scrollTo({ top: 0 });
+    window.scrollTo(0, 0);
+    if (tgtId) [250, 700, 1400].forEach(function (ms) { setTimeout(function () {
+      var t = document.getElementById(tgtId); if (!t) return;
+      var bottom = parseFloat(document.documentElement.style.getPropertyValue('--ds-bottom')) || 140, y = 0, e = t;
+      while (e) { y += e.offsetTop; e = e.offsetParent; } // posición absoluta, sin depender del scroll actual
+      var html = document.documentElement, prev = html.style.scrollBehavior;
+      html.style.scrollBehavior = 'auto';
+      window.scrollTo(0, Math.max(0, y - bottom));
+      html.style.scrollBehavior = prev;
+    }, ms); });
   });
   window.addEventListener('hashchange', function () {
     var m = fromHash(); if (m && m !== mode) { mode = m; apply(mode); }
