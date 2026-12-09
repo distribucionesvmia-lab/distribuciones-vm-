@@ -2,8 +2,8 @@
 (function () {
   var AUD = [ // [prefijo del id, 'h' hostelería, 'a' alimentación]
     ['carbonell', 'h'], ['gallina-blanca', 'h'],
-    ['helios-el-sabor', 'ha'], ['helios-formato-individual', 'h'], ['helios-', 'a'],
-    ['calvo-formatos', 'h'], ['calvo-destacado', 'a'], ['calvo-mejillones', 'a'], ['calvo-alimentacion', 'a'], ['calvo', 'a'],
+    ['helios-el-sabor', 'ha'], ['helios-formato-individual', 'h'], ['helios-tomate-frito-3-kg', 'h'], ['helios-', 'a'],
+    ['calvo-formatos', 'h'], ['calvo-destacado', 'a'], ['calvo-mejillones', 'a'], ['calvo-alimentacion', 'a'], ['calvo', 'ha'],
     ['villa-campo', 'ha'], ['luengo', 'ha'], ['prima', 'h'], ['borges', 'h'], ['carmencita', 'h'], ['la-ballena', 'ha']
   ];
   var mount = document.getElementById('familias');

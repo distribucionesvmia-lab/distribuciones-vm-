@@ -347,6 +347,26 @@ window.HELIOS_SECTIONS = [
  },
  {
   "template": "lineup",
+  "family": "Helios · Tomate frito 3 kg",
+  "color": "#fbe0d4",
+  "ink": "#7a2112",
+  "eyebrow": "Para la cocina profesional",
+  "title": "Tomate frito en formato grande",
+  "note": "Helios, en envase de 3 kg para el servicio diario.",
+  "variants": [
+   {
+    "name": "Tomate frito · 3 kg",
+    "description": "Tomate frito en formato grande para hostelería.",
+    "image": "assets/despensa/extra/helios_tomate-frito-3kg.png",
+    "width": 720,
+    "height": 720,
+    "alt": "Helios Tomate frito 3 kg"
+   }
+  ],
+  "id": "helios-tomate-frito-3-kg"
+ },
+ {
+  "template": "lineup",
   "family": "Helios · Dulces y untables",
   "color": "#f3e5c8",
   "ink": "#5b3a10",
@@ -444,14 +464,6 @@ window.HELIOS_SECTIONS = [
     "width": 298,
     "height": 467,
     "alt": "Tomate frito Mediterráneo · 560 g, Helios"
-   },
-   {
-    "name": "Tomate frito · 3 kg",
-    "description": "Tomate frito en formato grande para hostelería.",
-    "image": "assets/despensa/extra/helios_tomate-frito-3kg.png",
-    "width": 720,
-    "height": 720,
-    "alt": "Helios Tomate frito 3 kg"
    },
    {
     "name": "Tomate para untar · pack 2 × 140 g",
