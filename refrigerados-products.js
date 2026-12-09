@@ -18,11 +18,13 @@
         {src:B+'campofrio-tostada.png', w:624, h:413, alt:'Tostada con tomate y fiambre'},
         {src:B+'campofrio-tortilla.png', w:624, h:413, alt:'Tortilla rellena de fiambre'},
         {src:B+'campofrio-cuchara.png', w:550, h:550, alt:'Cuchara con fruta'}
-      ], mosaic:true },
+      ], mosaic:true,
+      mediaA:[{src:B+'campofrio-alimentacion.png', w:1256, h:396, alt:'Campofrío en sobre: chopped pork, jamón cocido, mortadela clásica, mortadela con aceitunas y pechuga de pavo', cls:'rf-m-hero rf-m-cut'}] },
     { id:'revilla', n:'04', chip:'Revilla', kicker:'Grupo Campofrío', title:'Revilla',
       lead:'Chorizo y salchichón tradicionales por kilo para hostelería, y sobres de chorizo, salami y salchichón para alimentación.', leadH:'Chorizo y salchichón tradicionales por kilo, para hostelería.', leadA:'Sobres de chorizo, salami y salchichón en lonchas.',
       logo:{src:X+'revilla-logo.png', w:476, h:225, alt:'Revilla'},
-      media:[{src:X+'revilla_salchichon-chorizo-torreznos-y-salami.png', w:720, h:720, alt:'Embutidos Revilla', cls:'rf-m-hero'}] },
+      media:[{src:X+'revilla_salchichon-chorizo-torreznos-y-salami.png', w:720, h:720, alt:'Embutidos Revilla', cls:'rf-m-hero'}],
+      mediaH:[{src:B+'revilla-hosteleria.png', w:551, h:532, alt:'Revilla para hostelería: chorizo Tradición Extra y salchichón Cumbre Real en pieza, y torrezno de Soria', cls:'rf-m-hero rf-m-cut'}] },
     { id:'smart-solutions', n:'05', chip:'Smart Solutions · preparados', kicker:'Alimentos preparados', title:'Smart Solutions',
       lead:'Platos preparados listos para la cocina: callos, ensaladilla, tortilla, fuet, casquería cocida y torrezno.',
       media:[
@@ -33,7 +35,9 @@
       ], mosaic:true },
     { id:'salchichas', n:'06', chip:'Salchichas', kicker:'Campofrío · Oscar Mayer · El Pozo', title:'Salchichas',
       lead:'Salchichas Frankfurt, cocktail y Jumbo.',
-      media:[{src:X+'oscar-mayer_salchichas-jumbo-y-bacon-en-lonchas.png', w:720, h:720, alt:'Salchichas Jumbo Oscar Mayer', cls:'rf-m-hero'}] },
+      media:[{src:X+'oscar-mayer_salchichas-jumbo-y-bacon-en-lonchas.png', w:720, h:720, alt:'Salchichas Jumbo Oscar Mayer', cls:'rf-m-hero'}],
+      mediaH:[{src:B+'salchichas-hosteleria.png', w:1256, h:346, alt:'Salchichas para hostelería: cocktail y hot dog de 1 kg, y bacon', cls:'rf-m-hero rf-m-cut'}],
+      mediaA:[{src:B+'salchichas-alimentacion.png', w:695, h:432, alt:'Salchichas Jumbo de Oscar Mayer y Frankfurt de Campofrío', cls:'rf-m-hero rf-m-cut'}] },
     { id:'quesos', n:'07', chip:'Quesos', kicker:'Reny Picot', title:'Quesos',
       lead:'Queso para untar, queso de Burgos, mozzarella, rallados y lonchas. Y, de Reny Picot, natillas y chocolate a la taza.',
       leadH:'Queso para untar en cubos de 2 y 5 kg, queso de Burgos en brik de 1 kg y queso rallado en hilo, para hostelería.', leadA:'Queso de Burgos, lonchas, rallados, mozzarella y Tranchetes. Y, de Reny Picot, natillas y chocolate a la taza.',
@@ -50,6 +54,14 @@
       media:[
         {src:B+'elpozo-logo.png', w:520, h:218, alt:'El Pozo', cls:'rf-m-brand'},
         {src:X+'elpozo_bacon-paleta-taquitos-y-salchichas.png', w:720, h:720, alt:'Productos El Pozo', cls:'rf-m-hero'}
+      ],
+      mediaH:[
+        {src:B+'elpozo-logo.png', w:520, h:218, alt:'El Pozo', cls:'rf-m-brand'},
+        {src:B+'elpozo-hosteleria.png', w:1256, h:372, alt:'El Pozo para hostelería: bacon en pieza, paleta sándwich de 4 kg, taquitos de jamón de 500 g y salchichas hot dog', cls:'rf-m-hero rf-m-cut'}
+      ],
+      mediaA:[
+        {src:B+'elpozo-logo.png', w:520, h:218, alt:'El Pozo', cls:'rf-m-brand'},
+        {src:B+'elpozo-alimentacion.png', w:1256, h:424, alt:'El Pozo en sobre: jamón curado, jamón cocido, taquitos de jamón y bacon', cls:'rf-m-hero rf-m-cut'}
       ] }
   ];
   const products = [
@@ -153,7 +165,7 @@
     return `<li${p.id ? ` id="${esc(p.id)}"` : ''} class="rf-card${p.image ? ' has-img' : ''}${p.plato ? ' has-plato' : ''}${p.peek ? ' has-peek' : ''}"${p.peek ? ' tabindex="0"' : ''}>${p.image ? `<figure class="rf-thumb"><img src="${esc(p.image)}" alt="${esc(p.alt || p.name)}" width="${p.w || 600}" height="${p.h || 600}" loading="lazy" decoding="async">${p.cap ? `<figcaption>${esc(p.cap)}</figcaption>` : ''}</figure>` : ''}<div class="rf-card-body">${showBrand ? `<span class="rf-brand">${esc(p.brand)}</span>` : ''}<h4>${esc(title)}</h4>${fmt ? `<p class="rf-fmt">${esc(fmt)}</p>` : ''}${p.plato ? `<p class="rf-plato"><b>Sugerencia de plato:</b> ${esc(p.plato)}</p>` : ''}${price(p)}</div>${p.peek ? `<figure class="rf-peek" aria-hidden="true" style="--pa:${p.pw || 1}/${p.ph || 3}"><img src="${esc(p.peek)}" alt="${esc(p.peekAlt || p.name)}" width="${p.pw || 200}" height="${p.ph || 600}" loading="lazy" decoding="async"></figure>` : ''}</li>`;
   };
   const list = (items, showBrand) => `<ul class="rf-grid">${items.map(p => card(p, showBrand)).join('')}</ul>`;
-  const media = b => `<div class="rf-media${b.mosaic ? ' is-mosaic' : ''}">${(modo === 'a' && b.mediaA || b.media).map(m => `<img class="${esc(m.cls || '')}" src="${esc(m.src)}" alt="${esc(m.alt)}" width="${m.w}" height="${m.h}" loading="lazy" decoding="async">`).join('')}</div>`;
+  const media = b => { const alt = modo === 'a' ? b.mediaA : b.mediaH; return `<div class="rf-media${b.mosaic && !alt ? ' is-mosaic' : ''}">${(alt || b.media).map(m => `<img class="${esc(m.cls || '')}" src="${esc(m.src)}" alt="${esc(m.alt)}" width="${m.w}" height="${m.h}" loading="lazy" decoding="async">`).join('')}</div>`; };
 
   function render() {
     const q = search.value.trim().toLocaleLowerCase('es');
