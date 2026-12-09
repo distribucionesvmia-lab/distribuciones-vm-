@@ -641,3 +641,6 @@ a.pw-e-sug:hover{transform:translateY(-2px)}
 
 .pw-opening-bg[src*="alimentacion"]{object-position:92% 50%}
 .pw-opening-bg[src*="portada-pascual-alimentacion"]{object-position:100% 50%}
+
+/* en móvil, la foto fija de cada referencia se queda justo debajo de la mini cabecera Hostelería / Alimentación */
+html[data-despensa] .pw-mobile-anim .pw-e-art,html[data-despensa] .pw-mobile-anim .pw-e-art:has(.pw-e-multi){top:calc(var(--ds-bottom,140px) - 1px)}

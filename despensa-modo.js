@@ -87,10 +87,11 @@
     var t = parseFloat(getComputedStyle(h).top) || 0;
     nav.style.top = Math.round(t + h.offsetHeight) + 'px';
     document.documentElement.style.setProperty('--dsn', nav.offsetHeight + 'px');
+    document.documentElement.style.setProperty('--ds-bottom', Math.round(t + h.offsetHeight + nav.offsetHeight) + 'px');
   }
   colocar();
   ['load', 'resize', 'orientationchange'].forEach(function (ev) { window.addEventListener(ev, colocar); });
-  setTimeout(colocar, 400); setTimeout(colocar, 1500);
+  setTimeout(colocar, 400); setTimeout(colocar, 1500); setTimeout(colocar, 3500);
   if (window.ResizeObserver) { var ro = new ResizeObserver(colocar); var hh = document.querySelector('.site-header'); if (hh) ro.observe(hh); }
   var mode = fromHash() || 'h';
   function init() {
