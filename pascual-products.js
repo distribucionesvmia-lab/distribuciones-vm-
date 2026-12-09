@@ -127,7 +127,7 @@ window.ProductWorld.init({
       eyebrow: 'Formatos pequeños · nata y mantequilla', title: 'Nata y mantequilla, para el día a día.',
       variants: [
         {name:'Nata para montar · 500 ml', description:'Nata Pascual para montar, con un 35 % de materia grasa, en formato de 500 ml.', image:'assets/pascual/nata-montar-500ml.png', width:198, height:328, alt:'Brik de nata Pascual para montar de 500 ml'},
-        {name:'Nata para cocinar · 500 ml', description:'Nata Pascual para cocinar, con un 18 % de materia grasa, en formato de 500 ml.', image:'assets/pascual/nata-cocinar-500ml.png', width:198, height:328, alt:'Brik de nata Pascual para cocinar de 500 ml'},
+        {name:'Nata para cocinar · 500 ml', description:'Nata Pascual para cocinar, con un 18 % de materia grasa, en formato de 500 ml.', image:'assets/pascual/nata-cocinar-500ml.png?v=2', width:356, height:600, alt:'Brik de nata Pascual para cocinar de 500 ml'},
         {name:'Nata para cocinar · 200 ml', description:'Nata Pascual para cocinar, con un 18 % de materia grasa, en formato de 200 ml.', image:'assets/pascual/nata-cocinar-200ml.png', width:173, height:338, alt:'Brik de nata Pascual para cocinar de 200 ml'},
         {name:'Nata montada · spray · 250 g', description:'Nata montada azucarada Pascual en spray, lista para usar, en formato de 250 g.', image:'assets/pascual/nata-montada-spray.png', width:123, height:496, alt:'Spray de nata montada azucarada Pascual de 250 g'},
         {name:'Mantequilla en pastilla · 250 g', description:'Mantequilla Pascual en pastilla de 250 g.', image:'assets/pascual/mantequilla-pastilla-250g.png?v=2', width:510, height:288, alt:'Pastilla de mantequilla Pascual de 250 g'},
