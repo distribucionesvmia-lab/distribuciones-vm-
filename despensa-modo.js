@@ -10,7 +10,7 @@
   ],
     pascual: [
       ['leche-hogar', 'a'], ['leche-brik', 'a'], ['sin-lactosa', 'a'], ['movit', 'a'], ['batidos-brik', 'a'],
-      ['natas-mantequilla-hogar', 'a'], ['yogures', 'a'], ['flan-natillas', 'a'],
+      ['natas-mantequilla-hogar', 'a'], ['yogures-hosteleria', 'h'], ['yogures', 'a'], ['flan-natillas', 'a'],
       ['bifrutas', 'ha'], ['zumos', 'ha']
     ]
   };
