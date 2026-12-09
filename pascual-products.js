@@ -62,9 +62,9 @@ window.ProductWorld.init({
       template: 'lineup', flip: true, id: 'leche-brik', family: 'Leche en brik', color: '#dde8f5', ink: '#12305a',
       eyebrow: 'Brik · alimentación y hogar', title: 'Leche en brik, para el día a día.',
       variants: [
-        {name:'Leche entera · brik de 1 L', description:'Leche entera Pascual en brik de 1 litro, para el hogar.', image:'assets/pascual/brik-entera-1l.png', width:188, height:513, alt:'Brik de leche entera Pascual de 1 litro'},
-        {name:'Leche semidesnatada · brik de 1 L', description:'Leche semidesnatada Pascual en brik de 1 litro, para el hogar.', image:'assets/pascual/brik-semidesnatada-1l.png', width:181, height:510, alt:'Brik de leche semidesnatada Pascual de 1 litro'},
-        {name:'Leche desnatada · brik de 1 L', description:'Leche desnatada Pascual en brik de 1 litro, para el hogar.', image:'assets/pascual/brik-desnatada-1l.png', width:186, height:506, alt:'Brik de leche desnatada Pascual de 1 litro'},
+        {name:'Leche entera · brik de 1 L', description:'Leche entera Pascual en brik de 1 litro, para el hogar.', image:'assets/pascual/brik-entera-1l.png?v=2', width:265, height:760, alt:'Brik de leche entera Pascual de 1 litro'},
+        {name:'Leche semidesnatada · brik de 1 L', description:'Leche semidesnatada Pascual en brik de 1 litro, para el hogar.', image:'assets/pascual/brik-semidesnatada-1l.png?v=2', width:264, height:760, alt:'Brik de leche semidesnatada Pascual de 1 litro'},
+        {name:'Leche desnatada · brik de 1 L', description:'Leche desnatada Pascual en brik de 1 litro, para el hogar.', image:'assets/pascual/brik-desnatada-1l.png?v=2', width:264, height:760, alt:'Brik de leche desnatada Pascual de 1 litro'},
         {name:'Leche entera · brik de 200 ml', description:'Formato pequeño de 200 ml, pensado para los niños.', image:'assets/pascual/brik-entera-200ml-ninos.png', width:226, height:447, alt:'Brik de leche entera Pascual de 200 ml, formato para niños'}
       ]
     },
