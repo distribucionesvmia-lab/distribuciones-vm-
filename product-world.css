@@ -658,3 +658,12 @@ html[data-despensa] .pw-mobile-anim .pw-e-art,html[data-despensa] .pw-mobile-ani
 /* vídeo de formato cuadrado y baja resolución: se muestra más pequeño y centrado */
 .pw-v-frame.is-small{width:min(100%,520px);margin-left:auto;margin-right:auto;border-radius:14px;overflow:hidden}
 .pw-amb img[src*="batidos-nuevos-productos"]{width:min(100%,1200px)}
+/* Despensa/Pascual: recorrido de scroll más corto en las escenas fijadas y sin scroll suave global (más ágil al subir y bajar) */
+html[data-despensa]{scroll-behavior:auto}
+@media(min-width:761px){
+ html[data-despensa] .pw-e{height:calc(100vh + var(--n,2) * 24vh)}
+ html[data-despensa] .pw-e.is-scroll{height:calc(100vh + var(--n,2) * 14vh)}
+ html[data-despensa] .pw-b{height:calc(110vh + var(--n,2) * 30vh)}
+ html[data-despensa] .pw-a{height:190vh}
+}
+@media(prefers-reduced-motion:reduce){html[data-despensa] .pw-e,html[data-despensa] .pw-e.is-scroll,html[data-despensa] .pw-b,html[data-despensa] .pw-a{height:auto}}
