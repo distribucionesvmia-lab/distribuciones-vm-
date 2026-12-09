@@ -186,7 +186,7 @@ window.ProductWorld.init({
       note: 'Tomate frito y triturado Orlando, arroz Sos y Brillante, azúcar de la Azucarera, maicena, harina Gallo y vino Don Simón en brik: lo de todos los días, en formato de hostelería. Imágenes pendientes de las marcas.',
       variants: [
         {name:'Tomate frito Orlando · brik de 2,1 L', description:'Tomate frito Orlando en brik de 2,1 litros.', image:D+'orlando-tomate-frito-brik.jpg', width:372, height:760, alt:'Brik de tomate frito Orlando'},
-        {name:'Tomate triturado Orlando · brik de 2,1 L', description:'Tomate triturado Orlando en brik de 2,1 litros.', image:D+'orlando-tomate-triturado-brik.jpg?v=2', width:349, height:760, alt:'Brik de tomate triturado Orlando'},
+        {name:'Tomate triturado Orlando · brik de 2,1 L', description:'Tomate triturado Orlando en brik de 2,1 litros.'},
         {name:'Tomate frito Orlando · lata de 4,1 kg', description:'Tomate frito Orlando en lata de 4,1 kilos.', image:D+'orlando-tomate-frito-lata.jpg', width:361, height:600, alt:'Lata de tomate frito Orlando'},
         {name:'Arroz Sos', description:'Arroz de la marca Sos, en paquete.', image:D+'arroz-sos-1kg.jpg', width:419, height:760, alt:'Paquete de arroz Sos'},
         {name:'Arroz Brillante · 1 kg', description:'Arroz largo parboiled Brillante, categoría I, en caja de 1 kilo.', image:D+'arroz-brillante-1kg.jpg', width:588, height:760, alt:'Caja de 1 kg de arroz Brillante'},
