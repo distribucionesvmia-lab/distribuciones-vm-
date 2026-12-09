@@ -11,7 +11,7 @@
     pascual: [
       ['leche-hogar', 'a'], ['leche-brik', 'a'], ['sin-lactosa', 'a'], ['movit', 'a'], ['batidos-brik', 'a'],
       ['natas-mantequilla-hogar', 'a'], ['yogures-hosteleria', 'h'], ['yogures', 'a'], ['flan-natillas', 'a'],
-      ['bifrutas-hogar', 'a'], ['bifrutas', 'h'], ['zumos', 'ha']
+      ['bifrutas-hogar', 'a'], ['bifrutas', 'h'], ['zumos', 'h']
     ]
   };
   var DEFECTO = { despensa: 'ha', pascual: 'h' };
