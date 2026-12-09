@@ -152,6 +152,16 @@ window.ProductWorld.init({
       product: {name:'Formatos de hostelería Prima', image:'assets/despensa/prima/prima-bodegon-hosteleria.png', width:1055, height:406, wide:true, alt:'Formatos de hostelería de Prima: salsa brava y kétchup de 1,8 kg en botella, y cubos de alioli, cheddar y mayonesa de 1,8, 2,9 y 4,4 kg'}
     },
     {
+      template: 'lineup', id: 'prima-monodosis', family: 'Prima · Monodosis', color: '#f4e9d2', ink: '#8a0a1c',
+      eyebrow: 'Para la barra y el servicio', title: 'Prima, en bolsita monodosis.',
+      note: 'Salsas Prima en bolsita individual, para servir en mesa, barra, terraza y reparto a domicilio. Imágenes pendientes de la marca.',
+      variants: [
+        {name:'Kétchup Prima · bolsita monodosis', description:'Kétchup Prima en bolsita individual.'},
+        {name:'Mayonesa Prima · bolsita monodosis', description:'Mayonesa Prima en bolsita individual.'},
+        {name:'Mostaza Prima · bolsita monodosis', description:'Mostaza Prima en bolsita individual.'}
+      ]
+    },
+    {
       template: 'hero', family: 'Prima · Botes', id: 'prima-botes-400', color: '#cf0122', ink: '#ffffff', dark: true,
       eyebrow: 'Salsas Prima · bote de 400 g', title: 'Salseo del bueno.',
       description: 'Las salsas de siempre en bote de 400 g: kétchup, mayonesa, mostaza, salsa brava, alioli, barbacoa y la gama Cero. Tomate 100 % origen España.',
