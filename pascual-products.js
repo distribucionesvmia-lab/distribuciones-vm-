@@ -80,7 +80,7 @@ window.ProductWorld.init({
         {name:'Sin lactosa entera · brik de 1 L', description:'Leche entera sin lactosa Pascual en brik de 1 litro, para el hogar.', image:'assets/pascual/sinlactosa-entera-1l.png?v=2', width:264, height:760, alt:'Brik de leche entera sin lactosa Pascual de 1 litro'},
         {name:'Sin lactosa semidesnatada · brik de 1 L', description:'Leche semidesnatada sin lactosa Pascual en brik de 1 litro, para el hogar.', image:'assets/pascual/sinlactosa-semidesnatada-1l.png?v=2', width:264, height:760, alt:'Brik de leche semidesnatada sin lactosa Pascual de 1 litro'},
         {name:'Sin lactosa desnatada · brik de 1 L', description:'Leche desnatada sin lactosa Pascual en brik de 1 litro, para el hogar.', image:'assets/pascual/sinlactosa-desnatada-1l.png?v=2', width:263, height:760, alt:'Brik de leche desnatada sin lactosa Pascual de 1 litro'},
-        {name:'Sin lactosa semidesnatada · brik de 200 ml', description:'Formato pequeño de 200 ml de leche semidesnatada sin lactosa.', image:'assets/pascual/sinlactosa-semidesnatada-200ml.png', width:255, height:502, alt:'Brik de leche semidesnatada sin lactosa Pascual de 200 ml'}
+        {name:'Sin lactosa semidesnatada · brik de 200 ml', description:'Formato pequeño de 200 ml de leche semidesnatada sin lactosa.', image:'assets/pascual/sinlactosa-semidesnatada-200ml.png?v=2', width:306, height:600, alt:'Brik de leche semidesnatada sin lactosa Pascual de 200 ml'}
       ]
     },
     {
