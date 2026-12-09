@@ -18,7 +18,7 @@
   var PORTADA = {
     despensa: { a: { src: 'assets/despensa/portada-despensa-alimentacion.jpg', w: 1800, h: 800, alt: 'Mermeladas, tomate, pisto y conservas Helios sobre una repisa roja',
       txt: 'Marcas de siempre para tu tienda: conservas, mermeladas, tomate, legumbres, caldos y zumos.' } },
-    pascual: { a: { src: 'assets/pascual/portada-pascual-alimentacion.jpg?v=5', w: 2400, h: 1066, alt: 'Las tres leches Pascual en brik de 1 litro, desnatada, semidesnatada y entera, sobre una mesa de desayuno',
+    pascual: { a: { src: 'assets/pascual/portada-pascual-alimentacion.jpg?v=6', w: 2400, h: 1066, alt: 'Leche entera Pascual en botella y en brik de 1 litro sobre la mesa del desayuno familiar',
       txt: 'Leche en brik, Movit, batidos, yogures, flanes y natillas de Grupo Pascual.' } }
   };
   var DEFECTO = { despensa: 'ha', pascual: 'h' };

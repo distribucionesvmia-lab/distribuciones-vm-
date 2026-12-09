@@ -50,11 +50,6 @@ window.ProductWorld.init({
       product: {name:'Leche Pascual Extra Crème · 1,5 L, con jarra de leche', image:'assets/pascual/extra-creme-botella-jarra-v3.png', width:766, height:1000, alt:'Botella de Leche Pascual Profesional Extra Crème de 1,5 litros y, a su lado, una jarra negra de espumar con el logo Leche Pascual uperisada Extra Creme Selección'}
     },
     {
-      template: 'ambiente', id: 'leche-hogar-banner', family: 'Leche Alimentación', label: 'Leche', color: '#e4ecf6', ink: '#12305a',
-      image: 'assets/pascual/leche-entera-familia.jpg', width: 1296, height: 600,
-      alt: 'Leche entera Pascual en botella y en brik de 1 litro sobre la mesa del desayuno familiar'
-    },
-    {
       template: 'lineup', id: 'leche-hogar', family: 'Leche Alimentación', color: '#e4ecf6', ink: '#12305a',
       eyebrow: 'Botella de 1,5 litros · para el hogar', title: 'Leche Pascual para el hogar.',
       variants: [
