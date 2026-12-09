@@ -190,9 +190,9 @@ window.ProductWorld.init({
         {name:'Tomate frito Orlando · lata de 4,1 kg', description:'Tomate frito Orlando en lata de 4,1 kilos.'},
         {name:'Arroz Sos', description:'Arroz de la marca Sos, en paquete.', image:D+'arroz-sos-1kg.jpg', width:419, height:760, alt:'Paquete de arroz Sos'},
         {name:'Arroz Brillante · 1 kg', description:'Arroz largo parboiled Brillante, categoría I, en caja de 1 kilo.', image:D+'arroz-brillante-1kg.jpg', width:588, height:760, alt:'Caja de 1 kg de arroz Brillante'},
-        {name:'Azúcar Azucarera · 1 kg', description:'Azúcar blanco de La Azucarera, en formato de 1 kilo.'},
-        {name:'Maicena', description:'Maicena, para espesar salsas, cremas y postres.'},
-        {name:'Harina Gallo · 1 kg', description:'Harina Gallo en formato de 1 kilo.'},
+        {name:'Azúcar Azucarera · 1 kg', description:'Azúcar blanco de La Azucarera, en formato de 1 kilo.', image:D+'azucar-azucarera-1kg.jpg', width:496, height:760, alt:'Paquete de azúcar blanco Azucarera de 1 kg'},
+        {name:'Maicena', description:'Maicena, para espesar salsas, cremas y postres.', image:D+'maicena-250g.jpg', width:454, height:760, alt:'Caja de Maizena, harina fina de maíz'},
+        {name:'Harina Gallo · 1 kg', description:'Harina de trigo Gallo en formato de 1 kilo.', image:D+'harina-gallo-1kg.jpg', width:340, height:760, alt:'Paquete de harina de trigo Gallo de 1 kg'},
         {name:'Vino blanco Don Simón · brik de 1 L', description:'Vino blanco Don Simón en brik de 1 litro.', image:D+'don-simon-vino-blanco-1l.png', width:379, height:760, alt:'Brik de 1 litro de vino blanco Don Simón'},
         {name:'Vino tinto Don Simón · brik de 1 L', description:'Vino tinto Don Simón en brik de 1 litro.', image:D+'don-simon-vino-tinto-1l.png', width:380, height:760, alt:'Brik de 1 litro de vino tinto Don Simón'}
       ]
