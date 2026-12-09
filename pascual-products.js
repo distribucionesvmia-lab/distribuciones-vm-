@@ -99,7 +99,7 @@ window.ProductWorld.init({
       ]
     },
     {
-      template: 'lineup', id: 'batidos-vidrio', family: 'Batidos Pascual', fondo: 'assets/pascual/splash-rosa.jpg', color: '#f8efdb', ink: '#4a2a1a',
+      template: 'lineup', id: 'batidos-vidrio', family: 'Batidos Pascual', fondos: ['assets/pascual/splash-vainilla.jpg','assets/pascual/splash-chocolate.jpg','assets/pascual/splash-rosa.jpg','assets/pascual/splash-chocolate.jpg'], color: '#f8efdb', ink: '#4a2a1a',
       eyebrow: 'Batidos para hostelería · vidrio', title: 'Batidos Pascual, un formato único para el canal Horeca.',
       variants: [
         {name:'Batido de vainilla · vidrio de 200 ml', description:'Batido Pascual Intense de vainilla en botella de vidrio, para hostelería.', image:'assets/pascual/batido-vidrio-vainilla.png', width:211, height:729, alt:'Botella de vidrio de batido Pascual Intense de vainilla'},
