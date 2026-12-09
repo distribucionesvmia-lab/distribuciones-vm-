@@ -104,6 +104,11 @@ window.ProductWorld.init({
       ]
     },
     {
+      template: 'ambiente', id: 'batidos-brik-banner', family: 'Batidos en brik', label: 'Batidos', color: '#0a4296', ink: '#ffffff',
+      image: 'assets/pascual/batidos-nuevos-productos.jpg', width: 2000, height: 1065,
+      alt: 'Nuevos batidos Pascual sin azúcares añadidos ni edulcorantes: chocolate y fresa y plátano, con la vaca Pascual'
+    },
+    {
       template: 'lineup', id: 'batidos-brik', family: 'Batidos en brik', color: '#f5ead2', ink: '#4a2a1a',
       eyebrow: 'Brik de 200 ml y vaso · alimentación', title: 'Batidos en brik y en vaso, para llevar.',
       variants: [
