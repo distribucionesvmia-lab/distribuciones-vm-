@@ -105,10 +105,11 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', id: 'batidos-brik', family: 'Batidos en brik', color: '#f5ead2', ink: '#4a2a1a',
-      eyebrow: 'Brik de 200 ml · alimentación', title: 'Batidos en brik, para llevar.',
+      eyebrow: 'Brik de 200 ml y vaso · alimentación', title: 'Batidos en brik y en vaso, para llevar.',
       variants: [
         {name:'Batido de chocolate · brik de 200 ml', description:'Batido Pascual de chocolate en brik de 200 ml.', image:'assets/pascual/batido-brik-chocolate-200ml.png', width:225, height:440, alt:'Brik de batido Pascual de chocolate de 200 ml'},
-        {name:'Batido de fresa y plátano · brik de 200 ml', description:'Batido Pascual de fresa y plátano en brik de 200 ml.', image:'assets/pascual/batido-brik-fresa-platano-200ml.png', width:223, height:439, alt:'Brik de batido Pascual de fresa y plátano de 200 ml'}
+        {name:'Batido de fresa y plátano · brik de 200 ml', description:'Batido Pascual de fresa y plátano en brik de 200 ml.', image:'assets/pascual/batido-brik-fresa-platano-200ml.png', width:223, height:439, alt:'Brik de batido Pascual de fresa y plátano de 200 ml'},
+        {name:'ColaCao Shake · vaso', description:'Batido ColaCao Shake en vaso, listo para llevar.'}
       ]
     },
     {
@@ -157,6 +158,18 @@ window.ProductWorld.init({
         {name:'Barista Avena', duo:true, description:'Bebida de avena Vivesoy Barista.', image:'assets/pascual/vivesoy-barista-avena-jarra.png', width:935, height:856, alt:'Envase original Vivesoy Barista Avena de 1 litro y, a su lado, una jarra de espumar con el logo Vivesoy bebida de avena'},
         {name:'Barista Almendras', description:'Bebida de almendras sin azúcar Vivesoy Barista.', image:'assets/pascual/vivesoy-barista-almendras.png', width:151, height:422, alt:'Envase original Vivesoy Barista Almendras sin azúcar de 1 litro'},
         {name:'Sin lactosa Barista', duo:true, kicker:'Pascual Profesional', description:'Leche Pascual Profesional sin lactosa semidesnatada Barista, 1 L.', image:'assets/pascual/sinlactosa-barista-jarra.png', width:955, height:856, alt:'Brik de leche Pascual Profesional sin lactosa semidesnatada Barista de 1 litro y, a su lado, una jarra de espumar azul de Pascual leche sin lactosa semidesnatada'}
+      ]
+    },
+    {
+      template: 'lineup', id: 'vivesoy-bebidas', family: 'Vivesoy Bebidas', color: '#e9eacb', ink: '#214b32',
+      eyebrow: 'Bebidas vegetales · alimentación', title: 'Vivesoy. Bebidas vegetales.',
+      note: 'Bebida de soja, avena y almendra Vivesoy, también en formato de 200 ml. Imágenes pendientes de la marca.',
+      variants: [
+        {name:'Bebida de soja original · Vivesoy', description:'Bebida de soja Vivesoy, sabor original.'},
+        {name:'Bebida de soja sin azúcar · Vivesoy', description:'Bebida de soja Vivesoy sin azúcares añadidos.'},
+        {name:'Bebida de avena · Vivesoy', description:'Bebida de avena Vivesoy.'},
+        {name:'Bebida de almendra · Vivesoy', description:'Bebida de almendra Vivesoy.'},
+        {name:'Bebida de soja · 200 ml', description:'Bebida de soja Vivesoy en formato individual de 200 ml.'}
       ]
     },
     {

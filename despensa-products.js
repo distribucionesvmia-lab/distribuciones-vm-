@@ -2,7 +2,7 @@
 const D = 'assets/despensa/';
 window.ProductWorld.init({
   mount: '#familias',
-  order: ['Carbonell','Gallina Blanca','Helios','Calvo','Don Simón','Villa Campo','Luengo','Prima','Básicos de cocina','Pasta Gallo','Cervezas y refrescos','Borges','Carmencita','La Ballena'],
+  order: ['Carbonell','Gallina Blanca','Pasta El Pavo','Helios','Calvo','Don Simón','Villa Campo','Luengo','Prima','Básicos de cocina','Pasta Gallo','Cervezas y refrescos','Borges','Carmencita','La Ballena'],
   sections: [
     {
       template: 'editorial', id: 'calvo-alimentacion-recetas', gridId: 'calvo-recetas', family: 'Calvo', color: '#fbf6e8', ink: '#1f5a3a', columns: 3,
@@ -105,6 +105,18 @@ window.ProductWorld.init({
       ]
     },
     {
+      template: 'lineup', id: 'pasta-el-pavo', family: 'Pasta El Pavo', color: '#f6e3b4', ink: '#6b1a12',
+      eyebrow: 'Pasta para hostelería', title: 'Pasta El Pavo, en formato de cocina.',
+      note: 'Pasta El Pavo en bolsa de 5 kg, caja de 6 kg, formato de 1 kg y vegetal en 3 kg. Imágenes pendientes de la marca.',
+      variants: [
+        {name:'Garbanzo · bolsa de 5 kg', description:'Pasta El Pavo, garbanzo, bolsa de 5 kilos.'},
+        {name:'Fideo · bolsa de 5 kg', description:'Pasta El Pavo, fideo, bolsa de 5 kilos.'},
+        {name:'Espagueti · caja de 6 kg', description:'Pasta El Pavo, espagueti, caja de 6 kilos (formato de 1 kg).'},
+        {name:'Espagueti · formato de 1 kg', description:'Pasta El Pavo, espagueti, paquete de 1 kilo.'},
+        {name:'Vegetal · 3 kg', description:'Pasta El Pavo, vegetal, formato de 3 kilos.'}
+      ]
+    },
+    {
       template: 'editorial', family: 'Helios', color: '#c7c9b3', ink: '#1b3d25', columns: 3,
       logo: {image:D+'helios-logo.png', width:524, height:194, alt:'Helios'},
       eyebrow: 'Helios', title: 'El sabor del origen.',
@@ -166,8 +178,8 @@ window.ProductWorld.init({
       eyebrow: 'Tomate, arroz, azúcar, harina y vino', title: 'Los básicos de tu cocina.',
       note: 'Tomate frito y triturado Orlando, arroz Sos, azúcar de la Azucarera, maicena, harina Gallo y vino Don Simón en brik: lo de todos los días, en formato de hostelería. Imágenes pendientes de las marcas.',
       variants: [
-        {name:'Tomate frito Orlando · brik de 2 L', description:'Tomate frito Orlando en brik de 2 litros.'},
-        {name:'Tomate triturado Orlando · brik de 2 L', description:'Tomate triturado Orlando en brik de 2 litros.'},
+        {name:'Tomate frito Orlando · brik de 2,1 L', description:'Tomate frito Orlando en brik de 2,1 litros.'},
+        {name:'Tomate triturado Orlando · brik de 2,1 L', description:'Tomate triturado Orlando en brik de 2,1 litros.'},
         {name:'Tomate frito Orlando · lata de 4,1 kg', description:'Tomate frito Orlando en lata de 4,1 kilos.'},
         {name:'Arroz Sos', description:'Arroz de la marca Sos.'},
         {name:'Azúcar Azucarera · 1 kg', description:'Azúcar blanco de La Azucarera, en formato de 1 kilo.'},

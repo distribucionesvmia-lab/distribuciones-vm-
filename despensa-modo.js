@@ -6,10 +6,10 @@
     ['carbonell', 'h'], ['gallina-blanca', 'h'],
     ['helios-el-sabor', 'ha'], ['helios-formato-individual', 'h'], ['helios-tomate-frito-3-kg', 'h'], ['helios-', 'a'],
     ['calvo-formatos', 'h'], ['calvo-destacado', 'a'], ['calvo-mejillones', 'a'], ['calvo-alimentacion', 'a'], ['calvo-hosteleria', 'h'], ['calvo', 'a'],
-    ['don-simon', 'a'], ['villa-campo', 'h'], ['luengo-video', 'ha'], ['luengo-frascos', 'a'], ['luengo', 'h'], ['basicos-cocina', 'h'], ['pasta-gallo', 'a'], ['cerveza-refrescos', 'a'], ['prima-botes', 'a'], ['prima', 'h'], ['borges', 'h'], ['carmencita', 'h'], ['la-ballena', 'ha']
+    ['don-simon', 'a'], ['villa-campo', 'h'], ['luengo-video', 'ha'], ['luengo-frascos', 'a'], ['luengo', 'h'], ['basicos-cocina', 'h'], ['pasta-el-pavo', 'h'], ['pasta-gallo', 'a'], ['cerveza-refrescos', 'a'], ['prima-botes', 'a'], ['prima', 'h'], ['borges', 'h'], ['carmencita', 'h'], ['la-ballena', 'ha']
   ],
     pascual: [
-      ['leche-hogar', 'a'], ['leche-brik', 'a'], ['sin-lactosa', 'a'], ['movit', 'a'], ['batidos-brik', 'a'],
+      ['leche-hogar', 'a'], ['leche-brik', 'a'], ['sin-lactosa', 'a'], ['movit', 'a'], ['batidos-brik', 'a'], ['vivesoy-bebidas', 'a'],
       ['natas-mantequilla-hogar', 'a'], ['yogures-hosteleria', 'h'], ['yogures', 'a'], ['flan-natillas', 'a'],
       ['bifrutas-hogar', 'a'], ['bifrutas', 'h'], ['zumos', 'h']
     ]
