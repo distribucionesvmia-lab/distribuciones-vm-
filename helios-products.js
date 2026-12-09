@@ -347,12 +347,12 @@ window.HELIOS_SECTIONS = [
  },
  {
   "template": "lineup",
-  "family": "Helios · Tomate frito 3 kg",
+  "family": "Helios · Tomate frito",
   "color": "#fbe0d4",
   "ink": "#7a2112",
   "eyebrow": "Para la cocina profesional",
   "title": "Tomate frito en formato grande",
-  "note": "Helios, en envase de 3 kg para el servicio diario.",
+  "note": "Helios, en lata de 3 kg y en tarro de cristal de 570 g, para el servicio diario.",
   "variants": [
    {
     "name": "Tomate frito · 3 kg",
@@ -361,6 +361,14 @@ window.HELIOS_SECTIONS = [
     "width": 720,
     "height": 720,
     "alt": "Helios Tomate frito 3 kg"
+   },
+   {
+    "name": "Tomate frito · 570 g",
+    "description": "Tomate frito en formato familiar.",
+    "image": "assets/despensa/helios/tomate-frito-570g.png",
+    "width": 249,
+    "height": 465,
+    "alt": "Tomate frito · 570 g, Helios"
    }
   ],
   "id": "helios-tomate-frito-3-kg"
