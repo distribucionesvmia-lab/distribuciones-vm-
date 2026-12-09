@@ -1,21 +1,31 @@
 /* Despensa: dos páginas en una — Hostelería y Alimentación */
 (function () {
-  var AUD = [ // [prefijo del id, 'h' hostelería, 'a' alimentación]
+  var PAGINA = /pascual/.test(location.pathname) ? 'pascual' : 'despensa';
+  var MAPAS = {
+    despensa: [ // [prefijo del id, 'h' hostelería, 'a' alimentación]
     ['carbonell', 'h'], ['gallina-blanca', 'h'],
     ['helios-el-sabor', 'ha'], ['helios-formato-individual', 'h'], ['helios-tomate-frito-3-kg', 'h'], ['helios-', 'a'],
     ['calvo-formatos', 'h'], ['calvo-destacado', 'a'], ['calvo-mejillones', 'a'], ['calvo-alimentacion', 'a'], ['calvo-hosteleria', 'h'], ['calvo', 'a'],
     ['villa-campo', 'h'], ['luengo-video', 'ha'], ['luengo-frascos', 'a'], ['luengo', 'h'], ['prima-botes', 'a'], ['prima', 'h'], ['borges', 'h'], ['carmencita', 'h'], ['la-ballena', 'ha']
-  ];
+  ],
+    pascual: [
+      ['leche-hogar', 'a'], ['leche-brik', 'a'], ['sin-lactosa', 'a'], ['movit', 'a'], ['batidos-brik', 'a'],
+      ['natas-mantequilla-hogar', 'a'], ['yogures', 'a'], ['flan-natillas', 'a'],
+      ['bifrutas', 'ha'], ['zumos', 'ha']
+    ]
+  };
+  var DEFECTO = { despensa: 'ha', pascual: 'h' };
+  var AUD = MAPAS[PAGINA];
   var mount = document.getElementById('familias');
   var nav = document.querySelector('.sh-sub.ds-modo');
   if (!mount || !nav) return;
-  var COPY = {
+  var COPY = PAGINA === 'pascual' ? { h: 'Leche, barra y carta', a: 'Lácteos para tu tienda' } : {
     h: 'Una selección para hostelería',
     a: 'Una selección para tu tienda'
   };
   function audOf(id) {
     for (var i = 0; i < AUD.length; i++) if (id.indexOf(AUD[i][0]) === 0) return AUD[i][1];
-    return 'ha';
+    return DEFECTO[PAGINA];
   }
   function apply(mode, scroll) {
     var scenes = mount.querySelectorAll(':scope > .pw-scene');

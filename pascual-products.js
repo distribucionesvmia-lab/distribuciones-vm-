@@ -112,17 +112,25 @@ window.ProductWorld.init({
       ]
     },
     {
+      template: 'lineup', id: 'natas-mantequilla-hogar', family: 'Natas y mantequillas Pascual', color: '#e6eef7', ink: '#17305a',
+      eyebrow: 'Formatos pequeños · nata y mantequilla', title: 'Nata y mantequilla, para el día a día.',
+      variants: [
+        {name:'Nata para montar · 500 ml', description:'Nata Pascual para montar, con un 35 % de materia grasa, en formato de 500 ml.', image:'assets/pascual/nata-montar-500ml.png', width:198, height:328, alt:'Brik de nata Pascual para montar de 500 ml'},
+        {name:'Nata para cocinar · 500 ml', description:'Nata Pascual para cocinar, con un 18 % de materia grasa, en formato de 500 ml.', image:'assets/pascual/nata-cocinar-500ml.png', width:198, height:328, alt:'Brik de nata Pascual para cocinar de 500 ml'},
+        {name:'Nata para cocinar · 200 ml', description:'Nata Pascual para cocinar, con un 18 % de materia grasa, en formato de 200 ml.', image:'assets/pascual/nata-cocinar-200ml.png', width:173, height:338, alt:'Brik de nata Pascual para cocinar de 200 ml'},
+        {name:'Nata montada · spray · 250 g', description:'Nata montada azucarada Pascual en spray, lista para usar, en formato de 250 g.', image:'assets/pascual/nata-montada-spray.png', width:123, height:496, alt:'Spray de nata montada azucarada Pascual de 250 g'},
+        {name:'Mantequilla en pastilla · 250 g', description:'Mantequilla Pascual en pastilla de 250 g.', image:'assets/pascual/mantequilla-pastilla-250g.png?v=2', width:510, height:288, alt:'Pastilla de mantequilla Pascual de 250 g'},
+        {name:'Mantequilla en tarrina · sin sal', description:'Mantequilla Pascual en tarrina, sin sal.', image:'assets/pascual/mantequilla-tarrina-sin-sal.png', width:235, height:127, alt:'Tarrina de mantequilla Pascual sin sal'}
+      ]
+    },
+    {
       template: 'lineup', id: 'natas', family: 'Natas y huevo Pascual', color: '#e6eef7', ink: '#17305a',
       eyebrow: 'Para repostería y cocina', title: 'Nata y huevo líquido, para montar y cocinar.',
       variants: [
         {name:'Nata repostera · 1 L · 38 % M.G.', description:'Nata UHT repostera de Pascual Profesional, con un 38 % de materia grasa, en formato de 1 litro (caja de 6). Para repostería y obradores: al tener más grasa, según la ficha del fabricante, monta mejor y es más estable.', image:'assets/pascual/nata-liquida-1l-38.png', width:175, height:503, alt:'Brik de nata especial repostería Pascual Profesional de 1 litro con un 38 por ciento de materia grasa'},
         {name:'Nata para montar · 1 L', description:'Nata Pascual para montar, con un 35 % de materia grasa, en formato de 1 litro.', image:'assets/pascual/nata-montar-1l.png', width:175, height:503, alt:'Brik de nata Pascual para montar de 1 litro'},
-        {name:'Nata para montar · 500 ml', description:'Nata Pascual para montar, con un 35 % de materia grasa, en formato de 500 ml.', image:'assets/pascual/nata-montar-500ml.png', width:198, height:328, alt:'Brik de nata Pascual para montar de 500 ml'},
         {name:'Nata para cocinar · 1 L', description:'Nata Pascual para cocinar, con un 18 % de materia grasa, en formato de 1 litro.', image:'assets/pascual/nata-cocinar-1l.png', width:175, height:503, alt:'Brik de nata Pascual para cocinar de 1 litro'},
-        {name:'Nata para cocinar · 500 ml', description:'Nata Pascual para cocinar, con un 18 % de materia grasa, en formato de 500 ml.', image:'assets/pascual/nata-cocinar-500ml.png', width:198, height:328, alt:'Brik de nata Pascual para cocinar de 500 ml'},
-        {name:'Nata para cocinar · 200 ml', description:'Nata Pascual para cocinar, con un 18 % de materia grasa, en formato de 200 ml.', image:'assets/pascual/nata-cocinar-200ml.png', width:173, height:338, alt:'Brik de nata Pascual para cocinar de 200 ml'},
         {name:'Nata montada · spray · 500 g', description:'Nata montada azucarada Pascual en spray, lista para usar, en formato de 500 g.', image:'assets/pascual/nata-montada-spray-500g.png', width:186, height:886, alt:'Spray de nata montada azucarada Pascual de 500 g'},
-        {name:'Nata montada · spray · 250 g', description:'Nata montada azucarada Pascual en spray, lista para usar, en formato de 250 g.', image:'assets/pascual/nata-montada-spray.png', width:123, height:496, alt:'Spray de nata montada azucarada Pascual de 250 g'},
         {name:'Huevo líquido pasteurizado · Hostelería', description:'Huevo líquido pasteurizado Pascual Hostelería, elaborado sólo con huevos y sin conservantes. Equivale a unos 20 huevos. Conservar en refrigeración entre 0 y 4 °C.', image:'assets/pascual/huevo-liquido.png', width:242, height:391, alt:'Brik de huevo líquido pasteurizado Pascual Hostelería'},
         {name:'Yema líquida pasteurizada · Hostelería', description:'Yema líquida pasteurizada Pascual Hostelería, elaborada sólo con huevos y sin conservantes. Equivale a unas 60 yemas de huevo. Conservar en refrigeración entre 0 y 4 °C.', image:'assets/pascual/huevo-yema-liquida.png', width:242, height:391, alt:'Brik de yema líquida pasteurizada Pascual Hostelería'},
         {name:'Clara líquida pasteurizada · Hostelería', description:'Clara líquida pasteurizada Pascual Hostelería, elaborada sólo con huevos y sin conservantes. Equivale a unas 30 claras de huevo. Conservar en refrigeración entre 0 y 4 °C.', image:'assets/pascual/huevo-clara-liquida.png', width:242, height:391, alt:'Brik de clara líquida pasteurizada Pascual Hostelería'}
@@ -132,10 +140,8 @@ window.ProductWorld.init({
       template: 'lineup', id: 'mantequillas', family: 'Mantequillas Pascual', color: '#f7ecc4', ink: '#5a4310',
       eyebrow: 'Pastilla, tarrina y porciones', title: 'Mantequilla, miel y mermelada.',
       variants: [
-        {name:'Mantequilla en pastilla · 250 g', description:'Mantequilla Pascual en pastilla de 250 g.', image:'assets/pascual/mantequilla-pastilla-250g.png?v=2', width:510, height:288, alt:'Pastilla de mantequilla Pascual de 250 g'},
         {name:'Mantequilla en pastilla · 500 g', description:'Mantequilla Pascual en pastilla de 500 g.', image:'assets/pascual/mantequilla-pastilla-500g.png?v=2', width:521, height:337, alt:'Pastilla de mantequilla Pascual de 500 g'},
         {name:'Mantequilla Original en bloque · 5 kg', description:'Mantequilla Pascual Original en bloque de 5 kg, en caja.', image:'assets/pascual/mantequilla-bloque-5kg.png?v=2', width:1082, height:698, alt:'Caja de 5 kg de mantequilla Pascual Original en bloque'},
-        {name:'Mantequilla en tarrina · sin sal', description:'Mantequilla Pascual en tarrina, sin sal.', image:'assets/pascual/mantequilla-tarrina-sin-sal.png', width:235, height:127, alt:'Tarrina de mantequilla Pascual sin sal'},
         {name:'Mantequilla micro · tarrina de 10 g', description:'Mantequilla Pascual Original en tarrina individual de 10 g. Caja de 280 unidades (2,8 kg).', image:'assets/pascual/mantequilla-micro-caja-tarrina.png', width:1000, height:766, alt:'Caja de 280 tarrinas de mantequilla Pascual y, delante, una tarrina individual de 10 g'},
         {name:'Miel de flores · porción de 15 g', description:'Porción individual de miel de flores Pascual Essential.', image:'assets/pascual/porcion-miel-flores-15g.png', width:413, height:248, alt:'Porción de miel de flores Pascual Essential de 15 g'},
         {name:'Mermelada de melocotón · porción de 25 g', description:'Porción individual de mermelada extra de melocotón Pascual Essential.', image:'assets/pascual/porcion-mermelada-melocoton-25g.png', width:410, height:248, alt:'Porción de mermelada de melocotón Pascual Essential de 25 g'},
