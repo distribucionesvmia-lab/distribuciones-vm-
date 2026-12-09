@@ -36,9 +36,14 @@
       media:[{src:X+'oscar-mayer_salchichas-jumbo-y-bacon-en-lonchas.png', w:720, h:720, alt:'Salchichas Jumbo Oscar Mayer', cls:'rf-m-hero'}] },
     { id:'quesos', n:'07', chip:'Quesos', kicker:'Reny Picot', title:'Quesos',
       lead:'Queso para untar, queso de Burgos, mozzarella, rallados y lonchas. Y, de Reny Picot, natillas y chocolate a la taza.',
+      leadH:'Queso para untar en cubos de 2 y 5 kg, queso de Burgos en brik de 1 kg y queso rallado en hilo, para hostelería.', leadA:'Queso de Burgos, lonchas, rallados, mozzarella y Tranchetes. Y, de Reny Picot, natillas y chocolate a la taza.',
       media:[
         {src:B+'reny-picot-logo.png', w:212, h:62, alt:'Reny Picot', cls:'rf-m-brand'},
         {src:B+'reny-picot-bodegon.png', w:1256, h:610, alt:'Reny Picot de hostelería: queso crema para untar en cubos de 2 y 5 kg, queso fresco de 1 kg, queso de Burgos en pack de 4, queso rallado, natillas de vainilla y chocolate a la taza', cls:'rf-m-hero rf-m-cut'}
+      ],
+      mediaA:[
+        {src:B+'reny-picot-logo.png', w:212, h:62, alt:'Reny Picot', cls:'rf-m-brand'},
+        {src:B+'reny-picot-bodegon-alimentacion.png', w:1256, h:359, alt:'Reny Picot de alimentación: queso de Burgos en pack de 4, queso en lonchas, queso rallado en hilo, mozzarella, Tranchetes, natillas de vainilla y chocolate a la taza', cls:'rf-m-hero rf-m-cut'}
       ] },
     { id:'pozo', n:'08', chip:'El Pozo', kicker:'El Pozo', title:'El Pozo',
       lead:'Bacon, paleta, taquitos de jamón y salchichas para hostelería, y jamón en formato sobre para alimentación.', leadH:'Bacon, paleta, taquitos de jamón y salchichas para hostelería.', leadA:'Jamón curado, jamón cocido y taquitos en formatos pequeños.',
@@ -148,7 +153,7 @@
     return `<li${p.id ? ` id="${esc(p.id)}"` : ''} class="rf-card${p.image ? ' has-img' : ''}${p.plato ? ' has-plato' : ''}${p.peek ? ' has-peek' : ''}"${p.peek ? ' tabindex="0"' : ''}>${p.image ? `<figure class="rf-thumb"><img src="${esc(p.image)}" alt="${esc(p.alt || p.name)}" width="${p.w || 600}" height="${p.h || 600}" loading="lazy" decoding="async">${p.cap ? `<figcaption>${esc(p.cap)}</figcaption>` : ''}</figure>` : ''}<div class="rf-card-body">${showBrand ? `<span class="rf-brand">${esc(p.brand)}</span>` : ''}<h4>${esc(title)}</h4>${fmt ? `<p class="rf-fmt">${esc(fmt)}</p>` : ''}${p.plato ? `<p class="rf-plato"><b>Sugerencia de plato:</b> ${esc(p.plato)}</p>` : ''}${price(p)}</div>${p.peek ? `<figure class="rf-peek" aria-hidden="true" style="--pa:${p.pw || 1}/${p.ph || 3}"><img src="${esc(p.peek)}" alt="${esc(p.peekAlt || p.name)}" width="${p.pw || 200}" height="${p.ph || 600}" loading="lazy" decoding="async"></figure>` : ''}</li>`;
   };
   const list = (items, showBrand) => `<ul class="rf-grid">${items.map(p => card(p, showBrand)).join('')}</ul>`;
-  const media = b => `<div class="rf-media${b.mosaic ? ' is-mosaic' : ''}">${b.media.map(m => `<img class="${esc(m.cls || '')}" src="${esc(m.src)}" alt="${esc(m.alt)}" width="${m.w}" height="${m.h}" loading="lazy" decoding="async">`).join('')}</div>`;
+  const media = b => `<div class="rf-media${b.mosaic ? ' is-mosaic' : ''}">${(modo === 'a' && b.mediaA || b.media).map(m => `<img class="${esc(m.cls || '')}" src="${esc(m.src)}" alt="${esc(m.alt)}" width="${m.w}" height="${m.h}" loading="lazy" decoding="async">`).join('')}</div>`;
 
   function render() {
     const q = search.value.trim().toLocaleLowerCase('es');

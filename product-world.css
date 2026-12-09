@@ -644,3 +644,7 @@ a.pw-e-sug:hover{transform:translateY(-2px)}
 
 /* en móvil, la foto fija de cada referencia se queda justo debajo de la mini cabecera Hostelería / Alimentación */
 html[data-despensa] .pw-mobile-anim .pw-e-art,html[data-despensa] .pw-mobile-anim .pw-e-art:has(.pw-e-multi){top:calc(var(--ds-bottom,140px) - 1px)}
+
+/* Baristas / carruseles con la mini cabecera Hostelería-Alimentación: la barra ocupa sitio, así que los paneles son más bajos y no se cortan */
+@media(min-width:761px){html[data-despensa] .pw-b-panel{--ph:clamp(200px,calc(100svh - var(--ds-bottom,163px) - 262px),560px)!important;height:var(--ph)!important}}
+@media(min-width:761px) and (max-width:1100px){html[data-despensa] .pw-b-panel{--ph:clamp(180px,calc(100svh - var(--ds-bottom,163px) - 335px),560px)!important}}
