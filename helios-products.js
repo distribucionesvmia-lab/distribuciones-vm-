@@ -474,12 +474,12 @@ window.HELIOS_SECTIONS = [
     "alt": "Tomate frito Mediterráneo · 560 g, Helios"
    },
    {
-    "name": "Tomate para untar · pack 2 × 140 g",
-    "description": "Tomate para untar en estuche de dos unidades.",
+    "name": "Tomate triturado para untar · pack 2 × 140 g",
+    "description": "Tomate triturado con aceite de oliva virgen extra, en estuche de dos tarros.",
     "image": "assets/despensa/helios/tomate-para-untar-pack-2-uds.png",
     "width": 447,
     "height": 404,
-    "alt": "Tomate para untar · pack 2 × 140 g, Helios"
+    "alt": "Tomate triturado para untar · pack 2 × 140 g, Helios"
    },
    {
     "name": "Salsa de tomate casera · 300 g",
