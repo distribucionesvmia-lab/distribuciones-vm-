@@ -200,8 +200,8 @@ window.ProductWorld.init({
     },
     {
       template: 'hero', id: 'yogures-hosteleria', family: 'Yogures Pascual', label: 'Yogures', color: '#fbe8e6', ink: '#7a1218',
-      eyebrow: 'Para el postre del menú', title: 'Yogures, para el menú.',
-      description: 'Yogures Pascual en pack de 4 × 120 g, en varios sabores: natural, natural azucarado, griego, fresa, limón, macedonia y más. Una referencia sencilla para el postre del menú del día o el desayuno.',
+      eyebrow: 'Para el menú y la repostería', title: 'Yogures, para el menú y el obrador.',
+      description: 'Yogures Pascual en pack de 4 × 120 g, en varios sabores: natural, natural azucarado, griego, fresa, limón, macedonia y más. Para el postre del menú del día, para el bizcocho de yogur o de limón y para las tartas que llevan yogur.',
       backword: 'YOGUR', bottom: 'Yogures varios · packs de 4 × 120 g',
       product: {name:'Yogures Pascual · packs de 4', image:'assets/pascual/yogures-bodegon-hosteleria.png', width:1338, height:204, wide:true, alt:'Packs de cuatro yogures Pascual de fresa, limón, macedonia, natural, natural azucarado y griego'}
     },
