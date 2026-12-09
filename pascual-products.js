@@ -172,12 +172,16 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', id: 'bifrutas-hogar', family: 'Bifrutas', color: '#ffd9b0', ink: '#6b2f0e',
-      eyebrow: 'Sabor Original', title: 'Bifrutas, en 200 ml y en litro.',
-      note: 'Packs de 6 briks de 200 ml y brik de 1 litro',
+      eyebrow: 'Sabor Original', title: 'Bifrutas, en pack y en litro.',
+      note: 'Packs de 3 briks de 330 ml, packs de 6 briks de 200 ml y brik de 1 litro',
       variants: [
         {name:'Tropical · pack de 6 × 200 ml', description:'Bifrutas Sabor Original Tropical, con vitaminas A, C y E, en pack de 6 briks de 200 ml.', image:'assets/pascual/bifrutas-tropical-pack6-200ml.png', width:700, height:516, alt:'Pack de 6 briks de Bifrutas Sabor Original Tropical de 200 ml'},
         {name:'Tropical · 1 L', description:'Bifrutas Sabor Original Tropical, con vitaminas A, C y E, en brik de 1 litro.', image:'assets/pascual/bifrutas-tropical-brik-grande.png', width:188, height:500, alt:'Brik de 1 litro de Bifrutas Sabor Original Tropical'},
-        {name:'Mediterráneo · pack de 6 × 200 ml', description:'Bifrutas Sabor Original Mediterráneo, con vitaminas A, C y E, en pack de 6 briks de 200 ml.', image:'assets/pascual/bifrutas-mediterraneo-pack6-200ml.png', width:700, height:516, alt:'Pack de 6 briks de Bifrutas Sabor Original Mediterráneo de 200 ml'}
+        {name:'Mediterráneo · pack de 6 × 200 ml', description:'Bifrutas Sabor Original Mediterráneo, con vitaminas A, C y E, en pack de 6 briks de 200 ml.', image:'assets/pascual/bifrutas-mediterraneo-pack6-200ml.png', width:700, height:516, alt:'Pack de 6 briks de Bifrutas Sabor Original Mediterráneo de 200 ml'},
+        {name:'Tropical · pack de 3 × 330 ml', description:'Bifrutas Sabor Original Tropical, con vitaminas A, C y E, en pack de 3 briks de 330 ml.', image:'assets/pascual/bifrutas-tropical-pack3-330ml.png', width:620, height:534, alt:'Pack de 3 briks de Bifrutas Tropical de 330 ml'},
+        {name:'Paraíso · pack de 3 × 330 ml', description:'Bifrutas Sabor Original Paraíso, con vitaminas A, C y E, en pack de 3 briks de 330 ml.', image:'assets/pascual/bifrutas-paraiso-pack3-330ml.png', width:607, height:525, alt:'Pack de 3 briks de Bifrutas Paraíso de 330 ml'},
+        {name:'Pacífico · pack de 3 × 330 ml', description:'Bifrutas Sabor Original Pacífico, con vitaminas A, C y E, en pack de 3 briks de 330 ml.', image:'assets/pascual/bifrutas-pacifico-pack3-330ml.png', width:613, height:532, alt:'Pack de 3 briks de Bifrutas Pacífico de 330 ml'},
+        {name:'Mediterráneo · pack de 3 × 330 ml', description:'Bifrutas Sabor Original Mediterráneo, con vitaminas A, C y E, en pack de 3 briks de 330 ml.', image:'assets/pascual/bifrutas-mediterraneo-pack3-330ml.png', width:613, height:531, alt:'Pack de 3 briks de Bifrutas Mediterráneo de 330 ml'}
       ]
     },
     {
