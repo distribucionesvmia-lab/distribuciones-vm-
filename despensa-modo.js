@@ -3,7 +3,7 @@
   var AUD = [ // [prefijo del id, 'h' hostelería, 'a' alimentación]
     ['carbonell', 'h'], ['gallina-blanca', 'h'],
     ['helios-el-sabor', 'ha'], ['helios-formato-individual', 'h'], ['helios-', 'a'],
-    ['calvo-formatos', 'h'], ['calvo-destacado', 'a'], ['calvo-mejillones', 'a'], ['calvo-alimentacion', 'a'], ['calvo', 'ha'],
+    ['calvo-formatos', 'h'], ['calvo-destacado', 'a'], ['calvo-mejillones', 'a'], ['calvo-alimentacion', 'a'], ['calvo', 'a'],
     ['villa-campo', 'ha'], ['luengo', 'ha'], ['prima', 'h'], ['borges', 'h'], ['carmencita', 'h'], ['la-ballena', 'ha']
   ];
   var mount = document.getElementById('familias');
