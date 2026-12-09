@@ -67,7 +67,7 @@
     if (b) b.textContent = COPY[mode];
     document.documentElement.setAttribute('data-despensa', mode);
     try { localStorage.setItem('despensa-modo', mode); } catch (e) {}
-    if (window.ScrollTrigger) setTimeout(function () { window.ScrollTrigger.refresh(); }, 60);
+    setTimeout(function () { ajustarPaneles(); if (window.ScrollTrigger) window.ScrollTrigger.refresh(); }, 60);
     return true;
   }
 
@@ -163,6 +163,28 @@
     var mo = new MutationObserver(function () { if (init()) mo.disconnect(); });
     mo.observe(mount, { childList: true });
   }
+  /* altura de los paneles de los carruseles: lo que queda de pantalla bajo la cabecera, el título y el texto */
+  function ajustarPaneles() {
+    var bottom = parseFloat(document.documentElement.style.getPropertyValue('--ds-bottom')) || 140;
+    mount.querySelectorAll(':scope > .pw-b').forEach(function (s) {
+      if (s.hidden) return;
+      var st = s.querySelector('.pw-sticky'), w = s.querySelector('.pw-b-window');
+      if (!st || !w) return;
+      if (window.innerWidth < 761) { s.style.removeProperty('--phb'); return; }
+      var off = w.getBoundingClientRect().top - st.getBoundingClientRect().top;
+      var ph = Math.max(180, Math.min(560, window.innerHeight - bottom - off - 56));
+      s.style.setProperty('--phb', Math.round(ph) + 'px');
+    });
+  }
+  /* en tablet/móvil la barra del navegador se encoge al hacer scroll y cambia la altura: eso no debe recalcular nada (provocaba saltos) */
+  var vw = window.innerWidth, vh = window.innerHeight;
+  window.addEventListener('load', function () { setTimeout(ajustarPaneles, 50); });
+  ['resize', 'orientationchange'].forEach(function (ev) { window.addEventListener(ev, function () {
+    if (window.innerWidth === vw && Math.abs(window.innerHeight - vh) < 160) return;
+    vw = window.innerWidth; vh = window.innerHeight; setTimeout(ajustarPaneles, 50);
+  }); });
+  [300, 1000, 2500].forEach(function (ms) { setTimeout(ajustarPaneles, ms); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajustarPaneles);
   /* las posiciones de las escenas cambian cuando cargan las imágenes: se recalculan para que el scroll no se descuadre */
   document.documentElement.style.overflowAnchor = 'none';
   var rt; function recalcular() { clearTimeout(rt); rt = setTimeout(function () { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); }, 250); }

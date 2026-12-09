@@ -243,7 +243,7 @@
       document.body.classList.toggle('pw-static', staticMode && !mobile.matches);
       if (mobile.matches && !reduce.matches && 'IntersectionObserver' in window) setupMobile();
       if (staticMode) return;
-      gsap.registerPlugin(ScrollTrigger);
+      gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true });
       mount.querySelectorAll('.pw-scene').forEach(scene => {
         if (scene.classList.contains('pw-c')) {
           scene.querySelectorAll('.pw-c-item').forEach(el => triggers.push(ScrollTrigger.create({trigger:el,start:'top 86%',end:'top 35%',scrub:true,onUpdate:self=>el.style.setProperty('--reveal',self.progress.toFixed(3))})));
