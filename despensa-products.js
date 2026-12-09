@@ -55,6 +55,12 @@ window.ProductWorld.init({
       ]
     },
     {
+      template: 'video', id: 'calvo-video', family: 'Calvo · Vídeo', color: '#eaf1f8', ink: '#143a5e',
+      eyebrow: 'Vídeo de la marca', title: 'Calvo, vuelca fácil.',
+      note: 'Disfruta de la misma cantidad de atún, con el nuevo envase Vuelca Fácil.',
+      video: {src:'assets/video/calvo-vuelca-facil.mp4', poster:'assets/video/calvo-poster.png?v=2', title:'Calvo Vuelca Fácil: disfruta de la misma cantidad de atún', author:'Calvo', small:true}
+    },
+    {
       template: 'listado', id: 'calvo-alimentacion', family: 'Calvo · Alimentación', color: '#eaf1f8', ink: '#143a5e',
       logo: {image:'assets/despensa/calvo-logo.png', width:558, height:240, alt:'Calvo'},
       eyebrow: 'Alimentación', title: 'Conservas Calvo para tienda y supermercado.',
@@ -152,7 +158,8 @@ window.ProductWorld.init({
         {name:'Zumo concentrado de naranja · 1 L', description:'Zumo de naranja, de concentrado, en formato de 1 litro.'},
         {name:'Zumo concentrado de piña · 1 L', description:'Zumo de piña, de concentrado, en formato de 1 litro.'},
         {name:'Zumo concentrado de melocotón · 1 L', description:'Zumo de melocotón, de concentrado, en formato de 1 litro.'},
-        {name:'Zumo de piña · formato pequeño', description:'Zumo de piña en brik pequeño.'},
+        {name:'Zumo de piña, manzana y uva · brik de 200 ml, pack de 6', description:'Zumo Don Simón de piña, manzana y uva en brik de 200 ml, pack de 6.', image:'assets/despensa/don-simon-pina-manzana-uva-200-pack6.png', width:700, height:598, alt:'Pack de 6 briks de 200 ml de zumo Don Simón de piña, manzana y uva'},
+        {name:'Zumo de naranja · brik de 200 ml, pack de 6', description:'Zumo Don Simón de naranja en brik de 200 ml, pack de 6.', image:'assets/despensa/don-simon-naranja-200-pack6.png', width:700, height:592, alt:'Pack de 6 briks de 200 ml de zumo Don Simón de naranja'},
         {name:'Zumo de melocotón · formato pequeño', description:'Zumo de melocotón en brik pequeño.'}
       ]
     },
@@ -171,7 +178,7 @@ window.ProductWorld.init({
       description: 'Kétchup, mayonesa y mostaza Prima en bolsita individual, para servir en mesa, barra, terraza y reparto a domicilio.',
       bottom: 'Kétchup, mayonesa y mostaza',
       logo: {image:D+'prima-logo.png', width:430, height:280, alt:'Prima'},
-      product: {name:'Bolsitas monodosis Prima', image:'assets/despensa/prima/prima-monodosis-pendiente.png', width:1055, height:406, wide:true, alt:'Imagen pendiente de las bolsitas monodosis de Prima: kétchup, mayonesa y mostaza'}
+      product: {name:'Mayonesa Prima en bolsitas monodosis · caja de 220 bolsitas de 10 ml', image:'assets/despensa/prima/prima-mayonesa-caja-220.png?v=2', width:720, height:496, wide:true, alt:'Caja de 220 bolsitas de mayonesa Prima de 10 ml'}
     },
     {
       template: 'lineup', id: 'basicos-cocina', family: 'Básicos de cocina', color: '#f7e6d3', ink: '#7a1d10',
@@ -206,7 +213,7 @@ window.ProductWorld.init({
       eyebrow: 'Cerveza y refrescos en lata', title: 'Bien fría, en lata.',
       note: 'Mahou en lata y en litrona de cristal, y Coca-Cola Zero Zero en pack de 12. Imágenes pendientes de las marcas.',
       variants: [
-        {name:'Mahou 5 Estrellas · lata, pack de 12', description:'Cerveza Mahou 5 Estrellas en lata, pack de 12.'},
+        {name:'Mahou 5 Estrellas · pack de 12', description:'Cerveza Mahou 5 Estrellas, pack de 12.', image:'assets/despensa/mahou-5-estrellas-pack-12.png', width:700, height:539, alt:'Pack de 12 cervezas Mahou 5 Estrellas con una botella delante'},
         {name:'Mahou Clásica · lata, pack de 12', description:'Cerveza Mahou Clásica en lata, pack de 12.'},
         {name:'Mahou · litrona de cristal, 1 L', description:'Cerveza Mahou en botella de cristal de 1 litro.'},
         {name:'Coca-Cola Zero Zero · lata, pack de 12', description:'Coca-Cola Zero Zero en lata, pack de 12.'}

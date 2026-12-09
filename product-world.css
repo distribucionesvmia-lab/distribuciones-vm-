@@ -647,3 +647,13 @@ html[data-despensa] .pw-mobile-anim .pw-e-art,html[data-despensa] .pw-mobile-ani
 
 /* Carruseles (Baristas, Don Simón…) con la mini cabecera Hostelería-Alimentación: la altura de los paneles la calcula despensa-modo.js (--phb) para que quepan enteros en la pantalla */
 @media(min-width:761px){html[data-despensa] .pw-b-panel{--ph:var(--phb,clamp(200px,calc(100svh - var(--ds-bottom,163px) - 262px),560px))!important;height:var(--ph)!important}}
+
+/* foto de ambiente detrás del producto (p. ej. Pedras Limón) */
+.pw-d-image.has-fondo{position:relative}
+.pw-d-image .pw-d-fondo{position:absolute!important;inset:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover;object-position:50% 40%;border-radius:18px;opacity:.38;transform:none!important;z-index:0}
+.pw-d-image.has-fondo>img:not(.pw-d-fondo){position:relative;z-index:1}
+
+/* Prima monodosis: caja pequeña, centrada a la derecha en la banda del bodegón */
+.pw-a.is-wide .pw-a-product[src*="prima-mayonesa-caja"]{left:auto;right:14%;bottom:4%;width:min(44%,540px);transform:none;object-position:right bottom}
+/* vídeo de formato cuadrado y baja resolución: se muestra más pequeño y centrado */
+.pw-v-frame.is-small{width:min(100%,520px);margin-left:auto;margin-right:auto;border-radius:14px;overflow:hidden}

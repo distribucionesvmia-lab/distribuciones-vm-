@@ -169,7 +169,7 @@ window.ProductWorld.init({
         {name:'Bebida de soja sin azúcar · Vivesoy', description:'Bebida de soja Vivesoy sin azúcares añadidos.'},
         {name:'Bebida de avena · Vivesoy', description:'Bebida de avena Vivesoy.'},
         {name:'Bebida de almendra · Vivesoy', description:'Bebida de almendra Vivesoy.'},
-        {name:'Bebida de soja original · 200 ml', description:'Bebida de soja Vivesoy original en formato individual de 200 ml.'}
+        {name:'Bebida de soja original · 200 ml', description:'Bebida de soja Vivesoy original en formato individual de 200 ml.', image:'assets/despensa/vivesoy-soja-superior-pack3.png', width:300, height:264, alt:'Pack de 3 briks pequeños de bebida de soja Vivesoy'}
       ]
     },
     {
