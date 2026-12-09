@@ -218,7 +218,7 @@ window.ProductWorld.init({
       variants: [
         {name:'Alubia blanca · 5 kg', description:'Alubia blanca seca, de grano alargado, en formato de 5 kg.', image:'assets/despensa/luengo/luengo-alubia-blanca-5kg.png', width:300, height:600, alt:'Alubia blanca larga Luengo de 5 kg'},
         {name:'Garbanzo castellano · 5 kg', description:'Garbanzo seco en formato de 5 kg.', image:'assets/despensa/luengo/luengo-garbanzo-castellano-5kg.png', width:300, height:600, alt:'Luengo Garbanzo castellano 5 kg'},
-        {name:'Garbanzo pedrosillano · 5 kg', description:'Garbanzo pedrosillano seco en formato de 5 kg.', image:'assets/despensa/luengo/luengo-garbanzo-pedrosillano-5kg.png', width:300, height:600, alt:'Saco de garbanzo pedrosillano Luengo de 5 kg'},
+        {name:'Garbanzo pedrosillano · 5 kg', description:'Garbanzo pedrosillano seco en formato de 5 kg.', image:'assets/despensa/luengo/luengo-garbanzo-pedrosillano-5kg.png?v=2', width:300, height:600, alt:'Saco de garbanzo pedrosillano Luengo de 5 kg'},
         {name:'Lenteja castellana · 5 kg', description:'Lenteja castellana seca, de grano grande, en formato de 5 kg.', image:'assets/despensa/luengo/luengo-lenteja-castellana-5kg.png', width:300, height:600, alt:'Luengo Lenteja castellana 5 kg'},
         {name:'Lenteja pardina · 5 kg', description:'Lenteja pardina seca, de grano pequeño y piel fina, en formato de 5 kg.', image:'assets/despensa/luengo/luengo-lenteja-pardina-5kg.png', width:300, height:600, alt:'Lentejas pardina Luengo'},
         {name:'Alubia blanca cocida · lata de 3 kg', description:'Alubias blancas cocidas en formato de hostelería.', image:'assets/despensa/extra/luengo_alubia-blanca-cocida-lata-3kg.png', width:720, height:720, alt:'Luengo Alubia blanca cocida lata 3 kg'},
