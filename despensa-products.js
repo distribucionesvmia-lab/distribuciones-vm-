@@ -113,7 +113,7 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'pasta-el-pavo', family: 'Pasta El Pavo', color: '#f6e3b4', ink: '#6b1a12',
       eyebrow: 'Pasta para hostelería', title: 'Pasta El Pavo, en formato de cocina.',
-      note: 'Pasta El Pavo en bolsa de 5 kg, espagueti en caja de 6 kg (bolsas de 1 kg) vegetal en sacos de 3 kg y lasaña al huevo Gallo Horeca de 4,2 kg. Imágenes pendientes de la marca.',
+      note: 'Pasta El Pavo en bolsa de 5 kg, espagueti en caja de 6 kg (bolsas de 1 kg) vegetal en sacos de 3 kg y lasaña al huevo Gallo Horeca de 4,2 kg.',
       variants: [
         {name:'Macarrón · bolsa de 5 kg', description:'Pasta El Pavo, macarrón, bolsa de 5 kilos.'},
         {name:'Fideo · bolsa de 5 kg', description:'Pasta El Pavo, fideo, bolsa de 5 kilos.'},
@@ -154,13 +154,13 @@ window.ProductWorld.init({
       note: 'Zumo exprimido de naranja, con y sin pulpa, zumos de concentrado en formato de litro, y zumos pequeños de piña y de melocotón. Imágenes pendientes de la marca.',
       variants: [
         {name:'Zumo exprimido de naranja con pulpa · brik de 1 L', description:'Zumo de naranja 100 % exprimido, Selección Valencia, con pulpa, en brik.', image:'assets/despensa/don-simon-naranja-pulpa-1l.png', width:241, height:760, alt:'Brik de zumo exprimido de naranja con pulpa Don Simón, Selección Valencia'},
-        {name:'Zumo exprimido de naranja sin pulpa · brik de 1 L', description:'Zumo de naranja 100 % exprimido, sin pulpa, en brik.'},
+        {name:'Zumo exprimido de naranja sin pulpa · brik de 1 L', description:'Zumo de naranja 100 % exprimido, Premium Valencia, sin pulpa, en brik.', image:'assets/despensa/don-simon-naranja-sin-pulpa-1l.png', width:242, height:760, alt:'Brik de zumo exprimido de naranja sin pulpa Don Simón, Premium Valencia'},
         {name:'Zumo concentrado de naranja · 1 L', description:'Zumo de naranja, de concentrado, en formato de 1 litro.'},
-        {name:'Zumo concentrado de piña · 1 L', description:'Zumo de piña, de concentrado, en formato de 1 litro.'},
+        {name:'Zumo de piña, manzana y uva · 1 L', description:'Zumo Don Simón de piña, manzana y uva, enriquecido con vitamina C, en brik de 1 litro.', image:'assets/despensa/don-simon-pina-manzana-uva-1l.png', width:338, height:760, alt:'Brik de 1 litro de zumo Don Simón de piña, manzana y uva'},
         {name:'Zumo concentrado de melocotón · 1 L', description:'Zumo de melocotón, de concentrado, en formato de 1 litro.'},
-        {name:'Zumo de piña, manzana y uva · brik de 200 ml, pack de 6', description:'Zumo Don Simón de piña, manzana y uva en brik de 200 ml, pack de 6.', image:'assets/despensa/don-simon-pina-manzana-uva-200-pack6.png', width:700, height:598, alt:'Pack de 6 briks de 200 ml de zumo Don Simón de piña, manzana y uva'},
+        {name:'Zumo de piña, manzana y uva · brik de 200 ml, pack de 6', description:'Zumo Don Simón de piña, manzana y uva en brik de 200 ml, pack de 6.', image:'assets/despensa/don-simon-pina-manzana-uva-200-pack6.png?v=2', width:701, height:600, alt:'Pack de 6 briks de 200 ml de zumo Don Simón de piña, manzana y uva'},
         {name:'Zumo de naranja · brik de 200 ml, pack de 6', description:'Zumo Don Simón de naranja en brik de 200 ml, pack de 6.', image:'assets/despensa/don-simon-naranja-200-pack6.png', width:700, height:592, alt:'Pack de 6 briks de 200 ml de zumo Don Simón de naranja'},
-        {name:'Zumo de melocotón · formato pequeño', description:'Zumo de melocotón en brik pequeño.'}
+        {name:'Zumo de melocotón, manzana y uva · brik de 200 ml, pack de 6', description:'Zumo Don Simón de melocotón, manzana y uva en brik de 200 ml, pack de 6.', image:'assets/despensa/don-simon-melocoton-200-pack6.png', width:700, height:600, alt:'Pack de 6 briks de 200 ml de zumo Don Simón de melocotón, manzana y uva'}
       ]
     },
     ...(window.VILLACAMPO_SECTIONS || []),
