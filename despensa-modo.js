@@ -1,0 +1,79 @@
+/* Despensa: dos páginas en una — Hostelería y Alimentación */
+(function () {
+  var AUD = [ // [prefijo del id, 'h' hostelería, 'a' alimentación]
+    ['carbonell', 'h'], ['gallina-blanca', 'h'],
+    ['helios-el-sabor', 'ha'], ['helios-formato-individual', 'h'], ['helios-', 'a'],
+    ['calvo-formatos', 'h'], ['calvo-destacado', 'a'], ['calvo-mejillones', 'a'], ['calvo-alimentacion', 'a'], ['calvo', 'ha'],
+    ['villa-campo', 'ha'], ['luengo', 'ha'], ['prima', 'h'], ['borges', 'h'], ['carmencita', 'h'], ['la-ballena', 'ha']
+  ];
+  var mount = document.getElementById('familias');
+  var nav = document.querySelector('.sh-sub.ds-modo');
+  if (!mount || !nav) return;
+  var COPY = {
+    h: 'Una selección para hostelería',
+    a: 'Una selección para tu tienda'
+  };
+  function audOf(id) {
+    for (var i = 0; i < AUD.length; i++) if (id.indexOf(AUD[i][0]) === 0) return AUD[i][1];
+    return 'ha';
+  }
+  function apply(mode, scroll) {
+    var scenes = mount.querySelectorAll(':scope > .pw-scene');
+    if (!scenes.length) return false;
+    var vis = [];
+    scenes.forEach(function (s) {
+      var ok = audOf(s.id).indexOf(mode) > -1;
+      s.hidden = !ok;
+      s.classList.toggle('ds-off', !ok);
+      if (ok) vis.push(s);
+    });
+    var total = String(vis.filter(function (s) { return s.querySelector('.pw-scene-label'); }).length).padStart(2, '0'), n = 0;
+    vis.forEach(function (s) {
+      var l = s.querySelector('.pw-scene-label span');
+      if (l) l.textContent = String(++n).padStart(2, '0') + ' / ' + total;
+    });
+    nav.querySelectorAll('a').forEach(function (a) {
+      var on = a.getAttribute('data-modo') === mode;
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    var b = document.querySelector('.pw-opening-bottom span');
+    if (b) b.textContent = COPY[mode];
+    document.documentElement.setAttribute('data-despensa', mode);
+    try { localStorage.setItem('despensa-modo', mode); } catch (e) {}
+    if (window.ScrollTrigger) setTimeout(function () { window.ScrollTrigger.refresh(); }, 60);
+    return true;
+  }
+  function fromHash() {
+    var h = (location.hash || '').slice(1);
+    if (h === 'hosteleria') return 'h';
+    if (h === 'alimentacion') return 'a';
+    if (h) { // enlace a una sección concreta: abre la vista donde está
+      var t = document.getElementById(h);
+      if (t) { var s = t.closest('.pw-scene'); if (s) return audOf(s.id).charAt(0); }
+    }
+    return null;
+  }
+  var mode = fromHash() || 'h';
+  function init() {
+    if (!apply(mode)) return false;
+    var h = (location.hash || '').slice(1);
+    if (h && h !== 'hosteleria' && h !== 'alimentacion') setTimeout(function () { var t = document.getElementById(h); if (t) t.scrollIntoView(); }, 200);
+    return true;
+  }
+  if (!init()) {
+    var mo = new MutationObserver(function () { if (init()) mo.disconnect(); });
+    mo.observe(mount, { childList: true });
+  }
+  nav.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-modo]');
+    if (!a) return;
+    e.preventDefault();
+    mode = a.getAttribute('data-modo');
+    apply(mode);
+    history.replaceState(null, '', mode === 'h' ? '#hosteleria' : '#alimentacion');
+    window.scrollTo({ top: 0 });
+  });
+  window.addEventListener('hashchange', function () {
+    var m = fromHash(); if (m && m !== mode) { mode = m; apply(mode); }
+  });
+})();

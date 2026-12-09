@@ -624,3 +624,12 @@ a.pw-e-sug:hover{transform:translateY(-2px)}
 .pw-e-logo[src*="villacampo"]{width:auto;height:clamp(64px,11vh,104px);margin:10px 0 10px;position:relative;z-index:2}
 .pw-e .pw-scene-label{position:relative;z-index:1}
 @media(max-width:760px){.pw-e-logo[src*="villacampo"]{width:auto;height:76px}}
+
+/* Despensa: Hostelería / Alimentación */
+.pw-scene.ds-off{display:none!important}
+.sh-sub.ds-modo{gap:clamp(10px,3vw,40px);padding:8px 16px}
+.sh-sub.ds-modo a{display:inline-flex;align-items:center;gap:10px;padding:6px 16px;border:1.5px solid #e0d3bb;border-bottom-width:1.5px;border-radius:999px;background:#fffaf0;font-size:.95rem;transition:background .2s,color .2s,border-color .2s}
+.sh-sub.ds-modo a svg{width:28px;height:28px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.sh-sub.ds-modo a[aria-current]{background:#d41317;border-color:#d41317;color:#fff}
+@media(hover:hover) and (pointer:fine){.sh-sub.ds-modo a:hover{border-color:#d41317}.sh-sub.ds-modo a[aria-current]:hover{color:#fff}}
+@media(max-width:520px){.sh-sub.ds-modo a{padding:6px 12px;font-size:.85rem;gap:7px}.sh-sub.ds-modo a svg{width:24px;height:24px}}
