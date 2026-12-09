@@ -1,7 +1,7 @@
 /* Sustituye image, width, height y alt al recibir fotografías originales. */
 window.ProductWorld.init({
   mount: '#familias',
-  order: ['Leche Intense|','Leche Pascual|','Leche Classic|','Leche Extra','Vivesoy Barista','Leche Alimentación|','Leche en brik|','Leche Sin Lactosa|','Leche Movit|','Vivesoy Bebidas','Batidos','Natas','Mantequillas','Bebidas Pascual','Bifrutas','Yogikids','Yogures','Postres'],
+  order: ['Leche Intense|','Leche Classic|','Leche Extra','Vivesoy Barista','Leche Alimentación|','Leche en brik|','Leche Sin Lactosa|','Leche Movit|','Vivesoy Bebidas','Batidos','Natas','Mantequillas','Bebidas Pascual','Bifrutas','Yogikids','Yogures','Postres'],
   sections: [
     {
       template: 'hero', id: 'leche-intense', family: 'Leche Intense', color: '#e8e0d6', ink: '#2b2a3a',
@@ -11,7 +11,7 @@ window.ProductWorld.init({
       product: {name:'Leche Pascual Intense · 1,5 L', image:'assets/pascual/intense-cutout.png', width:240, height:688, alt:'Botella de Leche Pascual Profesional Intense de 1,5 litros'}
     },
     {
-      template: 'hero', id: 'leche-classic-10l', family: 'Leche Pascual', color: '#efe3d6', ink: '#3a2418',
+      template: 'hero', id: 'leche-classic-10l', family: 'Leche Classic', color: '#efe3d6', ink: '#3a2418',
       eyebrow: 'Pascual Profesional', title: 'Classic. Para la barra y el café.',
       description: 'Leche semidesnatada Classic, más ajustada en precio e ideal para la barra y el café. Leche de Bienestar Animal para hostelería, de sabor suave y con la cremosidad de la leche. Tiene las mismas cualidades de emulsión que la variedad entera por su contenido en proteína.',
       backword: 'CLASSIC', bottom: '02 — Leche Classic semidesnatada · caja de 10 L para tu enfriador',
