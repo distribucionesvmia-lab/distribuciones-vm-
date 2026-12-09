@@ -2,7 +2,7 @@
 const D = 'assets/despensa/';
 window.ProductWorld.init({
   mount: '#familias',
-  order: ['Carbonell','Gallina Blanca','Pasta El Pavo','Helios','Calvo','Don Simón','Villa Campo','Luengo','Prima','Básicos de cocina','Pasta Gallo','Cervezas y refrescos','Borges','Carmencita','La Ballena'],
+  order: ['Carbonell','Gallina Blanca','Don Simón','Pasta El Pavo','Pasta Gallo','Helios','Calvo','Villa Campo','Luengo','Prima','Básicos de cocina','Cervezas y refrescos','Borges','Carmencita','La Ballena'],
   sections: [
     {
       template: 'editorial', id: 'calvo-alimentacion-recetas', gridId: 'calvo-recetas', family: 'Calvo', color: '#fbf6e8', ink: '#1f5a3a', columns: 3,

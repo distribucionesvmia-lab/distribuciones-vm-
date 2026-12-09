@@ -1,7 +1,7 @@
 /* Sustituye image, width, height y alt al recibir fotografías originales. */
 window.ProductWorld.init({
   mount: '#familias',
-  order: ['Leche Intense|','Leche Pascual|','Leche Classic|','Leche Extra','Vivesoy','Leche Alimentación|','Leche en brik|','Leche Sin Lactosa|','Leche Movit|','Batidos','Natas','Mantequillas','Bebidas Pascual','Bifrutas','Yogikids','Yogures','Postres'],
+  order: ['Leche Intense|','Leche Pascual|','Leche Classic|','Leche Extra','Vivesoy Barista','Leche Alimentación|','Leche en brik|','Leche Sin Lactosa|','Leche Movit|','Vivesoy Bebidas','Batidos','Natas','Mantequillas','Bebidas Pascual','Bifrutas','Yogikids','Yogures','Postres'],
   sections: [
     {
       template: 'hero', id: 'leche-intense', family: 'Leche Intense', color: '#e8e0d6', ink: '#2b2a3a',
