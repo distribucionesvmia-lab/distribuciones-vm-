@@ -114,7 +114,7 @@ window.ProductWorld.init({
       variants: [
         {name:'Batido de chocolate · brik de 200 ml', description:'Batido Pascual de chocolate en brik de 200 ml.', image:'assets/pascual/batido-brik-chocolate-200ml.png', width:225, height:440, alt:'Brik de batido Pascual de chocolate de 200 ml'},
         {name:'Batido de fresa y plátano · brik de 200 ml', description:'Batido Pascual de fresa y plátano en brik de 200 ml.', image:'assets/pascual/batido-brik-fresa-platano-200ml.png', width:223, height:439, alt:'Brik de batido Pascual de fresa y plátano de 200 ml'},
-        {name:'ColaCao Shake · vaso', description:'Batido ColaCao Shake en vaso, listo para llevar.'}
+        {name:'ColaCao Shake · vaso', description:'Batido ColaCao Shake en vaso, listo para llevar.', image:'assets/pascual/colacao-shake-vaso.jpg', width:435, height:700, alt:'Vaso de batido ColaCao Shake'}
       ]
     },
     {
