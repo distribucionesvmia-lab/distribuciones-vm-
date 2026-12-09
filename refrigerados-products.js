@@ -11,7 +11,7 @@
       lead:'Sobres y formatos pequeños de embutido y jamón curado, para alimentación.',
       media:[{src:X+'navidul_jamones-chorizos-salchichones-y-lotes.png', w:720, h:720, alt:'Jamón curado loncheado Navidul', cls:'rf-m-hero'}] },
     { id:'campofrio', n:'03', chip:'Campofrío', kicker:'Grupo Campofrío', title:'Campofrío',
-      lead:'Piezas de fiambre y paleta, y formatos de medio kilo y de 3 kg para hostelería; y sobres para alimentación.',
+      lead:'Piezas de fiambre y paleta, y formatos de medio kilo y de 3 kg para hostelería; y sobres para alimentación.', leadH:'Piezas de fiambre y paleta, y formatos de medio kilo y de 3 kg para hostelería.', leadA:'Sobres y formatos pequeños de fiambre de Campofrío, para la nevera de casa.',
       media:[
         {src:B+'campofrio-embutidos.png', w:1000, h:667, alt:'Plato de embutidos y sándwiches', cls:'rf-m-big'},
         {src:B+'campofrio-ensalada.png', w:624, h:413, alt:'Ensalada de pasta con fiambre'},
@@ -20,7 +20,7 @@
         {src:B+'campofrio-cuchara.png', w:550, h:550, alt:'Cuchara con fruta'}
       ], mosaic:true },
     { id:'revilla', n:'04', chip:'Revilla', kicker:'Grupo Campofrío', title:'Revilla',
-      lead:'Chorizo y salchichón tradicionales por kilo para hostelería, y sobres de chorizo, salami y salchichón para alimentación.',
+      lead:'Chorizo y salchichón tradicionales por kilo para hostelería, y sobres de chorizo, salami y salchichón para alimentación.', leadH:'Chorizo y salchichón tradicionales por kilo, para hostelería.', leadA:'Sobres de chorizo, salami y salchichón en lonchas.',
       logo:{src:X+'revilla-logo.png', w:476, h:225, alt:'Revilla'},
       media:[{src:X+'revilla_salchichon-chorizo-torreznos-y-salami.png', w:720, h:720, alt:'Embutidos Revilla', cls:'rf-m-hero'}] },
     { id:'smart-solutions', n:'05', chip:'Smart Solutions · preparados', kicker:'Alimentos preparados', title:'Smart Solutions',
@@ -41,7 +41,7 @@
         {src:B+'reny-picot-bodegon.png', w:1256, h:610, alt:'Reny Picot de hostelería: queso crema para untar en cubos de 2 y 5 kg, queso fresco de 1 kg, queso de Burgos en pack de 4, queso rallado, natillas de vainilla y chocolate a la taza', cls:'rf-m-hero rf-m-cut'}
       ] },
     { id:'pozo', n:'08', chip:'El Pozo', kicker:'El Pozo', title:'El Pozo',
-      lead:'Bacon, paleta, taquitos de jamón y salchichas para hostelería, y jamón en formato sobre para alimentación.',
+      lead:'Bacon, paleta, taquitos de jamón y salchichas para hostelería, y jamón en formato sobre para alimentación.', leadH:'Bacon, paleta, taquitos de jamón y salchichas para hostelería.', leadA:'Jamón curado, jamón cocido y taquitos en formatos pequeños.',
       media:[
         {src:B+'elpozo-logo.png', w:520, h:218, alt:'El Pozo', cls:'rf-m-brand'},
         {src:X+'elpozo_bacon-paleta-taquitos-y-salchichas.png', w:720, h:720, alt:'Productos El Pozo', cls:'rf-m-hero'}
@@ -123,12 +123,23 @@
   const fmtPrice = n => Number(n).toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const price = p => { const e = window.PRECIOS && window.PRECIOS[`refrigerados|${p.group}|${p.name}`]; return e ? `<p class="rf-price"><b>${fmtPrice(e.p)} €</b> <small>${esc(e.u || 'ud.')}</small></p>` : ''; };
   const inBlock = (p, b) => p.blk.split(',').includes(b.id);
+  /* Hostelería / Alimentación: uso 'h', 'a' o 'ha' (las dos vistas). Lo no marcado en la lista se reparte aquí. */
+  const USO = {
+    'Smart Solutions': 'h',
+    'Salchichas Frankfurt · pack de 4 × 140 g': 'a', 'Salchichas Jumbo · 350 g': 'a',
+    'Queso de Burgos · brik de 1 kg': 'h', 'Queso para untar · 2 kg': 'h', 'Queso para untar · cubo de 5 kg': 'h', 'Queso rallado hilo fundido · 1 kg': 'h',
+    'Queso de Burgos · 4 × 62,5 g': 'a', 'Queso en lonchas · 8 unidades': 'a', 'Emmental rallado · 60 g': 'a', 'Queso rallado en polvo · 100 g': 'a',
+    'Mozzarella · 150 g': 'a', 'Tranchetes · 7 lonchas, 131 g': 'a',
+    'Natillas de vainilla · listas para tomar': 'ha', 'Chocolate a la taza · caliente o frío': 'ha'
+  };
+  const usoOf = p => p.uso || USO[p.name] || USO[p.group] || 'ha';
+  const enModo = (p, m) => usoOf(p).includes(m);
+  let modo = 'h';
   const nav = document.querySelector('#rf-nav');
   const search = document.querySelector('#rf-search');
   const mount = document.querySelector('#rf-blocks');
   const count = document.querySelector('#rf-count');
 
-  nav.innerHTML = blocks.map(b => `<a href="#bloque-${b.id}">${esc(b.chip)}</a>`).join('');
 
   const card = (p, showBrand) => {
     const i = p.name.indexOf(' · ');
@@ -141,23 +152,70 @@
 
   function render() {
     const q = search.value.trim().toLocaleLowerCase('es');
-    let total = 0;
+    let total = 0, num = 0;
+    const visibles = [];
     mount.innerHTML = blocks.map(b => {
-      const items = products.filter(p => inBlock(p, b) && (!q || `${p.brand} ${p.name} ${p.group} ${p.plato || ''}`.toLocaleLowerCase('es').includes(q)));
+      const items = products.filter(p => inBlock(p, b) && enModo(p, modo) && (!q || `${p.brand} ${p.name} ${p.group} ${p.plato || ''}`.toLocaleLowerCase('es').includes(q)));
       if (!items.length) return '';
-      total += items.length;
+      total += items.length; visibles.push(b); num++;
       const brands = new Set(items.map(p => p.brand));
       const showBrand = brands.size > 1;
-      const h = items.filter(p => p.uso === 'h'), a = items.filter(p => p.uso === 'a'), r = items.filter(p => p.uso !== 'h' && p.uso !== 'a');
-      const body = (h.length && a.length)
-        ? `<div class="rf-sub"><h3>Hostelería<small>Piezas, formatos grandes y uso profesional</small></h3>${list(h, showBrand)}</div><div class="rf-sub"><h3>Alimentación<small>Sobres y formatos de consumo</small></h3>${list(a, showBrand)}</div>${r.length ? list(r, showBrand) : ''}`
-        : list(items, showBrand);
-      return `<section class="rf-block" id="bloque-${b.id}" aria-labelledby="bloque-${b.id}-t"><div class="rf-head"><div class="rf-head-copy">${b.logo ? `<img class="rf-head-logo" src="${esc(b.logo.src)}" alt="${esc(b.logo.alt)}" width="${b.logo.w}" height="${b.logo.h}" decoding="async">` : ''}<p class="rf-num">${b.n} <span>${esc(b.kicker)}</span></p><h2 id="bloque-${b.id}-t">${esc(b.title)}</h2><p class="rf-lead">${esc(b.lead)}</p><p class="rf-count-b">${items.length} ${items.length === 1 ? 'referencia' : 'referencias'}</p></div>${media(b)}</div>${body}</section>`;
+      const body = list(items, showBrand);
+      return `<section class="rf-block" id="bloque-${b.id}" aria-labelledby="bloque-${b.id}-t"><div class="rf-head"><div class="rf-head-copy">${b.logo ? `<img class="rf-head-logo" src="${esc(b.logo.src)}" alt="${esc(b.logo.alt)}" width="${b.logo.w}" height="${b.logo.h}" decoding="async">` : ''}<p class="rf-num">${String(num).padStart(2, '0')} <span>${esc(b.kicker)}</span></p><h2 id="bloque-${b.id}-t">${esc(b.title)}</h2><p class="rf-lead">${esc((modo === 'a' ? b.leadA : b.leadH) || b.lead)}</p><p class="rf-count-b">${items.length} ${items.length === 1 ? 'referencia' : 'referencias'}</p></div>${media(b)}</div>${body}</section>`;
     }).join('') || '<p class="rf-empty">No hay referencias con esa búsqueda. Prueba con otra palabra.</p>';
     count.textContent = `${total} ${total === 1 ? 'referencia' : 'referencias'}`;
+    nav.innerHTML = visibles.map(b => `<a href="#bloque-${b.id}">${esc(b.chip)}</a>`).join('');
+  }
+
+  /* Hostelería / Alimentación: dos vistas en la misma página */
+  const modoNav = document.querySelector('.sh-sub.ds-modo');
+  const PORTADA_A = { src: 'assets/refrigerados/portada-refrigerados-alimentacion.jpg', w: 1800, h: 800, alt: 'Sobres de jamón, chorizo y fiambre, quesos y natillas para la nevera' };
+  const opening = document.querySelector('.pw-opening'), opImg = opening && opening.querySelector('.pw-opening-bg'), opTxt = opening && opening.querySelector('.pw-opening-copy > p:not(.pw-kicker)'), opMore = opening && opening.querySelector('.pw-more-text'), opBot = opening && opening.querySelector('.pw-opening-bottom span');
+  const ORIG = opImg ? { src: opImg.getAttribute('src'), w: opImg.getAttribute('width'), h: opImg.getAttribute('height'), alt: opImg.getAttribute('alt'), txt: opTxt ? opTxt.textContent : '', bot: opBot ? opBot.textContent : '' } : null;
+  function aplicarModo() {
+    if (modoNav) modoNav.querySelectorAll('a').forEach(a => { if (a.dataset.modo === modo) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    document.documentElement.setAttribute('data-despensa', modo);
+    if (opImg) {
+      const c = modo === 'a' ? PORTADA_A : ORIG;
+      if (opImg.getAttribute('src') !== c.src) { opImg.setAttribute('src', c.src); opImg.setAttribute('width', c.w); opImg.setAttribute('height', c.h); opImg.setAttribute('alt', c.alt); }
+      if (opTxt) opTxt.textContent = modo === 'a' ? 'Fiambre, embutido, quesos y postres lácteos en sobre y formato pequeño, para tu nevera.' : ORIG.txt;
+      if (opMore) opMore.hidden = modo !== 'h';
+      if (opBot) opBot.textContent = modo === 'a' ? 'Una selección para tu tienda' : ORIG.bot;
+    }
+    render();
+  }
+  function colocarNav() {
+    const hd = document.querySelector('.site-header');
+    if (!hd || !modoNav) return;
+    modoNav.style.top = Math.round((parseFloat(getComputedStyle(hd).top) || 0) + hd.offsetHeight) + 'px';
+  }
+  colocarNav(); ['load', 'resize', 'orientationchange'].forEach(ev => window.addEventListener(ev, colocarNav)); setTimeout(colocarNav, 400); setTimeout(colocarNav, 1500); setTimeout(colocarNav, 3500);
+  function modoDeHash() {
+    const h = decodeURIComponent((location.hash || '').slice(1));
+    if (h === 'hosteleria') return 'h';
+    if (h === 'alimentacion') return 'a';
+    if (!h) return null;
+    const blk = h.startsWith('bloque-') ? h.slice(7) : null;
+    const prod = products.find(p => p.id === h);
+    const lista = blk ? products.filter(p => p.blk.split(',').includes(blk)) : prod ? [prod] : [];
+    if (!lista.length) return null;
+    return lista.some(p => enModo(p, 'h')) ? 'h' : 'a';
+  }
+  modo = modoDeHash() || 'h';
+  if (modoNav) {
+    modoNav.addEventListener('click', e => {
+      const a = e.target.closest('a[data-modo]');
+      if (!a) return;
+      e.preventDefault();
+      modo = a.dataset.modo;
+      history.replaceState(null, '', modo === 'h' ? '#hosteleria' : '#alimentacion');
+      aplicarModo();
+      window.scrollTo({ top: 0 });
+    });
+    window.addEventListener('hashchange', () => { const m = modoDeHash(); if (m && m !== modo) { modo = m; aplicarModo(); } });
   }
   search.addEventListener('input', render);
-  render();
+  aplicarModo();
   if (location.hash.length > 1) setTimeout(() => { const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) { t.scrollIntoView({ block: 'center' }); if (t.classList.contains('rf-card') && t.hasAttribute('tabindex')) t.focus({ preventScroll: true }); } }, 120);
 })();
 

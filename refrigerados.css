@@ -172,3 +172,5 @@
 @keyframes rf-tap{0%,100%{transform:scale(1)}40%{transform:scale(1.18)}60%{transform:scale(.96)}}
 @media(prefers-reduced-motion:reduce){.rf-card.has-peek::after{animation:none}}
 .rf-head-logo{display:block;width:clamp(130px,16vw,190px);height:auto;margin:0 0 14px}
+.pw-photo .pw-opening-bg[src*="portada-refrigerados-alimentacion"]{object-position:96% 50%}
+@media(max-width:760px){.pw-photo .pw-opening-bg[src*="portada-refrigerados-alimentacion"]{object-position:100% 50%}}
