@@ -39,16 +39,6 @@ window.ProductWorld.init({
       product:{name:'S.Pellegrino · 75 cl',image:'assets/agua/sanpellegrino-75cl.png',width:248,height:895,alt:'Botella de vidrio S.Pellegrino de 75 centilitros'}
     },
     {
-      template:'range', family:'S.Pellegrino', color:'#d7eef3', ink:'#0c3447',
-      eyebrow:'Más formatos', title:'Para cada servicio.',
-      description:'Más formatos en botella de vidrio: S.Pellegrino en 25 cl, en 50 cl y en 75 cl.',
-      products:[
-        {name:'25 cl',description:'Botella de vidrio individual.',image:'assets/agua/sanpellegrino-25cl.png',width:186,height:560,alt:'Botella de vidrio S.Pellegrino de 25 centilitros'},
-        {name:'50 cl',description:'Botella de vidrio de formato medio.',image:'assets/agua/sanpellegrino-50cl.png',width:245,height:900,alt:'Botella de vidrio S.Pellegrino de 50 centilitros'},
-        {name:'75 cl',description:'Botella de vidrio de 75 cl, para compartir en la mesa.',image:'assets/agua/sanpellegrino-75cl.png',width:248,height:895,alt:'Botella de vidrio S.Pellegrino de 75 centilitros'}
-      ]
-    },
-    {
       template:'editorial', family:'S.Pellegrino', color:'#e9f4f6', ink:'#0c3447', columns:3,
       eyebrow:'En la mesa', title:'Donde se cuida cada detalle.',
       description:'Los tres formatos de S.Pellegrino, en el servicio de la alta restauración.',
