@@ -737,3 +737,10 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-e-logo[src*="carmencita"]{width:clamp(92px,8vw,120px);border-radius:12px}
 .pw-e-logo[src*="pingoleta"]{width:clamp(150px,16vw,230px);filter:none}
 .pw-e-logo[src*="bifrutas-logo"]{width:clamp(92px,8vw,120px);filter:none}
+
+/* Logo de marca: por delante de la línea de la sección (sobre el número y el nombre) */
+.pw-e-toplogo{position:relative;z-index:3;display:flex;align-items:flex-end;margin:0 0 8px;min-height:0}
+.pw-e-toplogo .pw-e-logo{margin:0;width:auto;height:clamp(54px,9vh,84px);max-width:46vw}
+.pw-e-toplogo .pw-e-logo[src*="carmencita"],.pw-e-toplogo .pw-e-logo[src*="bifrutas-logo"]{width:auto;height:clamp(60px,10vh,92px)}
+.pw-e-toplogo .pw-e-logo[src*="pingoleta"]{height:clamp(46px,8vh,70px)}
+.pw-e-toplogo .pw-e-logo[src*="villacampo"]{height:clamp(52px,9vh,80px);margin:0}
