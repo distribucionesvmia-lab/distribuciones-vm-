@@ -181,6 +181,14 @@ window.ProductWorld.init({
       product: {name:'Mayonesa Prima en bolsitas monodosis · caja de 220 bolsitas de 10 ml', image:'assets/despensa/prima/prima-mayonesa-caja-220.png?v=2', width:720, height:496, wide:true, alt:'Caja de 220 bolsitas de mayonesa Prima de 10 ml'}
     },
     {
+      template: 'hero', family: 'Prima · Monodosis', id: 'prima-monodosis-ketchup', color: '#cf0122', ink: '#ffffff', dark: true,
+      eyebrow: 'Para la barra y el servicio', title: 'Kétchup Prima, en bolsita monodosis.',
+      description: 'La caja de 230 bolsitas de kétchup Prima de 10 g, con 40 bolsitas gratis, lista para servir en mesa, barra y terraza.',
+      bottom: 'Kétchup · 230 + 40 bolsitas gratis',
+      logo: {image:D+'prima-logo.png', width:430, height:280, alt:'Prima'},
+      product: {name:'Kétchup Prima en bolsitas monodosis · caja de 230 + 40 bolsitas de 10 g', image:'assets/despensa/prima/prima-ketchup-caja-270.png', width:882, height:608, wide:true, alt:'Caja de 230 bolsitas de kétchup Prima de 10 g con 40 bolsitas gratis'}
+    },
+    {
       template: 'lineup', id: 'basicos-cocina', family: 'Básicos de cocina', color: '#f7e6d3', ink: '#7a1d10',
       eyebrow: 'Tomate, arroz, azúcar, harina y vino', title: 'Los básicos de tu cocina.',
       note: 'Tomate frito y triturado Orlando, arroz Sos y Brillante, azúcar de la Azucarera, sal La Ballena, maicena, harina Gallo y vino Don Simón en brik: lo de todos los días, en formato de hostelería. Imágenes pendientes de las marcas.',

@@ -654,7 +654,7 @@ html[data-despensa] .pw-mobile-anim .pw-e-art,html[data-despensa] .pw-mobile-ani
 .pw-d-image.has-fondo>img:not(.pw-d-fondo){position:relative;z-index:1}
 
 /* Prima monodosis: caja pequeña, centrada a la derecha en la banda del bodegón */
-.pw-a.is-wide .pw-a-product[src*="prima-mayonesa-caja"]{left:auto;right:14%;bottom:4%;width:min(44%,540px);transform:none;object-position:right bottom}
+.pw-a.is-wide .pw-a-product[src*="prima-mayonesa-caja"],.pw-a.is-wide .pw-a-product[src*="prima-ketchup-caja"]{left:auto;right:14%;bottom:4%;width:min(44%,540px);transform:none;object-position:right bottom}
 /* vídeo de formato cuadrado y baja resolución: se muestra más pequeño y centrado */
 .pw-v-frame.is-small{width:min(100%,520px);margin-left:auto;margin-right:auto;border-radius:14px;overflow:hidden}
 .pw-amb img[src*="batidos-nuevos-productos"]{width:min(100%,1200px)}
