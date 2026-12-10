@@ -163,6 +163,12 @@ window.ProductWorld.init({
         {name:'Zumo de melocotón, manzana y uva · brik de 200 ml, pack de 6', description:'Zumo Don Simón de melocotón, manzana y uva en brik de 200 ml, pack de 6.', image:'assets/despensa/don-simon-melocoton-200-pack6.png', width:700, height:600, alt:'Pack de 6 briks de 200 ml de zumo Don Simón de melocotón, manzana y uva'}
       ]
     },
+    {
+      template: 'ambiente', id: 'don-simon-zumos-banner', family: 'Don Simón · Zumos', label: 'Don Simón', color: '#ffe9bd', ink: '#7a3a00',
+      eyebrow: 'Zumos de naranja, piña y melocotón',
+      image: 'assets/despensa/don-simon-zumos-ambiente.jpg?v=2', width: 1190, height: 560,
+      alt: 'Cajón de naranjas y brik de zumo exprimido de naranja Don Simón sobre una mesa, con un naranjal de fondo'
+    },
     ...(window.VILLACAMPO_SECTIONS || []),
     {
       template: 'hero', family: 'Prima', id: 'prima-hosteleria', color: '#cf0122', ink: '#ffffff', dark: true,
