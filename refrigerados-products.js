@@ -19,7 +19,7 @@
         {src:B+'campofrio-tortilla.png', w:624, h:413, alt:'Tortilla rellena de fiambre'},
         {src:B+'campofrio-cuchara.png', w:550, h:550, alt:'Cuchara con fruta'}
       ], mosaic:true,
-      mediaA:[{src:B+'campofrio-alimentacion.png', w:1256, h:396, alt:'Campofrío en sobre: chopped pork, jamón cocido, mortadela clásica, mortadela con aceitunas y pechuga de pavo', cls:'rf-m-hero rf-m-cut'}] },
+      mediaA:[{src:B+'campofrio-alimentacion.png?v=2', w:1516, h:396, alt:'Campofrío en sobre: chopped pork, chopped cocido en lata, jamón cocido, mortadela clásica, mortadela con aceitunas y pechuga de pavo', cls:'rf-m-hero rf-m-cut'}] },
     { id:'revilla', n:'04', chip:'Revilla', kicker:'Grupo Campofrío', title:'Revilla',
       lead:'Chorizo y salchichón tradicionales por kilo para hostelería, y sobres de chorizo, salami y salchichón para alimentación.', leadH:'Chorizo y salchichón tradicionales por kilo, para hostelería.', leadA:'Sobres de chorizo, salami y salchichón en lonchas.',
       logo:{src:X+'revilla-logo.png', w:476, h:225, alt:'Revilla'},
