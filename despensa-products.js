@@ -142,10 +142,10 @@ window.ProductWorld.init({
       eyebrow: 'Caldos naturales', title: 'Caldos Don Simón.',
       description: 'Caldos 100 % naturales, con verduras frescas y aceite de oliva virgen extra, sin colorantes ni conservantes. En brik de 1 litro: se toman calientes, o sirven de base para pasta, arroces y guisos.',
       products: [
-        {name:'Caldo de pollo', description:'Caldo natural de pollo con verduras, en brik de 1 litro.', image:D+'don-simon-caldo-pollo.png', width:285, height:900, alt:'Brik de caldo de pollo Don Simón de 1 litro'},
-        {name:'Caldo de cocido', description:'Caldo natural de cocido con verduras, en brik de 1 litro.', image:D+'don-simon-caldo-cocido.png', width:283, height:900, alt:'Brik de caldo de cocido Don Simón de 1 litro'},
+        {name:'Caldo de pollo', description:'Caldo natural de pollo con verduras, en brik de 1 litro.', image:D+'don-simon-caldo-pollo-hd.png', width:335, height:900, alt:'Brik de caldo de pollo Don Simón de 1 litro'},
+        {name:'Caldo de cocido', description:'Caldo natural de cocido con verduras, en brik de 1 litro.', image:D+'don-simon-caldo-cocido-hd.png', width:329, height:900, alt:'Brik de caldo de cocido Don Simón de 1 litro'},
         {name:'Caldo para paella y fideuá', description:'Caldo natural para paella o fideuá, en brik de 1 litro.', image:D+'don-simon-caldo-paella.png', width:287, height:900, alt:'Brik de caldo para paella y fideuá Don Simón de 1 litro'},
-        {name:'Caldo de pescado y marisco', description:'Caldo natural de pescado con verduras, en brik de 1 litro.', image:D+'don-simon-caldo-pescado.png', width:285, height:900, alt:'Brik de caldo de pescado y marisco Don Simón de 1 litro'}
+        {name:'Caldo de pescado y marisco', description:'Caldo natural de pescado con verduras, en brik de 1 litro.', image:D+'don-simon-caldo-pescado-hd.png', width:332, height:900, alt:'Brik de caldo de pescado y marisco Don Simón de 1 litro'}
       ]
     },
     {
