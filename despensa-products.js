@@ -15,7 +15,7 @@ window.ProductWorld.init({
         {name:'Mejillones al albariño', description:'Mejillones en salsa de vino albariño.', image:D+'calvo-receta-mejillones-albarino.png', width:481, height:361, cover:true, alt:'Lata Calvo de mejillones en salsa de vino albariño junto a un plato servido'},
         {name:'Ventresca escabechada', description:'Ventresca de atún claro escabechada.', image:D+'calvo-receta-ventresca.png', width:482, height:440, cover:true, alt:'Lata Calvo de ventresca de atún claro escabechada junto a un plato servido'},
         {name:'Mejillones en salsa gallega', description:'Mejillones en salsa gallega, listos para una mesa navideña.', image:D+'calvo-receta-mejillones-gallega.png', width:483, height:440, cover:true, alt:'Latas Calvo de mejillones en salsa gallega y aperitivo servido'},
-        {name:'La colección completa', description:'Las latas de la edición limitada.', image:D+'calvo-coleccion.png', width:685, height:444, cover:true, alt:'Colección de latas Calvo de edición limitada sobre una mesa'}
+        {name:'La colección completa', description:'Las latas de la edición limitada.', image:D+'calvo-coleccion-gourmet.jpg', width:1500, height:986, cover:true, alt:'Colección de latas Calvo de edición limitada sobre una mesa'}
       ]
     },
     {
@@ -24,7 +24,7 @@ window.ProductWorld.init({
       eyebrow: 'Para la mesa gourmet', title: 'Conservas de autor.',
       description: 'Latas de edición limitada que también se sirven en hostelería, para una carta o un aperitivo gourmet.',
       products: [
-        {name:'La colección completa', description:'La lata grande abierta y, a su alrededor, las latas pequeñas de la edición limitada.', image:D+'calvo-coleccion.png', width:685, height:444, cover:true, alt:'Colección de latas Calvo de edición limitada sobre una mesa'}
+        {name:'La colección completa', description:'La lata «Recetas Gourmet» y, a su alrededor, las latas pequeñas de la edición limitada Luis Calvo.', image:D+'calvo-coleccion-gourmet.jpg', width:1500, height:986, cover:true, alt:'Colección de latas Calvo de edición limitada sobre una mesa'}
       ]
     },
     {
