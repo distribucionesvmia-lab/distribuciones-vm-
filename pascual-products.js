@@ -182,7 +182,7 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', id: 'bifrutas', family: 'Bifrutas', color: '#ffd9b0', ink: '#6b2f0e',
-      logo: {image:'assets/pascual/bifrutas-logo.png?v=2', width:420, height:420, alt:'Bifrutas Pascual'},
+      logo: {image:'assets/pascual/bifrutas-logo.png?v=3', width:440, height:440, alt:'Bifrutas Pascual'},
       eyebrow: 'Sabor Original', title: 'Bifrutas. «El de siempre.»',
       note: 'En Tropical, Paraíso, Pacífico y Mediterráneo',
       variants: [
@@ -194,7 +194,7 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', id: 'bifrutas-hogar', family: 'Bifrutas', color: '#ffd9b0', ink: '#6b2f0e',
-      logo: {image:'assets/pascual/bifrutas-logo.png?v=2', width:420, height:420, alt:'Bifrutas Pascual'},
+      logo: {image:'assets/pascual/bifrutas-logo.png?v=3', width:440, height:440, alt:'Bifrutas Pascual'},
       eyebrow: 'Sabor Original', title: 'Bifrutas, en pack y en litro.',
       note: 'Packs de 3 briks de 330 ml, packs de 6 briks de 200 ml y brik de 1 litro',
       variants: [
