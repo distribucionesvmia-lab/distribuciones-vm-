@@ -149,6 +149,12 @@ window.ProductWorld.init({
       ]
     },
     {
+      template: 'ambiente', id: 'don-simon-zumos-banner', family: 'Don Simón · Zumos', label: 'Don Simón', color: '#ffe9bd', ink: '#7a3a00',
+      eyebrow: 'Zumos de naranja, piña y melocotón',
+      image: 'assets/despensa/don-simon-zumos-ambiente.jpg?v=2', width: 1190, height: 560,
+      alt: 'Cajón de naranjas y brik de zumo exprimido de naranja Don Simón sobre una mesa, con un naranjal de fondo'
+    },
+    {
       template: 'lineup', id: 'don-simon-zumos', family: 'Don Simón · Zumos', color: '#ffe9bd', ink: '#7a3a00',
       eyebrow: 'Zumos de naranja, piña y melocotón', title: 'Zumos Don Simón.',
       note: 'Zumo exprimido de naranja, con y sin pulpa, zumos de concentrado en formato de litro, y zumos pequeños de piña y de melocotón. Imágenes pendientes de la marca.',
@@ -162,12 +168,6 @@ window.ProductWorld.init({
         {name:'Zumo de naranja · brik de 200 ml, pack de 6', description:'Zumo Don Simón de naranja en brik de 200 ml, pack de 6.', image:'assets/despensa/don-simon-naranja-200-pack6.png', width:700, height:592, alt:'Pack de 6 briks de 200 ml de zumo Don Simón de naranja'},
         {name:'Zumo de melocotón, manzana y uva · brik de 200 ml, pack de 6', description:'Zumo Don Simón de melocotón, manzana y uva en brik de 200 ml, pack de 6.', image:'assets/despensa/don-simon-melocoton-200-pack6.png', width:700, height:600, alt:'Pack de 6 briks de 200 ml de zumo Don Simón de melocotón, manzana y uva'}
       ]
-    },
-    {
-      template: 'ambiente', id: 'don-simon-zumos-banner', family: 'Don Simón · Zumos', label: 'Don Simón', color: '#ffe9bd', ink: '#7a3a00',
-      eyebrow: 'Zumos de naranja, piña y melocotón',
-      image: 'assets/despensa/don-simon-zumos-ambiente.jpg?v=2', width: 1190, height: 560,
-      alt: 'Cajón de naranjas y brik de zumo exprimido de naranja Don Simón sobre una mesa, con un naranjal de fondo'
     },
     ...(window.VILLACAMPO_SECTIONS || []),
     {
