@@ -728,3 +728,9 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-static .pw-e.is-few .pw-e-thumb{order:-1;width:auto;max-width:100%;height:clamp(170px,26vw,300px);grid-column:auto;grid-row:auto}
 .pw-static .pw-e.is-few .pw-e-num{display:none}
 @media(max-width:760px){.pw-e.is-few .pw-e-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pw-e.is-few .pw-e-list li:has(.pw-e-thumb){display:flex;flex-direction:column;align-items:center;text-align:center}.pw-e.is-few .pw-e-thumb{order:-1;width:auto;height:150px;grid-column:auto;grid-row:auto}.pw-e.is-few .pw-e-num{display:none}}
+
+/* Dos columnas de lista (p. ej. atún en oliva | atún en girasol): tarjetas más compactas para acortar el scroll */
+.pw-l-cols .pw-l-grid{gap:8px}
+.pw-l-cols .pw-l-card{min-height:72px;padding:7px 14px;gap:12px}
+.pw-l-cols .pw-l-card img{width:84px;height:56px}
+.pw-l-cols .pw-l-card b{font-size:.94rem}

@@ -66,16 +66,16 @@ window.ProductWorld.init({
       eyebrow: 'Alimentación', title: 'Conservas Calvo para tienda y supermercado.',
       description: 'Latas, packs y expositores de atún, calamares y mejillones, y la ensalada mexicana.',
       groups: [
+        {title:"Atún en oliva", half:true, items:[
+          {name:"Atún en aceite de oliva · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-lata.png", width:520, height:213},
+          {name:"Atún en aceite de oliva · Vuelca Fácil", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-vuelca-facil.png", width:520, height:211},
+          {name:"Atún claro ventresca en aceite de oliva", detail:"Lata de 115 g", image:D+"calvo-ali-ventresca.png", width:299, height:229}
+        ]},
         {title:"Atún en girasol", id:"calvo-atun", half:true, items:[
           {name:"Atún claro en aceite", detail:"Lata de 80 g", image:D+"calvo-ali-atun-girasol-lata.png", width:229, height:220},
           {name:"Atún claro en girasol", detail:"Lata de 160 g", image:D+"calvo-ali-atun-girasol-160.png", width:400, height:440},
           {name:"Atún claro en girasol", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
           {name:"Atún claro en girasol · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211}
-        ]},
-        {title:"Atún en oliva", half:true, items:[
-          {name:"Atún en aceite de oliva · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-lata.png", width:520, height:213},
-          {name:"Atún en aceite de oliva · Vuelca Fácil", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-oliva-vuelca-facil.png", width:520, height:211},
-          {name:"Atún claro ventresca en aceite de oliva", detail:"Lata de 115 g", image:D+"calvo-ali-ventresca.png", width:299, height:229}
         ]},
         {title:"Atún en escabeche y al natural", items:[
           {name:"Atún claro en escabeche", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-escabeche-pack.png", width:520, height:219},
