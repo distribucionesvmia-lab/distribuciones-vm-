@@ -734,3 +734,4 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-l-cols .pw-l-card{min-height:72px;padding:7px 14px;gap:12px}
 .pw-l-cols .pw-l-card img{width:84px;height:56px}
 .pw-l-cols .pw-l-card b{font-size:.94rem}
+.pw-e-logo[src*="carmencita"]{width:clamp(92px,8vw,120px);border-radius:12px}

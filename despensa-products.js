@@ -263,6 +263,7 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', family: 'Carmencita', color: '#f7e7d2', ink: '#5a2410',
+      logo: {image:'assets/despensa/carmencita-logo.png', width:700, height:812, alt:'Carmencita'},
       eyebrow: 'Especias y hierbas', title: 'Carmencita. «Cultura del sabor.»',
       note: 'En los formatos PET y gramajes que usa una cocina profesional, servicio tras servicio. Imágenes de Carmencita: ilustración de la especia y, donde aparece, su bote PET',
       variants: [
