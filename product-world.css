@@ -712,3 +712,7 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 #prima-monodosis .pw-e-multi{mix-blend-mode:normal}
 
 .pw-amb img[src*="maille-ambiente"]{width:min(100%,1100px);border-radius:6px}
+
+/* Fotos de ambiente que ya incluyen la botella: ocupan toda la columna, sin recuadro ni botella suelta */
+.pw-d-image.is-solo>img:not(.pw-d-fondo){display:none!important}
+.pw-d-image.is-solo .pw-d-fondo{opacity:1;border-radius:0;object-position:50% 50%}

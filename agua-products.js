@@ -53,8 +53,8 @@ window.ProductWorld.init({
       eyebrow:'Agua con gas y sabores', title:'Un agua con gas 100 % natural.',
       frames:[
         {name:'Pedras Limón',description:'Una propuesta con limón para ampliar la carta de bebidas.',image:'assets/agua/pedras-limao-botella.png',width:126,height:408,alt:'Botella Pedras con limón',color:'#f1e9aa',fondo:'assets/agua/pedras-limao-ambiente.jpg'},
-        {name:'Frutos rojos',description:'Pedras con frutos rojos, otra expresión de la gama.',image:'assets/agua/pedras-frutos-vermelhos-ambiente.jpg',width:1350,height:1350,alt:'Botella Pedras de frutos rojos junto a una cascada y frutos rojos frescos',color:'#e8d8d9'},
-        {name:'Pedras Mandarina',description:'Pedras con mandarina, otra expresión de la gama.',image:'assets/agua/pedras-tangerina-ambiente.jpg',width:1350,height:1350,alt:'Botella Pedras de mandarina entre un remolino de agua y mandarinas',color:'#f8e0bd'},
+        {name:'Frutos rojos',description:'Pedras con frutos rojos, otra expresión de la gama.',image:'assets/agua/pedras-frutos-vermelhos-botella.png',width:133,height:428,alt:'Botella Pedras de frutos rojos junto a una cascada y frutos rojos frescos',color:'#e8d8d9',fondo:'assets/agua/pedras-frutos-vermelhos-ambiente.jpg',solo:true},
+        {name:'Pedras Mandarina',description:'Pedras con mandarina, otra expresión de la gama.',image:'assets/agua/pedras-tangerina-botella.png',width:133,height:428,alt:'Botella Pedras de mandarina entre un remolino de agua y mandarinas',fondo:'assets/agua/pedras-tangerina-ambiente.jpg',solo:true,color:'#f8e0bd'},
         {name:'Pedras Salgadas',description:'Pedras Salgadas, «un agua con gas 100 % natural», de origen natural. El vidrio forma parte de su propuesta para la restauración. Es el agua base de los sabores anteriores.',image:'assets/agua/pedras-75-alt.png',width:800,height:1200,alt:'Botella Pedras Salgadas de 75 centilitros',color:'#dcead3'}
       ]
     },
