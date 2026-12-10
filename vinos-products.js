@@ -8,16 +8,16 @@ window.ProductWorld.init({
     {
       template:'hero', family:'Palacio de Bornos', color:'#eba061', ink:'#251d17',
       eyebrow:'Bodega Palacio de Bornos', title:'Verdejo. El alma máter de Rueda.',
-      description:'Palacio de Bornos Verdejo, D.O. Rueda, añada 2026 con tapón de rosca, en botella de 75 cl. «Captura la esencia de la D.O. Rueda»; «el alma máter de la bodega». Desde aquí, el resto de la casa: blancos, frizzantes, tintos del grupo en Ribera y espumosos.',
+      description:'Palacio de Bornos Verdejo, D.O. Rueda, añada 2026 con tapón de rosca, en botella de 75 cl y en cajas de 6 botellas. «Captura la esencia de la D.O. Rueda»; «el alma máter de la bodega». Desde aquí, el resto de la casa: blancos, frizzantes, tintos del grupo en Ribera y espumosos.',
       backword:'RUEDA', bottom:'01 — Palacio de Bornos',
-      product:{name:'Palacio de Bornos Verdejo 2026 · tapón de rosca · 75 cl', image:'assets/marcas/bornos-verdejo-recto.png', width:238, height:1000, alt:'Botella de Palacio de Bornos Verdejo 2026 con tapón de rosca'}
+      product:{name:'Palacio de Bornos Verdejo 2026 · tapón de rosca · 75 cl · caja de 6', image:'assets/marcas/bornos-verdejo-recto.png', width:238, height:1000, alt:'Botella de Palacio de Bornos Verdejo 2026 con tapón de rosca'}
     },
     {
       template:'lineup', family:'Palacio de Bornos', color:'#efe5d3', ink:'#392b1f',
       eyebrow:'Palacio de Bornos · Blancos', title:'Los blancos de Rueda.',
       note:'Colección: «equilibra tradición e innovación»',
       variants:[
-        {name:'Palacio de Bornos Verdejo · tapón de rosca · 2026', description:'Cosecha nueva al mismo precio que la anterior, ahora con tapón de rosca: se abre sin esfuerzo ni descorche, más práctico para el servicio. Amarillo pajizo con reflejos verdosos; aroma intenso de cítricos con matices herbáceos y anisados; paladar equilibrado, de acidez fresca. Sírvelo a 10-12 ºC.', image:'assets/marcas/bornos-verdejo-recto.png', width:238, height:1000, alt:'Botella de Palacio de Bornos Verdejo 2026 con tapón de rosca'},
+        {name:'Palacio de Bornos Verdejo · tapón de rosca · 2026', description:'Cosecha nueva al mismo precio que la anterior, ahora con tapón de rosca: se abre sin esfuerzo ni descorche, más práctico para el servicio. Amarillo pajizo con reflejos verdosos; aroma intenso de cítricos con matices herbáceos y anisados; paladar equilibrado, de acidez fresca. Se sirve en cajas de 6 botellas. Sírvelo a 10-12 ºC.', image:'assets/marcas/bornos-verdejo-recto.png', width:238, height:1000, alt:'Botella de Palacio de Bornos Verdejo 2026 con tapón de rosca'},
         {name:'La Caprichosa · Verdejo 2025', description:'Verdejo sobre lías de Palacio de Bornos.', image:B+'la-caprichosa-verdejo.png', width:119, height:478, alt:'Botella La Caprichosa Verdejo sobre lías'},
         {name:'Verdejo fermentado en barrica · 2023', description:'Blanco de Palacio de Bornos fermentado en barrica.', image:'assets/marcas/bornos-fermentado.png', width:270, height:612, alt:'Botella Palacio de Bornos Verdejo fermentado en barrica'},
         {name:'Bornos Semidulce Verdejo', description:'Verdejo semidulce de Palacio de Bornos.', image:B+'bornos-semidulce-verdejo.png', width:135, height:546, alt:'Botella Palacio de Bornos Verdejo Semidulce'}
