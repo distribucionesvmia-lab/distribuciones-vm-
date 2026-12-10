@@ -654,7 +654,7 @@ html[data-despensa] .pw-mobile-anim .pw-e-art,html[data-despensa] .pw-mobile-ani
 .pw-d-image.has-fondo>img:not(.pw-d-fondo){position:relative;z-index:1}
 
 /* Prima monodosis: caja pequeña, centrada a la derecha en la banda del bodegón */
-.pw-a.is-wide .pw-a-product[src*="prima-mayonesa-caja"],.pw-a.is-wide .pw-a-product[src*="prima-ketchup-caja"]{left:auto;right:14%;bottom:4%;width:min(44%,540px);transform:none;object-position:right bottom}
+.pw-a.is-wide .pw-a-product[src*="prima-mayonesa-caja"],.pw-a.is-wide .pw-a-product[src*="prima-ketchup-caja"],.pw-a.is-wide .pw-a-product[src*="prima-mostaza-caja"]{left:auto;right:14%;bottom:4%;width:min(44%,540px);transform:none;object-position:right bottom}
 /* vídeo de formato cuadrado y baja resolución: se muestra más pequeño y centrado */
 .pw-v-frame.is-small{width:min(100%,520px);margin-left:auto;margin-right:auto;border-radius:14px;overflow:hidden}
 .pw-amb img[src*="batidos-nuevos-productos"]{width:min(100%,1200px)}
@@ -707,3 +707,6 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 
 /* Nombres largos en las tarjetas de gama: letra más pequeña para que no desborden */
 .pw-b-panel.is-long .pw-b-copy h3{font-size:clamp(1.35rem,2.4vw,2.3rem);line-height:1.08}
+
+/* Cajas monodosis Prima sobre fondo rojo: sin mezcla multiplicar para no oscurecerlas */
+#prima-monodosis .pw-e-multi{mix-blend-mode:normal}

@@ -173,20 +173,13 @@ window.ProductWorld.init({
       product: {name:'Formatos de hostelería Prima', image:'assets/despensa/prima/prima-bodegon-hosteleria.png', width:1055, height:406, wide:true, alt:'Formatos de hostelería de Prima: salsa brava y kétchup de 1,8 kg en botella, y cubos de alioli, cheddar y mayonesa de 1,8, 2,9 y 4,4 kg'}
     },
     {
-      template: 'hero', family: 'Prima · Monodosis', id: 'prima-monodosis', color: '#cf0122', ink: '#ffffff', dark: true,
+      template: 'lineup', family: 'Prima · Monodosis', id: 'prima-monodosis', color: '#cf0122', ink: '#ffffff', dark: true,
       eyebrow: 'Para la barra y el servicio', title: 'Prima, en bolsita monodosis.',
-      description: 'Kétchup, mayonesa y mostaza Prima en bolsita individual, para servir en mesa, barra, terraza y reparto a domicilio.',
-      bottom: 'Kétchup, mayonesa y mostaza',
-      logo: {image:D+'prima-logo.png', width:430, height:280, alt:'Prima'},
-      product: {name:'Mayonesa Prima en bolsitas monodosis · caja de 220 bolsitas de 10 ml', image:'assets/despensa/prima/prima-mayonesa-caja-220.png?v=2', width:720, height:496, wide:true, alt:'Caja de 220 bolsitas de mayonesa Prima de 10 ml'}
-    },
-    {
-      template: 'hero', family: 'Prima · Monodosis', id: 'prima-monodosis-ketchup', color: '#cf0122', ink: '#ffffff', dark: true,
-      eyebrow: 'Para la barra y el servicio', title: 'Kétchup Prima, en bolsita monodosis.',
-      description: 'La caja de 230 bolsitas de kétchup Prima de 10 g, con 40 bolsitas gratis, lista para servir en mesa, barra y terraza.',
-      bottom: 'Kétchup · 230 + 40 bolsitas gratis',
-      logo: {image:D+'prima-logo.png', width:430, height:280, alt:'Prima'},
-      product: {name:'Kétchup Prima en bolsitas monodosis · caja de 230 + 40 bolsitas de 10 g', image:'assets/despensa/prima/prima-ketchup-caja-270.png', width:882, height:608, wide:true, alt:'Caja de 230 bolsitas de kétchup Prima de 10 g con 40 bolsitas gratis'}
+      variants: [
+        {name:'Kétchup · caja de 220 bolsitas de 10 g', description:'Kétchup Prima en bolsita individual, nuevo formato, para servir en mesa, barra y terraza.', image:'assets/despensa/prima/prima-ketchup-lineup.png', width:1000, height:683, alt:'Caja de 220 bolsitas de kétchup Prima de 10 g'},
+        {name:'Mayonesa · caja de 220 bolsitas de 10 ml', description:'Mayonesa Prima en bolsita individual, nuevo formato, para servir en mesa, barra y terraza.', image:'assets/despensa/prima/prima-mayonesa-lineup.png', width:720, height:496, alt:'Caja de 220 bolsitas de mayonesa Prima de 10 ml'},
+        {name:'Mostaza · caja de 180 bolsitas de 4 g', description:'Mostaza Prima en bolsita individual, para servir en mesa, barra y terraza.', image:'assets/despensa/prima/prima-mostaza-lineup.png', width:1000, height:632, alt:'Caja de 180 bolsitas de mostaza Prima de 4 g'}
+      ]
     },
     {
       template: 'lineup', id: 'basicos-cocina', family: 'Básicos de cocina', color: '#f7e6d3', ink: '#7a1d10',
@@ -238,6 +231,14 @@ window.ProductWorld.init({
       bottom: 'Gama de salsas en bote',
       logo: {image:D+'prima-logo.png', width:430, height:280, alt:'Prima'},
       product: {name:'Gama de salsas Prima', image:D+'prima-gama.png', width:1640, height:517, wide:true, alt:'Gama de salsas Prima: mayonesas, kétchup, mostazas y otras salsas'}
+    },
+    {
+      template: 'lineup', id: 'prima-maille', family: 'Prima · Maille', color: '#f3e7b8', ink: '#2a2118',
+      eyebrow: 'Mostazas · desde 1747', title: 'Maille, la mostaza de Dijon.',
+      variants: [
+        {name:'Mostaza a l\'Ancienne · 210 g', description:'Mostaza a la antigua Maille, con granos enteros, en tarro de 210 g.', image:D+'maille-ancienne-210g.png', width:513, height:760, alt:'Tarro de mostaza a la antigua Maille de 210 g'},
+        {name:'Mostaza Dijon Originale · 215 g', description:'Mostaza de Dijon Maille, en tarro de 215 g.', image:D+'maille-dijon-215g.png', width:510, height:760, alt:'Tarro de mostaza de Dijon Maille de 215 g'}
+      ]
     },
     {
       template: 'range', family: 'Carbonell · Koipe', color: '#fff8e6', ink: '#1f6b43',
