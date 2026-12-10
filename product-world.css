@@ -749,3 +749,4 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 @media(min-width:761px){.pw-opening.is-copy-right .pw-opening-copy{grid-column:2;justify-self:end;max-width:min(640px,100%)}.pw-opening.is-copy-right{grid-template-columns:.9fr 1.1fr}}
 @media(min-width:761px){.pw-photo.is-copy-right .pw-opening-bg{object-position:0% 50%}}
 @media(min-width:761px){.pw-photo.is-copy-right::before{background:linear-gradient(270deg,rgba(12,9,6,.92) 0%,rgba(12,9,6,.82) 45%,rgba(12,9,6,.35) 72%,rgba(12,9,6,0) 100%),linear-gradient(0deg,rgba(12,9,6,.6) 0%,rgba(12,9,6,0) 28%)}}
+@media(min-width:761px){.pw-opening.pw-photo.is-copy-right .pw-opening-bg[src]{object-position:0% 50%}}

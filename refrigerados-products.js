@@ -186,14 +186,14 @@
 
   /* Hostelería / Alimentación: dos vistas en la misma página */
   const modoNav = document.querySelector('.sh-sub.ds-modo');
-  const PORTADA_A = { src: 'assets/refrigerados/portada-refrigerados-alimentacion.jpg', w: 1800, h: 800, alt: 'Sobres de jamón, chorizo y fiambre, quesos y natillas para la nevera' };
+  const PORTADA_A = { src: 'assets/refrigerados/portada-refrigerados-alimentacion.jpg?v=6', w: 1800, h: 800, alt: 'Sobres de jamón, chorizo y fiambre, quesos y natillas para la nevera' };
   const opening = document.querySelector('.pw-opening'), opImg = opening && opening.querySelector('.pw-opening-bg'), opTxt = opening && opening.querySelector('.pw-opening-copy > p:not(.pw-kicker)'), opMore = opening && opening.querySelector('.pw-more-text'), opBot = opening && opening.querySelector('.pw-opening-bottom span');
   const ORIG = opImg ? { src: opImg.getAttribute('src'), w: opImg.getAttribute('width'), h: opImg.getAttribute('height'), alt: opImg.getAttribute('alt'), txt: opTxt ? opTxt.textContent : '', bot: opBot ? opBot.textContent : '' } : null;
   function aplicarModo() {
     if (modoNav) modoNav.querySelectorAll('a').forEach(a => { if (a.dataset.modo === modo) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     document.documentElement.setAttribute('data-despensa', modo);
     if (opImg) {
-      const c = modo === 'a' ? PORTADA_A : ORIG;
+      const c = modo === 'a' ? PORTADA_A : ORIG; opening.classList.toggle('is-copy-right', modo === 'a');
       if (opImg.getAttribute('src') !== c.src) { opImg.setAttribute('src', c.src); opImg.setAttribute('width', c.w); opImg.setAttribute('height', c.h); opImg.setAttribute('alt', c.alt); }
       if (opTxt) opTxt.textContent = modo === 'a' ? 'Fiambre, embutido, quesos y postres lácteos en sobre y formato pequeño, para tu nevera.' : ORIG.txt;
       if (opMore) opMore.hidden = modo !== 'h';
