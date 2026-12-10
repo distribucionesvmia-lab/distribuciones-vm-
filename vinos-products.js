@@ -58,10 +58,10 @@ window.ProductWorld.init({
       /* Promoción de Navidad: la mención se muestra solo hasta el 9 de enero de 2027 y desaparece sola el 10. Para quitarla antes, borrar esta línea. */
       sugerencia: (new Date() < new Date(2027, 0, 10)) ? {href:'promociones.html', clase:'pw-e-sug--promo', title:'Promoción de Navidad', text:'En los espumosos Brut, Semiseco y Rosado de Palacio de Bornos, con 5 unidades, una de regalo (el Nature tiene otro descuento especial). Ver la promoción →'} : null,
       variants:[
-        {name:'Espumoso Palacio de Bornos Nature', description:'Vino espumoso Nature de Palacio de Bornos. No entra en el 5+1: tiene otro descuento especial, consúltanos.', image:B+'bornos-espumoso-brut-nature.png', width:222, height:755, alt:'Botella Palacio de Bornos Verdejo Brut Nature, espumoso de Rueda'},
-        {name:'Espumoso Palacio de Bornos Brut', description:'Vino espumoso Brut de Palacio de Bornos. Promoción de Navidad: con 5 unidades, una de regalo.', image:B+'bornos-espumoso-brut.png', width:208, height:756, alt:'Botella Palacio de Bornos Verdejo Brut, espumoso de Rueda'},
-        {name:'Espumoso Palacio de Bornos Semiseco', description:'Vino espumoso semiseco de Palacio de Bornos. Promoción de Navidad: con 5 unidades, una de regalo.', image:B+'bornos-espumoso-semiseco.png', width:208, height:755, alt:'Botella Palacio de Bornos Verdejo Semiseco, espumoso de Rueda'},
-        {name:'Espumoso Palacio de Bornos Rosado', description:'Vino espumoso rosado de Palacio de Bornos. Promoción de Navidad: con 5 unidades, una de regalo.', image:B+'bornos-espumoso-rosado-semiseco.png', width:208, height:755, alt:'Botella Palacio de Bornos Rosado Semiseco, espumoso de Rueda'}
+        {name:'Espumoso Palacio de Bornos Nature · otro descuento', description:'Vino espumoso Nature de Palacio de Bornos. No entra en el 5+1: tiene otro descuento especial, consúltanos.', image:B+'bornos-espumoso-brut-nature.png', width:222, height:755, alt:'Botella Palacio de Bornos Verdejo Brut Nature, espumoso de Rueda'},
+        {name:'Espumoso Palacio de Bornos Brut · 5+1', description:'Vino espumoso Brut de Palacio de Bornos. Promoción de Navidad: con 5 unidades, una de regalo.', image:B+'bornos-espumoso-brut.png', width:208, height:756, alt:'Botella Palacio de Bornos Verdejo Brut, espumoso de Rueda'},
+        {name:'Espumoso Palacio de Bornos Semiseco · 5+1', description:'Vino espumoso semiseco de Palacio de Bornos. Promoción de Navidad: con 5 unidades, una de regalo.', image:B+'bornos-espumoso-semiseco.png', width:208, height:755, alt:'Botella Palacio de Bornos Verdejo Semiseco, espumoso de Rueda'},
+        {name:'Espumoso Palacio de Bornos Rosado · 5+1', description:'Vino espumoso rosado de Palacio de Bornos. Promoción de Navidad: con 5 unidades, una de regalo.', image:B+'bornos-espumoso-rosado-semiseco.png', width:208, height:755, alt:'Botella Palacio de Bornos Rosado Semiseco, espumoso de Rueda'}
       ]
     },
     {

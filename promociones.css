@@ -37,3 +37,6 @@
 .promo-asi-txt h2{margin:.2em 0 .5em;font-size:clamp(1.9rem,4vw,3.1rem);line-height:1.04}
 .promo-asi-txt p:not(.pw-kicker){max-width:48ch;font-size:1.05rem;line-height:1.55;margin:0 0 .8em}
 @media(max-width:760px){.promo-asi{grid-template-columns:1fr}}
+
+.promo-botellas .promo-tag{font-style:normal;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#f0c96a;color:#3a0f1a;border-radius:999px;padding:4px 12px}
+.promo-botellas .promo-tag.is-otro{background:transparent;color:#f6e6c4;border:1px solid rgba(246,230,196,.6);max-width:14ch;line-height:1.2;padding:4px 10px}
