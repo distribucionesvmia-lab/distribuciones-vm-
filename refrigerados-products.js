@@ -268,7 +268,7 @@
   document.addEventListener('focusin', place);
 })();
 
-/* Aviso de novedad: sale 5 segundos al entrar en la página, durante 1 mes */
+/* Aviso de novedad: sale 10 segundos al entrar en la página, durante 1 mes */
 (function () {
   /* se muestra durante 1 mes (del 10-12-2026 al 10-01-2027) */
   if (Date.now() > new Date(2027, 0, 10, 23, 59, 59).getTime()) return;
@@ -279,14 +279,14 @@
   var t, w, hecho = false, root = document.documentElement;
   function cerrar() { d.classList.remove('is-on'); clearTimeout(t); setTimeout(function () { d.remove(); }, 500); }
   d.querySelector('button').addEventListener('click', cerrar);
-  /* sale 2 s después de entrar en la vista Alimentación y dura 5 s */
+  /* sale 2 s después de entrar en la vista Alimentación y dura 10 s */
   function revisar() {
     if (hecho) return;
     if (root.getAttribute('data-despensa') === 'a') {
       if (!w) w = setTimeout(function () {
         w = null;
         if (hecho || root.getAttribute('data-despensa') !== 'a') return;
-        hecho = true; d.classList.add('is-on'); t = setTimeout(cerrar, 5000);
+        hecho = true; d.classList.add('is-on'); t = setTimeout(cerrar, 10000);
       }, 2000);
     } else if (w) { clearTimeout(w); w = null; }
   }
