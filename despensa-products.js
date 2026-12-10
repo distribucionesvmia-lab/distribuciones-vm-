@@ -233,6 +233,11 @@ window.ProductWorld.init({
       product: {name:'Gama de salsas Prima', image:D+'prima-gama.png', width:1640, height:517, wide:true, alt:'Gama de salsas Prima: mayonesas, kétchup, mostazas y otras salsas'}
     },
     {
+      template: 'ambiente', id: 'prima-maille-banner', family: 'Prima · Maille', label: 'Maille', color: '#f3e7b8', ink: '#2a2118',
+      image: D+'maille-ambiente.jpg', width: 1445, height: 800,
+      alt: 'Mostaza a la antigua Maille en una cuchara y mostaza de Dijon Maille con pan sobre una tabla de madera'
+    },
+    {
       template: 'lineup', id: 'prima-maille', family: 'Prima · Maille', color: '#f3e7b8', ink: '#2a2118',
       eyebrow: 'Mostazas · desde 1747', title: 'Maille, la mostaza de Dijon.',
       variants: [

@@ -710,3 +710,5 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 
 /* Cajas monodosis Prima sobre fondo rojo: sin mezcla multiplicar para no oscurecerlas */
 #prima-monodosis .pw-e-multi{mix-blend-mode:normal}
+
+.pw-amb img[src*="maille-ambiente"]{width:min(100%,1100px);border-radius:6px}
