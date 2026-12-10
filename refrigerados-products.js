@@ -276,8 +276,20 @@
   d.className = 'rf-novedad'; d.setAttribute('role', 'status');
   d.innerHTML = '<img src="assets/refrigerados/extra/campofrio_chopped-80g.png" width="352" height="523" alt="Chopped cocido en lata de Campofrío, envase de 80 g"><div><b>Novedad</b><strong>Descubre el nuevo Chopped cocido en lata</strong><span>Con 85 % de carne. Cocido en lata para mantener todo su sabor y jugosidad, potenciando el aroma. Campofrío, en lonchas · 80 g.</span></div><button type="button" aria-label="Cerrar">×</button>';
   document.body.appendChild(d);
-  var t;
+  var t, w, hecho = false, root = document.documentElement;
   function cerrar() { d.classList.remove('is-on'); clearTimeout(t); setTimeout(function () { d.remove(); }, 500); }
   d.querySelector('button').addEventListener('click', cerrar);
-  setTimeout(function () { d.classList.add('is-on'); t = setTimeout(cerrar, 5000); }, 900);
+  /* sale 2 s después de entrar en la vista Alimentación y dura 5 s */
+  function revisar() {
+    if (hecho) return;
+    if (root.getAttribute('data-despensa') === 'a') {
+      if (!w) w = setTimeout(function () {
+        w = null;
+        if (hecho || root.getAttribute('data-despensa') !== 'a') return;
+        hecho = true; d.classList.add('is-on'); t = setTimeout(cerrar, 5000);
+      }, 2000);
+    } else if (w) { clearTimeout(w); w = null; }
+  }
+  new MutationObserver(revisar).observe(root, { attributes: true, attributeFilter: ['data-despensa'] });
+  revisar();
 })();
