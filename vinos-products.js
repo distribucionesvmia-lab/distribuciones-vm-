@@ -10,7 +10,7 @@ window.ProductWorld.init({
       eyebrow:'Bodega Palacio de Bornos', title:'Verdejo. El alma máter de Rueda.',
       description:'Palacio de Bornos Verdejo, D.O. Rueda, en botella de 75 cl (también con tapón de rosca). «Captura la esencia de la D.O. Rueda»; «el alma máter de la bodega». Desde aquí, el resto de la casa: blancos, frizzantes, tintos del grupo en Ribera y espumosos.',
       backword:'RUEDA', bottom:'01 — Palacio de Bornos',
-      product:{name:'Palacio de Bornos Verdejo 2025 · 75 cl', image:'assets/marcas/bornos-verdejo.png', width:187, height:622, alt:'Botella original de Palacio de Bornos Verdejo'}
+      product:{name:'Palacio de Bornos Verdejo 2025 · 75 cl', image:'assets/marcas/bornos-verdejo-recto.png', width:238, height:1000, alt:'Botella original de Palacio de Bornos Verdejo'}
     },
     {
       template:'lineup', family:'Palacio de Bornos', color:'#efe5d3', ink:'#392b1f',
