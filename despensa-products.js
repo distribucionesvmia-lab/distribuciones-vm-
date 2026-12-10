@@ -318,6 +318,7 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', family: 'Borges · Hostelería', color: '#f4e4d0', ink: '#6a1d12',
+      logo: {image:'assets/despensa/borges-logo.png', width:883, height:312, alt:'Borges'},
       eyebrow: 'Frutos secos y aperitivos', title: 'Borges, para la barra y la cocina.',
       note: 'Borges Professional: «Ponemos en tu cocina lo mejor del Mediterráneo». Imagen de la gama en formato comercial · puede diferir del formato de hostelería',
       variants: [
@@ -333,6 +334,7 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', family: 'Borges · Siropes', color: '#fbf6ee', ink: '#5b341a',
+      logo: {image:'assets/despensa/borges-logo.png', width:883, height:312, alt:'Borges'},
       eyebrow: 'Siropes Exquizito · 1 kg', title: 'El toque final del postre.',
       note: 'La gama Exquizito de Borges, «la solución más dulce para darle el toque final» a postres, helados y copas, en botella de 1 kg.',
       variants: [
