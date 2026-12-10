@@ -24,11 +24,6 @@ window.ProductWorld.init({
       ]
     },
     {
-      template:'ambiente', id:'bornos-tapon-rosca', family:'Palacio de Bornos', eyebrow:'Palacio de Bornos · Blancos', label:'Tapón de rosca', color:'#efe5d3', ink:'#392b1f',
-      image:'assets/marcas/bornos-tapon-rosca-zoom.jpg?v=2', width:940, height:940,
-      alt:'Zoom del tapón de rosca de Palacio de Bornos Verdejo 2026, en cápsula naranja sobre la botella negra'
-    },
-    {
       template:'lineup', family:'Palacio de Bornos', color:'#f9dcb6', ink:'#281c16',
       eyebrow:'Palacio de Bornos · Frizzantes', title:'Frizzante, fresco y ligero.',
       note:'Bornos Frizzante Verdejo y Rosado (5,5º) y Laué, el frizzante de Palacio de Bornos en lata. Laué: «una actitud: fresca, vibrante y auténtica»',
