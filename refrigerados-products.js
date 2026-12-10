@@ -274,7 +274,7 @@
   if (Date.now() > new Date(2027, 0, 10, 23, 59, 59).getTime()) return;
   var d = document.createElement('div');
   d.className = 'rf-novedad'; d.setAttribute('role', 'status');
-  d.innerHTML = '<img src="assets/refrigerados/extra/campofrio_chopped-80g.png" width="352" height="523" alt="Chopped cocido en lata de Campofrío, envase de 80 g"><div><b>Novedad</b><strong>Campofrío · Chopped cocido en lata</strong><span>En lonchas, envase de 80 g. Ya disponible.</span></div><button type="button" aria-label="Cerrar">×</button>';
+  d.innerHTML = '<img src="assets/refrigerados/extra/campofrio_chopped-80g.png" width="352" height="523" alt="Chopped cocido en lata de Campofrío, envase de 80 g"><div><b>Novedad</b><strong>Descubre el nuevo Chopped cocido en lata</strong><span>Con 85 % de carne. Cocido en lata para mantener todo su sabor y jugosidad, potenciando el aroma. Campofrío, en lonchas · 80 g.</span></div><button type="button" aria-label="Cerrar">×</button>';
   document.body.appendChild(d);
   var t;
   function cerrar() { d.classList.remove('is-on'); clearTimeout(t); setTimeout(function () { d.remove(); }, 500); }
