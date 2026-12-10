@@ -24,15 +24,13 @@
 */
 window.DVM_NOVEDADES = [
   {
-    etiqueta: 'Cosecha 2026 · Tapón de rosca', destacado: 'Nueva cosecha · Al mismo precio que la anterior',
+    etiqueta: 'Cosecha 2026 · Tapón de rosca', destacado: 'Cosecha nueva · Mismo precio · Se abre sin esfuerzo',
     marca: 'Palacio de Bornos · D.O. Rueda', nombre: 'Palacio de Bornos Verdejo 2026', formato: '75 cl · tapón de rosca',
-    texto: 'Nueva cosecha 2026 del Verdejo de Palacio de Bornos, al mismo precio que la cosecha anterior. Además, ahora con tapón de rosca: más fácil de abrir y más práctico, sobre todo para el personal de sala: se abre sin esfuerzo y sin descorche.',
+    texto: 'Cosecha nueva al mismo precio que la anterior, y ahora con tapón de rosca: se abre en un gesto, sin sacacorchos ni esfuerzo. Más rápido para el servicio y más práctico en sala, sobre todo para el personal que descorcha muchas botellas al día. El mismo Verdejo de Rueda, fresco y de aroma cítrico, con todo a favor para ofrecerlo.',
     ficha: [
-      ['Denominación', 'D.O. Rueda'],
-      ['Cosecha', '2026'],
-      ['Cierre', 'Tapón de rosca: más fácil de abrir y más práctico; el personal de sala lo abre sin esfuerzo ni descorche'],
-      ['Precio', 'El mismo que la cosecha anterior'],
-      ['Formato', 'Botella de 75 cl'],
+      ['Por qué ofrecerlo', 'Cosecha 2026 al mismo precio que la anterior: renuevas la carta sin subir el coste'],
+      ['Ventaja del cierre', 'Tapón de rosca: se abre sin esfuerzo ni descorche, más fácil y práctico para el personal de sala'],
+      ['Denominación', 'D.O. Rueda · Botella de 75 cl'],
       ['Cata', 'Amarillo pajizo con reflejos verdosos; aroma intenso de cítricos con matices herbáceos y anisados; paladar equilibrado, de acidez fresca'],
       ['Servir a', '10-12 ºC']
     ],
