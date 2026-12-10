@@ -61,6 +61,7 @@ window.ProductWorld.init({
     },
     {
       template:'lineup', family:'Pazos de Baró', color:'#dfe7d0', ink:'#2b3320',
+      logo:{image:'assets/vinos/pingoleta-logo.png', width:663, height:220, alt:'Pingoleta by Pazos de Baró'},
       eyebrow:'Pazos de Baró · Vinos', title:'Pazos de Baró. Carácter y personalidad.',
       note:'Pingoleta, de Ribera del Duero: «un equilibrio que despierta los sentidos»; el Godello, de IGP Castilla y León: «un vino con carácter y personalidad». Pink-goleta, el clarete de la casa, completa el trío',
       variants:[
