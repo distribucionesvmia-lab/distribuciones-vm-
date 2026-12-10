@@ -25,7 +25,7 @@ window.ProductWorld.init({
     },
     {
       template:'ambiente', id:'bornos-tapon-rosca', family:'Palacio de Bornos', eyebrow:'Palacio de Bornos · Blancos', label:'Tapón de rosca', color:'#efe5d3', ink:'#392b1f',
-      image:'assets/marcas/bornos-tapon-rosca-zoom.jpg', width:1445, height:920,
+      image:'assets/marcas/bornos-tapon-rosca-zoom.jpg?v=2', width:940, height:940,
       alt:'Zoom del tapón de rosca de Palacio de Bornos Verdejo 2026, en cápsula naranja sobre la botella negra'
     },
     {
