@@ -267,3 +267,17 @@
   document.addEventListener('mouseover', place);
   document.addEventListener('focusin', place);
 })();
+
+/* Aviso de novedad: sale 5 segundos al entrar en la página, durante 1 mes */
+(function () {
+  /* se muestra durante 1 mes (del 10-12-2026 al 10-01-2027) */
+  if (Date.now() > new Date(2027, 0, 10, 23, 59, 59).getTime()) return;
+  var d = document.createElement('div');
+  d.className = 'rf-novedad'; d.setAttribute('role', 'status');
+  d.innerHTML = '<img src="assets/refrigerados/extra/campofrio_chopped-80g.png" width="352" height="523" alt="Chopped cocido en lata de Campofrío, envase de 80 g"><div><b>Novedad</b><strong>Campofrío · Chopped cocido en lata</strong><span>En lonchas, envase de 80 g. Ya disponible.</span></div><button type="button" aria-label="Cerrar">×</button>';
+  document.body.appendChild(d);
+  var t;
+  function cerrar() { d.classList.remove('is-on'); clearTimeout(t); setTimeout(function () { d.remove(); }, 500); }
+  d.querySelector('button').addEventListener('click', cerrar);
+  setTimeout(function () { d.classList.add('is-on'); t = setTimeout(cerrar, 5000); }, 900);
+})();
