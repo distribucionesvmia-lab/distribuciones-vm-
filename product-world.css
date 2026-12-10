@@ -736,4 +736,4 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-l-cols .pw-l-card b{font-size:.94rem}
 .pw-e-logo[src*="carmencita"]{width:clamp(92px,8vw,120px);border-radius:12px}
 .pw-e-logo[src*="pingoleta"]{width:clamp(150px,16vw,230px);filter:none}
-.pw-e-logo[src*="bifrutas-logo"]{width:clamp(96px,9vw,130px);filter:none}
+.pw-e-logo[src*="bifrutas-logo"]{width:clamp(92px,8vw,120px);filter:none;border-radius:16%}
