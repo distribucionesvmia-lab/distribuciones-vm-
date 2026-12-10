@@ -241,7 +241,7 @@
         const eList = scene.querySelector('.pw-e-list'); if (eList) eList.scrollTop = 0;
         if (scene.classList.contains('pw-d')) scene.style.setProperty('--scene',scene.querySelector('.pw-d-frame')?.style.getPropertyValue('--frame-color') || '');
       });
-      const staticMode = reduce.matches || mobile.matches || tablet.matches || !window.gsap || !window.ScrollTrigger;
+      const staticMode = reduce.matches || mobile.matches || !window.gsap || !window.ScrollTrigger;
       document.body.classList.toggle('pw-static', staticMode && !mobile.matches);
       if (mobile.matches && !reduce.matches && 'IntersectionObserver' in window) setupMobile();
       if (staticMode) return;
