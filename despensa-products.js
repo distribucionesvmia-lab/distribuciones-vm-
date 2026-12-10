@@ -178,7 +178,7 @@ window.ProductWorld.init({
       variants: [
         {name:'Kétchup · caja de 220 bolsitas de 10 g', description:'Kétchup Prima en bolsita individual, nuevo formato, para servir en mesa, barra y terraza.', image:'assets/despensa/prima/prima-ketchup-lineup.png?v=2', width:999, height:679, alt:'Caja de 220 bolsitas de kétchup Prima de 10 g'},
         {name:'Mayonesa · caja de 220 bolsitas de 10 ml', description:'Mayonesa Prima en bolsita individual, nuevo formato, para servir en mesa, barra y terraza.', image:'assets/despensa/prima/prima-mayonesa-lineup.png?v=2', width:720, height:495, alt:'Caja de 220 bolsitas de mayonesa Prima de 10 ml'},
-        {name:'Mostaza · caja de 180 bolsitas de 4 g', description:'Mostaza Prima en bolsita individual, para servir en mesa, barra y terraza.', image:'assets/despensa/prima/prima-mostaza-lineup.png?v=2', width:991, height:624, alt:'Caja de 180 bolsitas de mostaza Prima de 4 g'}
+        {name:'Mostaza · caja de 180 bolsitas de 4 g', description:'Mostaza Prima en bolsita individual, para servir en mesa, barra y terraza.', image:'assets/despensa/prima/prima-mostaza-lineup.png?v=3', width:1100, height:634, alt:'Caja de 180 bolsitas de mostaza Prima de 4 g'}
       ]
     },
     {
