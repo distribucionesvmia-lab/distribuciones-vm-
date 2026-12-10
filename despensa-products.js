@@ -239,6 +239,7 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', id: 'prima-maille', family: 'Prima · Maille', color: '#f3e7b8', ink: '#2a2118',
+      logo: {image:D+'maille-logo.jpg', width:768, height:531, alt:'Maille, maison fondée en 1747'},
       eyebrow: 'Mostazas · desde 1747', title: 'Maille, la mostaza de Dijon.',
       variants: [
         {name:'Mostaza a l\'Ancienne · 210 g', description:'Mostaza a la antigua Maille, con granos enteros, en tarro de 210 g.', image:D+'maille-ancienne-210g.png', width:513, height:760, alt:'Tarro de mostaza a la antigua Maille de 210 g'},
