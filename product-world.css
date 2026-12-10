@@ -716,3 +716,5 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 /* Fotos de ambiente que ya incluyen la botella: ocupan toda la columna, sin recuadro ni botella suelta */
 .pw-d-image.is-solo>img:not(.pw-d-fondo){display:none!important}
 .pw-d-image.is-solo .pw-d-fondo{opacity:1;border-radius:0;object-position:50% 50%}
+.pw-d-image.is-solo.is-contain .pw-d-fondo{object-fit:contain;object-position:50% 100%;border-radius:0}
+.pw-d-image.is-solo.is-contain .pw-d-fondo{top:190px;height:calc(100% - 190px)!important;object-position:50% 100%}
