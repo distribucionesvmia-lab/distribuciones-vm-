@@ -8,7 +8,7 @@ window.ProductWorld.init({
     {
       template:'hero', family:'Palacio de Bornos', color:'#eba061', ink:'#251d17',
       eyebrow:'Bodega Palacio de Bornos', title:'Verdejo. El alma máter de Rueda.',
-      description:'Palacio de Bornos Verdejo, D.O. Rueda, añada 2026 con tapón de rosca, en botella de 75 cl y en cajas de 6 botellas. La rosca se abre sin esfuerzo, también para el personal de sala que más cuesta descorchar: más rápido y práctico en pleno servicio. «Captura la esencia de la D.O. Rueda»; «el alma máter de la bodega». Desde aquí, el resto de la casa: blancos, frizzantes, tintos del grupo en Ribera y espumosos.',
+      description:'Palacio de Bornos Verdejo, D.O. Rueda, añada 2026 con tapón de rosca, en botella de 75 cl y en cajas de 6 botellas. La rosca se abre sin esfuerzo y facilita el trabajo del personal de sala, sobre todo de las camareras a las que más les cuesta descorchar. «Captura la esencia de la D.O. Rueda»; «el alma máter de la bodega». Desde aquí, el resto de la casa: blancos, frizzantes, tintos del grupo en Ribera y espumosos.',
       backword:'RUEDA', bottom:'01 — Palacio de Bornos',
       product:{name:'Palacio de Bornos Verdejo 2026 · tapón de rosca · 75 cl · caja de 6', image:'assets/marcas/bornos-verdejo-lupa-2026.png?v=3', width:798, height:1000, alt:'Botella de Palacio de Bornos Verdejo 2026 con una lupa que amplía su tapón de rosca'}
     },
