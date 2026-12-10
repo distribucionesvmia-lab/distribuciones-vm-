@@ -704,3 +704,6 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 /* Batidos de vidrio: botellas algo más grandes y fondo de salpicadura más intenso */
 @media(min-width:761px){#batidos-vidrio .pw-e-multi{max-height:min(84%,calc(100svh - 66px - 215px));max-width:min(40vw,560px)}}
 #batidos-vidrio .pw-e-fondo.is-current{opacity:.72}
+
+/* Nombres largos en las tarjetas de gama: letra más pequeña para que no desborden */
+.pw-b-panel.is-long .pw-b-copy h3{font-size:clamp(1.35rem,2.4vw,2.3rem);line-height:1.08}
