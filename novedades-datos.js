@@ -24,6 +24,21 @@
 */
 window.DVM_NOVEDADES = [
   {
+    etiqueta: 'Cosecha 2026 · Tapón de rosca', destacado: 'Nueva cosecha · Tapón de rosca',
+    marca: 'Palacio de Bornos · D.O. Rueda', nombre: 'Palacio de Bornos Verdejo 2026', formato: '75 cl · tapón de rosca',
+    texto: 'La nueva cosecha 2026 del Verdejo de Palacio de Bornos, ahora con tapón de rosca: fresco, de aroma cítrico y listo para servir.',
+    ficha: [
+      ['Denominación', 'D.O. Rueda'],
+      ['Cosecha', '2026'],
+      ['Cierre', 'Tapón de rosca'],
+      ['Formato', 'Botella de 75 cl'],
+      ['Cata', 'Amarillo pajizo con reflejos verdosos; aroma intenso de cítricos con matices herbáceos y anisados; paladar equilibrado, de acidez fresca'],
+      ['Servir a', '10-12 ºC']
+    ],
+    enlace: 'vinos.html',
+    fotos: ['assets/novedades/palacio-de-bornos-verdejo-2026.png']
+  },
+  {
     etiqueta: 'Edición limitada', destacado: 'Edición limitada · Campaña de Navidad',
     marca: 'Calvo · Luis Calvo', nombre: 'Lata de colección vintage Luis Calvo', formato: 'Estuche metálico de colección',
     texto: 'El homenaje gourmet a 85 años de historia (desde 1940). Un surtido exclusivo que reúne las 5 recetas tradicionales de la conservera gallega en un estuche metálico de colección.',
