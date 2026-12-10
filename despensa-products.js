@@ -205,7 +205,7 @@ window.ProductWorld.init({
       eyebrow: 'Paquete de 500 g', title: 'Pasta Gallo, de toda la vida.',
       note: 'Pasta Gallo en paquete de 500 g, en seis formatos para cada plato. Imágenes pendientes de la marca.',
       variants: [
-        {name:'Plumas nº 6 · 500 g', description:'Pasta Gallo, plumas nº 6, paquete de 500 g. Siempre al dente, no se pasa y no se pega.', image:D+'pasta-gallo-plumas-500g.png', width:456, height:760, alt:'Paquete de pasta Gallo plumas nº 6 de 500 g'},
+        {name:'Plumas nº 6 · 500 g', description:'Pasta Gallo, plumas nº 6, paquete de 500 g. Siempre al dente, no se pasa y no se pega.', image:D+'pasta-gallo-plumas-500g.png?v=2', width:456, height:760, alt:'Paquete de pasta Gallo plumas nº 6 de 500 g'},
         {name:'Espagueti · 500 g', description:'Pasta Gallo, espagueti, paquete de 500 g.'},
         {name:'Tallarín · 500 g', description:'Pasta Gallo, tallarín, paquete de 500 g.'},
         {name:'Vegetal · 500 g', description:'Pasta Gallo, pasta vegetal, paquete de 500 g.'},
