@@ -52,3 +52,4 @@
 
 /* Anclas de cada novedad (#nov-0, #nov-1…): que no queden tapadas por la cabecera */
 .nov-track,.nov-card{scroll-margin-top:calc(var(--sh-h,110px) + 12px)}
+.nov-uno .nov-foto img{position:absolute;inset:0;width:100%;height:100%;max-height:none;padding:18px 18px 18px;box-sizing:border-box;object-fit:contain}
