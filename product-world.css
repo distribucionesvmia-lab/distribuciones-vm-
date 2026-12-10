@@ -721,3 +721,10 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 
 /* Móvil: nada de lo que orbita puede ensanchar la página */
 .pw-a,.pw-a-art{overflow-x:clip}
+
+/* Tablet / vista estática: pocas referencias con foto → las botellas en fila, una tarjeta por referencia */
+.pw-static .pw-e.is-few .pw-e-list{max-width:none;display:grid;grid-template-columns:repeat(var(--nfew,4),minmax(0,1fr));gap:clamp(10px,2vw,28px)}
+.pw-static .pw-e.is-few .pw-e-list li:has(.pw-e-thumb){display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:12px 6px;border-top:0}
+.pw-static .pw-e.is-few .pw-e-thumb{order:-1;width:auto;max-width:100%;height:clamp(170px,26vw,300px);grid-column:auto;grid-row:auto}
+.pw-static .pw-e.is-few .pw-e-num{display:none}
+@media(max-width:760px){.pw-e.is-few .pw-e-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pw-e.is-few .pw-e-list li:has(.pw-e-thumb){display:flex;flex-direction:column;align-items:center;text-align:center}.pw-e.is-few .pw-e-thumb{order:-1;width:auto;height:150px;grid-column:auto;grid-row:auto}.pw-e.is-few .pw-e-num{display:none}}
