@@ -185,3 +185,5 @@
 .rf-novedad button{position:absolute;top:6px;right:8px;border:0;background:none;font-size:1.4rem;line-height:1;cursor:pointer;color:#6b5d54}
 @media(max-width:760px){.rf-novedad{left:12px;right:12px;width:auto;bottom:84px}}
 @media(prefers-reduced-motion:reduce){.rf-novedad{transition:none}}
+.rf-ing{margin:8px 0 0;font-size:.78rem;line-height:1.4;color:#5a6b67}.rf-ing b{color:#3d5753}
+.rf-venta{margin:8px 0 0;font-size:.9rem;line-height:1.4;font-weight:600;color:#1f3a36}
