@@ -234,3 +234,7 @@
 @keyframes promo-regalo{0%,60%,100%{transform:rotate(0)}68%{transform:rotate(-14deg)}76%{transform:rotate(12deg)}84%{transform:rotate(-8deg)}92%{transform:rotate(0)}}
 @media(prefers-reduced-motion:reduce){.news-promo-btn,.news-promo-btn::after,.news-gift{animation:none}}
 @media(max-width:700px){.news-promo{padding:4px 8px}.news-promo-btn{gap:5px;padding:3px 10px 3px 8px;font-size:.7rem;letter-spacing:.03em}.news-wrap .news-btn{display:none}}
+
+/* Logotipo completo (color) en la cabecera; el rótulo «Distribuciones VM» ya va dentro del logo */
+.sh-brand img{width:auto;height:46px;border-radius:0}
+.sh-brand span{display:none}
