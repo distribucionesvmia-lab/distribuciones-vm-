@@ -744,3 +744,7 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-e-toplogo .pw-e-logo[src*="carmencita"],.pw-e-toplogo .pw-e-logo[src*="bifrutas-logo"]{width:auto;height:clamp(60px,10vh,92px)}
 .pw-e-toplogo .pw-e-logo[src*="pingoleta"]{height:clamp(46px,8vh,70px)}
 .pw-e-toplogo .pw-e-logo[src*="villacampo"]{height:clamp(52px,9vh,80px);margin:0}
+
+/* Portada de las subpáginas: texto a la izquierda en Hostelería, a la derecha en Alimentación */
+@media(min-width:761px){.pw-opening.is-copy-right .pw-opening-copy{grid-column:2;justify-self:end;max-width:min(640px,100%)}.pw-opening.is-copy-right{grid-template-columns:.9fr 1.1fr}}
+@media(min-width:761px){.pw-photo.is-copy-right .pw-opening-bg{object-position:0% 50%}}
