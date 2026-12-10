@@ -194,6 +194,7 @@ window.ProductWorld.init({
         {name:'Azúcar Azucarera · 1 kg', description:'Azúcar blanco de La Azucarera, en formato de 1 kilo.', image:D+'azucar-azucarera-1kg.jpg', width:496, height:760, alt:'Paquete de azúcar blanco Azucarera de 1 kg'},
         {name:'Sal marina fina · La Ballena 1 kg', description:'Sal marina de grano fino La Ballena, para sazonar en la cocina diaria.', image:D+'ballena-sal-fina.png', width:296, height:409, alt:'Caja de sal marina fina La Ballena de 1 kg'},
         {name:'Sal marina gruesa · La Ballena 1 kg', description:'Sal marina de grano grueso La Ballena, para cocinar y sazonar.', image:D+'ballena-sal-gruesa.png', width:278, height:389, alt:'Caja de sal marina gruesa La Ballena de 1 kg'},
+        {name:'Sal marina fina yodada · La Ballena 1 kg', description:'Sal marina fina con yodo añadido, para sazonar alimentos.', image:D+'ballena-sal-fina-yodada.png', width:365, height:403, alt:'Caja de sal marina fina yodada La Ballena de 1 kg'},
         {name:'Maicena', description:'Maicena, para espesar salsas, cremas y postres.', image:D+'maicena-250g.jpg', width:454, height:760, alt:'Caja de Maizena, harina fina de maíz'},
         {name:'Harina Gallo · 1 kg', description:'Harina de trigo Gallo en formato de 1 kilo.', image:D+'harina-gallo-1kg.jpg', width:340, height:760, alt:'Paquete de harina de trigo Gallo de 1 kg'},
         {name:'Vino blanco Don Simón · brik de 1 L', description:'Vino blanco Don Simón en brik de 1 litro.', image:D+'don-simon-vino-blanco-1l.png', width:379, height:760, alt:'Brik de 1 litro de vino blanco Don Simón'},
@@ -281,15 +282,6 @@ window.ProductWorld.init({
         {name:'Clavo en grano · 550 g', description:'Clavos enteros para aromatizar platos dulces, guisos, caldos y marinados.', image:D+'carmencita-clavo-pet.png', width:800, height:640, alt:'Clavo, imagen ilustrativa de Carmencita, con el bote PET de Carmencita'},
         {name:'Canela en rama · 170 g', description:'Canela en rama para aromatizar postres, bebidas y preparaciones de cocina.', image:D+'carmencita-canela-rama-pet.png', width:800, height:640, alt:'Canela, imagen ilustrativa de Carmencita, con el bote PET de Carmencita'},
         {name:'Canela molida · 410 g', description:'Canela molida para repostería, postres, bebidas y otras recetas.', image:D+'carmencita-canela-molida-pet.png', width:800, height:640, alt:'Canela, imagen ilustrativa de Carmencita, con el bote PET de Carmencita'}
-      ]
-    },
-    {
-      template: 'lineup', family: 'La Ballena', color: '#e2edf8', ink: '#12365e',
-      eyebrow: 'Sal marina · 1 kg', title: 'La Ballena, sal marina para tu cocina.',
-      variants: [
-        {name:'Sal marina gruesa · 1 kg', description:'Sal marina de grano grueso para cocinar y sazonar alimentos.', image:D+'ballena-sal-gruesa.png', width:278, height:389, alt:'Caja de sal marina gruesa La Ballena de 1 kg'},
-        {name:'Sal marina fina · 1 kg', description:'Sal marina de grano fino para sazonar alimentos y utilizar en la cocina diaria.', image:D+'ballena-sal-fina.png', width:296, height:409, alt:'Caja de sal marina fina La Ballena de 1 kg'},
-        {name:'Sal marina fina yodada · 1 kg', description:'Sal marina fina con yodo añadido, para sazonar alimentos.', image:D+'ballena-sal-fina-yodada.png', width:365, height:403, alt:'Caja de sal marina fina yodada La Ballena de 1 kg'}
       ]
     },
     {
