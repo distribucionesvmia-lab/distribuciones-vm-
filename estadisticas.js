@@ -18,11 +18,14 @@
   function avisar(t, ok) {
     var d = document.createElement('div');
     d.style.cssText = 'position:fixed;z-index:99999;left:12px;right:12px;top:12px;padding:12px 14px;border-radius:10px;font:600 14px/1.35 system-ui,sans-serif;color:#fff;background:' + (ok ? '#1d7a3a' : '#b3171b');
-    d.textContent = t; document.body.appendChild(d); setTimeout(function () { d.remove(); }, 12000);
+    d.textContent = t; d.style.top = (12 + 56 * (window.__dvmAv = (window.__dvmAv || 0) + 1) - 56) + 'px'; document.body.appendChild(d); setTimeout(function () { d.remove(); window.__dvmAv--; }, 15000);
   }
   function probar(d) {
     var url = CONTADOR.replace(/\/$/, '') + '/hit';
-    fetch(url, { method: 'POST', body: JSON.stringify(d), mode: 'cors' })
+    avisar('Probando el contador de estadísticas… (si en 8 segundos no sale nada más, no responde)', true);
+    var ac = window.AbortController ? new AbortController() : null;
+    if (ac) setTimeout(function () { ac.abort(); }, 8000);
+    fetch(url, { method: 'POST', body: JSON.stringify(d), mode: 'cors', signal: ac ? ac.signal : undefined })
       .then(function (r) { avisar(r.status === 204 || r.ok ? 'Estadísticas OK: el contador ha recibido la visita (' + r.status + ').' : 'El contador responde ' + r.status + (r.status === 403 ? ' (origen no permitido: falta esta web en webs_permitidas de config.json)' : '') + '.', r.ok); })
       .catch(function (e) { avisar('No se llega al contador (' + url + '): ordenador apagado, programa cerrado, Funnel parado o bloqueado por el navegador.', false); });
   }
