@@ -13,10 +13,25 @@
   if (q.get('estadisticas') === 'no') { try { localStorage.setItem('dvm-sin-contar', '1'); } catch (e) { /* nada */ } return; }
   if (q.get('estadisticas') === 'si') { try { localStorage.removeItem('dvm-sin-contar'); } catch (e) { /* nada */ } }
 
+  /* prueba: abrir la web con ?estadisticas=prueba y mirar el aviso que sale en pantalla */
+  var PRUEBA = q.get('estadisticas') === 'prueba';
+  function avisar(t, ok) {
+    var d = document.createElement('div');
+    d.style.cssText = 'position:fixed;z-index:99999;left:12px;right:12px;top:12px;padding:12px 14px;border-radius:10px;font:600 14px/1.35 system-ui,sans-serif;color:#fff;background:' + (ok ? '#1d7a3a' : '#b3171b');
+    d.textContent = t; document.body.appendChild(d); setTimeout(function () { d.remove(); }, 12000);
+  }
+  function probar(d) {
+    var url = CONTADOR.replace(/\/$/, '') + '/hit';
+    fetch(url, { method: 'POST', body: JSON.stringify(d), mode: 'cors' })
+      .then(function (r) { avisar(r.status === 204 || r.ok ? 'Estadísticas OK: el contador ha recibido la visita (' + r.status + ').' : 'El contador responde ' + r.status + (r.status === 403 ? ' (origen no permitido: falta esta web en webs_permitidas de config.json)' : '') + '.', r.ok); })
+      .catch(function (e) { avisar('No se llega al contador (' + url + '): ordenador apagado, programa cerrado, Funnel parado o bloqueado por el navegador.', false); });
+  }
+
   function enviar(d) {
     d.p = location.pathname.replace(/^\/vm-[0-9a-f]{10}(?=\/|$)/, '') || '/';
     d.w = window.innerWidth || 0;
     var cuerpo = JSON.stringify(d), url = CONTADOR.replace(/\/$/, '') + '/hit';
+    if (PRUEBA) { probar(d); return; }
     try {
       if (navigator.sendBeacon && navigator.sendBeacon(url, new Blob([cuerpo], { type: 'text/plain' }))) return;
     } catch (e) { /* se prueba con fetch */ }
