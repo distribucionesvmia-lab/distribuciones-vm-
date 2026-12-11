@@ -145,7 +145,7 @@
   .pw-mobile-anim .pw-a-ring{transform:scale(calc(.8 + var(--mp,.5) * .35))}
   .pw-mobile-anim .pw-d-frame{background:var(--frame-color)}
   /* gamas con lista: la imagen queda fija bajo la cabecera y cambia con la variedad que se lee */
-  .pw-mobile-anim .pw-e-art,.pw-mobile-anim .pw-e-art:has(.pw-e-multi){position:sticky;top:calc(var(--sh-h,92px) - 1px);z-index:6;display:grid;place-items:center;height:42svh;min-height:250px;margin:14px -22px 6px;padding:14px 22px 26px;background:var(--scene);opacity:1;transform:none;box-shadow:0 14px 16px -14px rgba(0,0,0,.22)}
+  .pw-mobile-anim .pw-e-art,.pw-mobile-anim .pw-e-art:has(.pw-e-multi){position:sticky;top:calc(var(--sh-h,92px) + var(--nb,0px) - 1px);z-index:6;display:grid;place-items:center;height:42svh;min-height:250px;margin:14px -22px 6px;padding:14px 22px 26px;background:var(--scene);opacity:1;transform:none;box-shadow:0 14px 16px -14px rgba(0,0,0,.22)}
   .pw-mobile-anim .pw-e-art .pw-e-disc{display:block;width:min(60vw,260px);transform:none}
   .pw-mobile-anim .pw-e-art:has(.pw-e-multi) .pw-e-disc{display:none}
   .pw-mobile-anim .pw-e-image{max-width:72%;max-height:100%;transform:none}
