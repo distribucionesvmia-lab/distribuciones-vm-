@@ -7,14 +7,17 @@
   'use strict';
   var CONTADOR = 'https://distribucionesvm-pedidos.tailc4a490.ts.net:8443';
   if (!CONTADOR) return;
-  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
-  try { if (localStorage.getItem('dvm-sin-contar') === '1') return; } catch (e) { /* sin almacenamiento: se cuenta igual */ }
   var q = new URLSearchParams(location.search);
-  if (q.get('estadisticas') === 'no') { try { localStorage.setItem('dvm-sin-contar', '1'); } catch (e) { /* nada */ } return; }
-  if (q.get('estadisticas') === 'si') { try { localStorage.removeItem('dvm-sin-contar'); } catch (e) { /* nada */ } }
-
   /* prueba: abrir la web con ?estadisticas=prueba y mirar el aviso que sale en pantalla */
   var PRUEBA = q.get('estadisticas') === 'prueba';
+  var bloqueo = '';
+  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) bloqueo = 'Tu navegador pide no ser rastreado (No rastrear / Control de privacidad global), por eso esta visita no se cuenta.';
+  try { if (localStorage.getItem('dvm-sin-contar') === '1') bloqueo = 'Este navegador tiene la marca "no contarme" (se puso al abrir la web con ?estadisticas=no). Abre la web con ?estadisticas=si para quitarla.'; } catch (e) { /* sin almacenamiento: se cuenta igual */ }
+  if (q.get('estadisticas') === 'no') { try { localStorage.setItem('dvm-sin-contar', '1'); } catch (e) { /* nada */ } if (PRUEBA) avisar('Marca "no contarme" puesta en este navegador.', false); return; }
+  if (q.get('estadisticas') === 'si') { try { localStorage.removeItem('dvm-sin-contar'); } catch (e) { /* nada */ } bloqueo = (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) ? bloqueo : ''; }
+  if (bloqueo) { if (PRUEBA) avisar('NO SE CUENTA: ' + bloqueo, false); return; }
+  if (PRUEBA) avisar('El script de estadísticas está cargado y este navegador sí se cuenta.', true);
+
   function avisar(t, ok) {
     var d = document.createElement('div');
     d.style.cssText = 'position:fixed;z-index:99999;left:12px;right:12px;top:12px;padding:12px 14px;border-radius:10px;font:600 14px/1.35 system-ui,sans-serif;color:#fff;background:' + (ok ? '#1d7a3a' : '#b3171b');
