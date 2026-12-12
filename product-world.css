@@ -794,3 +794,39 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-s .pw-s-head h2{font-size:clamp(2.3rem,4.2vw,4.4rem);margin:6px auto 10px}
 .pw-s-item img{height:clamp(200px,31vh,300px)}
 .pw-s-shelf{margin-top:20px}
+
+/* Plantilla «categorías» (Helios): tarjetas de color con su producto, el nombre y «Ver productos» */
+.pw-k .pw-s-head h2{color:#4d6b3a;font-family:Georgia,'Times New Roman',serif;letter-spacing:-.02em;font-weight:700;font-size:clamp(2.2rem,4vw,3.8rem)}
+.pw-k .pw-overline{color:#7a8a5a}
+.pw-k-logo{width:clamp(110px,10vw,150px);box-shadow:none}
+.pw-k-card{width:clamp(250px,27vw,420px)}
+.pw-k-card a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;height:clamp(400px,58vh,520px);padding:22px 18px 26px;background:var(--card,#a30a0a);color:#fff;text-decoration:none;text-align:center;border-radius:2px;transition:transform .3s ease,box-shadow .3s ease}
+.pw-k-card a:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(0,0,0,.25)}
+.pw-k-img{flex:1;min-height:0;display:flex;align-items:flex-end;justify-content:center;width:100%}
+.pw-k-img img{max-height:100%;max-width:78%;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 14px 12px rgba(0,0,0,.35))}
+.pw-k-card b{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(1.35rem,1.9vw,1.9rem);line-height:1.1;min-height:2.2em;display:flex;align-items:center}
+.pw-k-btn{display:inline-block;background:#d41317;color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:11px 20px;border-radius:3px}
+.pw-k .pw-s-track{padding-top:26px}
+.pw-k .pw-s-shelf:after{display:none}
+.pw-k.pw-s{background:var(--scene)}
+@media(max-width:760px){.pw-k-card{width:72vw}.pw-k-card a{height:420px}}
+.pw-k-card a{height:clamp(360px,calc(100vh - 430px),500px);gap:10px;padding:16px 16px 20px}
+.pw-k-logo{width:clamp(80px,7vw,110px)}
+.pw-k .pw-s-head{margin-top:10px}
+.pw-k .pw-s-head h2{margin:2px auto 0}
+.pw-k .pw-s-track{padding-top:16px;padding-bottom:26px}
+@media(max-width:760px){.pw-k-card a{height:400px}}
+
+/* Plantilla «cuadrícula» (Helios, Alimentación): escaparate de tarjetas al estilo tienda */
+.pw-g{padding:30px var(--side,clamp(20px,5vw,80px)) 60px}
+.pw-g-inner{max-width:1400px;margin:0 auto}
+.pw-g-head{margin:34px 0 26px}
+.pw-g-head h2{font-size:clamp(2.2rem,4.2vw,4.4rem);margin:6px 0 0;max-width:none;font-family:Georgia,'Times New Roman',serif;letter-spacing:-.02em;font-weight:700}
+.pw-g-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}
+.pw-g-card{background:#fff;border-radius:8px;padding:18px 14px 16px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;box-shadow:0 2px 10px rgba(60,30,20,.07);transition:transform .25s ease,box-shadow .25s ease}
+.pw-g-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(60,30,20,.14)}
+.pw-g-card b{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:1.02rem;line-height:1.2;min-height:2.4em;display:flex;align-items:center;justify-content:center}
+.pw-g-card img{display:block;height:200px;width:auto;max-width:92%;object-fit:contain;margin:4px 0}
+.pw-g-fm{font-size:.82rem;opacity:.7}
+.pw-g-pend{display:grid;place-items:center;height:200px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.5}
+@media(max-width:760px){.pw-g-grid{grid-template-columns:repeat(2,1fr);gap:10px}.pw-g-card{padding:12px 8px}.pw-g-card img{height:150px}.pw-g-card b{font-size:.9rem}}

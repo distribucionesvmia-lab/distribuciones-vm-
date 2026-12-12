@@ -49,6 +49,29 @@
         <div class="pw-c-title">${item.logo?`<img class="pw-c-logo" src="${esc(item.logo.image)}" alt="${esc(item.logo.alt)}" width="${Number(item.logo.width)||300}" height="${Number(item.logo.height)||100}" decoding="async">`:''}<p class="pw-overline">${esc(item.eyebrow)}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2><p>${esc(item.description)}</p></div>
         <div class="pw-c-grid"${item.gridId?` id="${esc(item.gridId)}"`:''}>${item.products.map((p,i) => `<article class="pw-c-item"><div class="pw-c-photo${p.cover?' is-cover':''}"${p.cover?` style="--ar:${Number(p.width)||4}/${Number(p.height)||3}"`:''}>${img(p)}</div><div class="pw-c-caption"><span>${number(i)}</span><div><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p>${price(item.family,p)}</div></div></article>`).join('')}</div>${button(item)}${side}</div></section>`;
     },
+    cuadricula(item, index) {
+      /* Escaparate tipo tienda: tarjetas blancas con el nombre arriba, la foto y el formato debajo */
+      const corto = nm => String(nm).split(' · ')[0], fm = nm => String(nm).split(' · ').slice(1).join(' · ');
+      return `<section${sid(item)} class="pw-scene pw-g${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
+        <div class="pw-g-inner">${label(item,index)}
+          <div class="pw-g-head"><p class="pw-overline">${esc(item.eyebrow||'')}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2>${item.note?`<p class="pw-description">${esc(item.note)}</p>`:''}</div>
+          <ul class="pw-g-grid">${item.variants.map((v,i)=>`<li class="pw-g-card"><b>${esc(corto(v.name))}</b>${v.image?`<img src="${esc(v.image)}" alt="${esc(v.alt || v.name)}" width="${Number(v.width)||300}" height="${Number(v.height)||460}" loading="${i<4?'eager':'lazy'}" decoding="async">`:'<span class="pw-g-pend">Imagen pendiente</span>'}${fm(v.name)?`<span class="pw-g-fm">${esc(fm(v.name))}</span>`:''}${price(item.family,v)}</li>`).join('')}</ul>
+        </div>
+      </section>`;
+    },
+    categorias(item, index) {
+      /* Tarjetas de color por categoría (una por familia), con su producto, el nombre y un botón que lleva a su sección */
+      return `<section${sid(item)} class="pw-scene pw-s pw-k${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
+        <div class="pw-s-inner">${label(item,index)}
+          <div class="pw-s-head">${item.logo?`<img class="pw-s-logo pw-k-logo" src="${esc(item.logo.image)}" alt="${esc(item.logo.alt||'')}" width="${Number(item.logo.width)||200}" height="${Number(item.logo.height)||80}" decoding="async">`:''}<p class="pw-overline">${esc(item.eyebrow||'')}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2></div>
+          <div class="pw-s-shelf pw-k-shelf" role="region" aria-label="${esc(item.family)}: categorías">
+            <button type="button" class="pw-s-arrow is-prev" aria-label="Anterior" hidden>‹</button>
+            <ul class="pw-s-track">${item.cards.map((c,i)=>`<li class="pw-s-item pw-k-card" style="--card:${esc(c.color)}"><a href="#${esc(c.target)}" data-ir="${esc(c.target)}" aria-label="${esc(c.name)}: ver productos"><span class="pw-k-img"><img src="${esc(c.image)}" alt="${esc(c.alt || c.name)}" width="${Number(c.width)||300}" height="${Number(c.height)||460}" loading="${i<3?'eager':'lazy'}" decoding="async"></span><b>${esc(c.name)}</b><span class="pw-k-btn">Ver productos</span></a></li>`).join('')}</ul>
+            <button type="button" class="pw-s-arrow is-next" aria-label="Siguiente" hidden>›</button>
+          </div>
+        </div>
+      </section>`;
+    },
     estante(item, index) {
       /* Escaparate: todos los envases de la gama en una balda, con su nombre debajo (se desliza de lado) */
       const v = item.variants.filter(x => x.image);
@@ -154,6 +177,8 @@
       sh.querySelectorAll('img').forEach(i => i.addEventListener('load', upd));
     });
     mount.addEventListener('click', e => {
+      const ir = e.target.closest && e.target.closest('[data-ir]');
+      if (ir) { const t = document.getElementById(ir.dataset.ir); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'auto', block: 'start' }); history.replaceState(null, '', '#' + ir.dataset.ir); } return; }
       const b = e.target.closest && e.target.closest('.pw-h-tab'); if (!b) return;
       const scene = b.closest('.pw-h'), n = b.dataset.h;
       if (b.dataset.color) scene.style.setProperty('--scene', b.dataset.color);
@@ -277,7 +302,7 @@
       if (staticMode) return;
       /* el scroll suave del navegador descuadra el cálculo de ScrollTrigger (GSAP lo recuerda y lo restaura): instantáneo */ document.documentElement.style.scrollBehavior = 'auto'; gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true });
       mount.querySelectorAll('.pw-scene').forEach(scene => {
-        if (scene.classList.contains('pw-s')) return;
+        if (scene.classList.contains('pw-s') || scene.classList.contains('pw-g')) return;
         if (scene.classList.contains('pw-c')) {
           scene.querySelectorAll('.pw-c-item').forEach(el => triggers.push(ScrollTrigger.create({trigger:el,start:'top 86%',end:'top 35%',scrub:true,onUpdate:self=>el.style.setProperty('--reveal',self.progress.toFixed(3))})));
           return;
