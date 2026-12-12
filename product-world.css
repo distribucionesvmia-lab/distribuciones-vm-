@@ -841,3 +841,6 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-s-arrow:disabled{opacity:.4;cursor:default;box-shadow:none}
 
 @media(max-width:760px){.pw-s-arrow{width:40px;height:40px;font-size:1.7rem;top:38%}.pw-s-arrow.is-prev{left:6px}.pw-s-arrow.is-next{right:6px}}
+.pw-g-foot{display:flex;justify-content:center;margin-top:26px}
+.pw-g-close-b{position:static;padding:12px 22px;font-size:.82rem}
+@media(max-width:760px){.pw-g-close{padding:10px 16px}.pw-g-close-b{width:100%}.pw-g-head{padding-top:44px}.pw-g-head .pw-g-close{top:0}}

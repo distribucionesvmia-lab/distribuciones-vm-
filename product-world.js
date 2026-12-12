@@ -56,6 +56,7 @@
         <div class="pw-g-inner">
           <div class="pw-g-head"><button type="button" class="pw-g-close" data-cerrar aria-label="Cerrar esta categoría">Cerrar ✕</button><p class="pw-overline">${esc(item.eyebrow||'')}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2>${item.note?`<p class="pw-description">${esc(item.note)}</p>`:''}</div>
           <ul class="pw-g-grid">${item.variants.map((v,i)=>`<li class="pw-g-card"><b>${esc(corto(v.name))}</b>${v.image?`<img src="${esc(v.image)}" alt="${esc(v.alt || v.name)}" width="${Number(v.width)||300}" height="${Number(v.height)||460}" loading="${i<4?'eager':'lazy'}" decoding="async">`:'<span class="pw-g-pend">Imagen pendiente</span>'}${fm(v.name)?`<span class="pw-g-fm">${esc(fm(v.name))}</span>`:''}${price(item.family,v)}</li>`).join('')}</ul>
+          <div class="pw-g-foot"><button type="button" class="pw-g-close pw-g-close-b" data-cerrar aria-label="Cerrar esta categoría y volver a las categorías">Cerrar ✕ y volver a las categorías</button></div>
         </div>
       </section>`;
     },
