@@ -830,3 +830,10 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-g-fm{font-size:.82rem;opacity:.7}
 .pw-g-pend{display:grid;place-items:center;height:200px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.5}
 @media(max-width:760px){.pw-g-grid{grid-template-columns:repeat(2,1fr);gap:10px}.pw-g-card{padding:12px 8px}.pw-g-card img{height:150px}.pw-g-card b{font-size:.9rem}}
+.pw-g.pw-g-off{display:none}
+.pw-g{scroll-margin-top:180px}
+.pw-g-head{position:relative}
+.pw-g-close{position:absolute;right:0;top:0;border:1px solid currentColor;background:transparent;color:inherit;border-radius:999px;padding:8px 16px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.pw-k-card.is-open a{box-shadow:0 0 0 4px #fff,0 0 0 7px var(--card);transform:translateY(-6px)}
+.pw-k-card.is-open .pw-k-btn{background:#fff;color:var(--card)}
+.pw-g{padding-top:34px}

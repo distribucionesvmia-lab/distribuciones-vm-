@@ -76,11 +76,11 @@
      (misma marca y mismo tipo de producto). [escena actual, escena destino] por prefijo de id. */
   var CORR = {
     despensa: {
-      h: [['gallina-blanca', 'don-simon'], ['pasta-el-pavo', 'pasta-gallo'], ['helios-formato-individual', 'helios-mermeladas-extra'],
-        ['helios-tomate-frito-3-kg', 'helios-tomate-frito-y-salsas'], ['calvo-hosteleria', 'calvo-alimentacion-recetas'], ['calvo-formatos', 'calvo-destacado'],
+      h: [['gallina-blanca', 'don-simon'], ['pasta-el-pavo', 'pasta-gallo'], ['helios-formato-individual', 'helios-categorias'],
+        ['helios-tomate-frito-3-kg', 'helios-categorias'], ['calvo-hosteleria', 'calvo-alimentacion-recetas'], ['calvo-formatos', 'calvo-destacado'],
         ['luengo-hosteleria', 'luengo-frascos'], ['prima-hosteleria', 'prima-botes-400'], ['prima-monodosis', 'prima-botes-400'], ['basicos-cocina', 'cerveza-refrescos']],
       a: [['don-simon', 'gallina-blanca'], ['pasta-gallo', 'pasta-el-pavo'], ['helios-mermeladas', 'helios-formato-individual'],
-        ['helios-tomate-frito-y-salsas', 'helios-tomate-frito-3-kg'], ['calvo-alimentacion-recetas', 'calvo-hosteleria'], ['calvo-destacado', 'calvo-formatos'],
+        ['helios-categorias', 'helios-formato-individual'], ['helios-tomate-frito-y-salsas', 'helios-tomate-frito-3-kg'], ['calvo-alimentacion-recetas', 'calvo-hosteleria'], ['calvo-destacado', 'calvo-formatos'],
         ['calvo-mejillones', 'calvo-formatos'], ['calvo-alimentacion', 'calvo-formatos'], ['luengo-frascos', 'luengo-hosteleria'],
         ['prima-botes-400', 'prima-hosteleria'], ['cerveza-refrescos', 'basicos-cocina']]
     },

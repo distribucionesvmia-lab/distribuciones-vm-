@@ -53,8 +53,8 @@
       /* Escaparate tipo tienda: tarjetas blancas con el nombre arriba, la foto y el formato debajo */
       const corto = nm => String(nm).split(' · ')[0], fm = nm => String(nm).split(' · ').slice(1).join(' · ');
       return `<section${sid(item)} class="pw-scene pw-g${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
-        <div class="pw-g-inner">${label(item,index)}
-          <div class="pw-g-head"><p class="pw-overline">${esc(item.eyebrow||'')}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2>${item.note?`<p class="pw-description">${esc(item.note)}</p>`:''}</div>
+        <div class="pw-g-inner">
+          <div class="pw-g-head"><button type="button" class="pw-g-close" data-cerrar aria-label="Cerrar esta categoría">Cerrar ✕</button><p class="pw-overline">${esc(item.eyebrow||'')}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2>${item.note?`<p class="pw-description">${esc(item.note)}</p>`:''}</div>
           <ul class="pw-g-grid">${item.variants.map((v,i)=>`<li class="pw-g-card"><b>${esc(corto(v.name))}</b>${v.image?`<img src="${esc(v.image)}" alt="${esc(v.alt || v.name)}" width="${Number(v.width)||300}" height="${Number(v.height)||460}" loading="${i<4?'eager':'lazy'}" decoding="async">`:'<span class="pw-g-pend">Imagen pendiente</span>'}${fm(v.name)?`<span class="pw-g-fm">${esc(fm(v.name))}</span>`:''}${price(item.family,v)}</li>`).join('')}</ul>
         </div>
       </section>`;
@@ -176,9 +176,18 @@
       tr.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd(); setTimeout(upd, 600);
       sh.querySelectorAll('img').forEach(i => i.addEventListener('load', upd));
     });
+    /* categorías con desplegable: solo una abierta a la vez; el resto de cuadrículas queda cerrado */
+    const abrirGrid = id => {
+      mount.querySelectorAll('.pw-g').forEach(g => g.classList.toggle('pw-g-off', g.id !== id));
+      mount.querySelectorAll('.pw-k-card a').forEach(a => { const on = a.dataset.ir === id; a.parentNode.classList.toggle('is-open', on); a.setAttribute('aria-expanded', on); });
+    };
+    window.pwAbrirGrid = abrirGrid;
+    if (mount.querySelector('.pw-k')) { const h = (location.hash || '').slice(1); abrirGrid(h && mount.querySelector('.pw-g[id="' + h + '"]') ? h : ''); }
     mount.addEventListener('click', e => {
       const ir = e.target.closest && e.target.closest('[data-ir]');
-      if (ir) { const t = document.getElementById(ir.dataset.ir); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'auto', block: 'start' }); history.replaceState(null, '', '#' + ir.dataset.ir); } return; }
+      if (ir) { const t = document.getElementById(ir.dataset.ir); if (t) { e.preventDefault(); if (t.classList.contains('pw-g')) { const abre = t.classList.contains('pw-g-off'); abrirGrid(abre ? t.id : ''); if (abre) t.scrollIntoView({ behavior: 'auto', block: 'start' }); } else t.scrollIntoView({ behavior: 'auto', block: 'start' }); history.replaceState(null, '', '#' + ir.dataset.ir); } return; }
+      const cer = e.target.closest && e.target.closest('[data-cerrar]');
+      if (cer) { abrirGrid(''); const k = mount.querySelector('.pw-k'); if (k) k.scrollIntoView({ behavior: 'auto', block: 'start' }); return; }
       const b = e.target.closest && e.target.closest('.pw-h-tab'); if (!b) return;
       const scene = b.closest('.pw-h'), n = b.dataset.h;
       if (b.dataset.color) scene.style.setProperty('--scene', b.dataset.color);
