@@ -4,7 +4,7 @@
   var MAPAS = {
     despensa: [ // [prefijo del id, 'h' hostelería, 'a' alimentación]
     ['carbonell', 'h'], ['gallina-blanca', 'h'],
-    ['helios-el-sabor', 'h'], ['helios-formato-individual', 'h'], ['helios-tomate-frito-3-kg', 'h'], ['helios-', 'a'],
+    ['helios-el-sabor', 'h'], ['helios-categorias-hosteleria', 'h'], ['helios-formato-individual', 'h'], ['helios-tomate-frito-3-kg', 'h'], ['helios-', 'a'],
     ['calvo-formatos', 'h'], ['calvo-destacado', 'a'], ['calvo-mejillones', 'a'], ['calvo-alimentacion', 'a'], ['calvo-hosteleria', 'h'], ['calvo', 'a'],
     ['don-simon', 'a'], ['villa-campo', 'h'], ['luengo-video', 'ha'], ['luengo-frascos', 'a'], ['luengo', 'h'], ['basicos-cocina', 'h'], ['pasta-el-pavo', 'h'], ['pasta-gallo', 'a'], ['cerveza-refrescos', 'a'], ['prima-botes', 'a'], ['prima-maille', 'a'],  ['prima', 'h'], ['borges', 'h'], ['carmencita', 'h']
   ],
@@ -76,11 +76,11 @@
      (misma marca y mismo tipo de producto). [escena actual, escena destino] por prefijo de id. */
   var CORR = {
     despensa: {
-      h: [['gallina-blanca', 'don-simon'], ['pasta-el-pavo', 'pasta-gallo'], ['helios-formato-individual', 'helios-categorias'],
+      h: [['gallina-blanca', 'don-simon'], ['pasta-el-pavo', 'pasta-gallo'], ['helios-categorias-hosteleria', 'helios-categorias'], ['helios-formato-individual', 'helios-categorias'],
         ['helios-tomate-frito-3-kg', 'helios-categorias'], ['calvo-hosteleria', 'calvo-alimentacion-recetas'], ['calvo-formatos', 'calvo-destacado'],
         ['luengo-hosteleria', 'luengo-frascos'], ['prima-hosteleria', 'prima-botes-400'], ['prima-monodosis', 'prima-botes-400'], ['basicos-cocina', 'cerveza-refrescos']],
-      a: [['don-simon', 'gallina-blanca'], ['pasta-gallo', 'pasta-el-pavo'], ['helios-mermeladas', 'helios-formato-individual'],
-        ['helios-categorias', 'helios-formato-individual'], ['helios-tomate-frito-y-salsas', 'helios-tomate-frito-3-kg'], ['calvo-alimentacion-recetas', 'calvo-hosteleria'], ['calvo-destacado', 'calvo-formatos'],
+      a: [['don-simon', 'gallina-blanca'], ['pasta-gallo', 'pasta-el-pavo'], ['helios-mermeladas', 'helios-categorias-hosteleria'],
+        ['helios-categorias', 'helios-categorias-hosteleria'], ['helios-tomate-frito-y-salsas', 'helios-categorias-hosteleria'], ['calvo-alimentacion-recetas', 'calvo-hosteleria'], ['calvo-destacado', 'calvo-formatos'],
         ['calvo-mejillones', 'calvo-formatos'], ['calvo-alimentacion', 'calvo-formatos'], ['luengo-frascos', 'luengo-hosteleria'],
         ['prima-botes-400', 'prima-hosteleria'], ['cerveza-refrescos', 'basicos-cocina']]
     },

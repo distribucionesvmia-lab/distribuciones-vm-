@@ -124,36 +124,30 @@ window.ProductWorld.init({
         {name:'Lasaña al huevo Gallo Horeca · 4,2 kg', description:'Placas de lasaña al huevo Gallo Horeca: 300 placas, caja de 4,2 kilos.', image:D+'lasana-gallo-horeca-4-2kg.png?v=1', width:720, height:402, alt:'Caja de 300 placas de lasaña al huevo Gallo Horeca de 4,2 kg'}
       ]
     },
-    {
-      template: 'editorial', family: 'Helios', color: '#c7c9b3', ink: '#1b3d25', columns: 3,
-      logo: {image:D+'helios-logo.png', width:524, height:194, alt:'Helios'},
-      eyebrow: 'Helios', title: 'El sabor del origen.',
-      description: '«Origen es sinónimo de calidad.» En hostelería, «el producto adecuado para cada necesidad», en porciones, dispensador y tarro.',
-      products: [
-        {name:'Mermeladas y confituras', description:'Gama de mermeladas y confituras Helios.', image:D+'helios-mermeladas.png', width:421, height:302, cover:true, alt:'Tarro de mermelada de fresa Helios'},
-        {name:'Tomate frito y salsas pasta', description:'Tomate frito mediterráneo y salsas para pasta.', image:D+'helios-tomate-frito.png', width:425, height:302, cover:true, alt:'Tarro de tomate frito mediterráneo Helios'},
-        {name:'Vegetales', description:'Gama de vegetales Helios.', image:D+'helios-vegetales.png', width:423, height:302, cover:true, alt:'Tarro de Torti-Ya de Helios'}
-      ]
-    },
-    (function () {
-      /* Categorías Helios: una tarjeta por familia que se ve en Alimentación; el botón lleva a su sección */
+    ...(function () {
+      /* Categorías Helios: una tarjeta por familia de cada vista; el botón despliega solo los artículos de esa categoría */
       const HS = window.HELIOS_SECTIONS || [];
       const sl = x => String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 48);
       const hid = fam => { const x = HS.find(s => s.family === fam); return x ? (x.id || sl((x.family || '') + ' ' + (x.title || ''))) : ''; };
       const H = D + 'helios/';
-      const cards = [
-        ['Helios · Mermeladas extra', 'Mermeladas extra', 'mermelada-extra-de-fresa-340g.png', 348, 460, '#a30a0a', 'Tarro de mermelada extra de fresa Helios'],
-        ['Helios · Mermeladas 0%', 'Mermeladas sin azúcares añadidos', 'mermelada-0-de-fresa.png', 299, 463, '#5f8a2a', 'Tarro de mermelada 0 % de fresa Helios'],
-                ['Helios · Tomate frito y salsas', 'Tomate frito y salsas', 'tomate-frito-570g.png', 249, 465, '#8a7a0a', 'Tarro de tomate frito Helios'],
-        ['Helios · Dulces y untables', 'Dulces y untables', 'picos-de-fresa.png', 434, 434, '#b0306a', 'Picos de fresa Helios'],
-        ['Helios · Verduras en conserva', 'Verduras en conserva', 'judias-verdes-660g.png', 210, 455, '#2f7a4a', 'Judías verdes Helios en conserva'],
-        ['Helios · Confitados y encurtidos', 'Confitados y encurtidos', 'pepinillos-en-vinagre-345g.png', 373, 456, '#5a6b1c', 'Pepinillos en vinagre Helios'],
-        ['Helios · Fruta en conserva', 'Fruta en conserva', 'melocoton-en-zumo-de-uva-840g.png', 388, 461, '#c2541c', 'Melocotón en zumo de uva Helios']
-      ].filter(c => hid(c[0])).map(c => ({ name: c[1], image: H + c[2], width: c[3], height: c[4], color: c[5], alt: c[6], target: hid(c[0]) }));
-      return { template: 'categorias', id: 'helios-categorias', family: 'Helios · Categorías', label: 'Helios', color: '#f4efe6', ink: '#3f5a2c',
-        logo: { image: D + 'helios-logo.png', width: 524, height: 194, alt: 'Helios' }, eyebrow: 'Cultivo local', title: 'Nuestras categorías', cards: cards };
+      const mk = (id, title, list) => ({ template: 'categorias', id: id, family: 'Helios · Categorías', label: 'Helios', color: '#f4efe6', ink: '#3f5a2c',
+        logo: { image: D + 'helios-logo.png', width: 524, height: 194, alt: 'Helios' }, eyebrow: 'Cultivo local', title: title,
+        cards: list.filter(c => hid(c[0])).map(c => ({ name: c[1], image: c[2].indexOf('/') > -1 ? c[2] : H + c[2], width: c[3], height: c[4], color: c[5], alt: c[6], target: hid(c[0]) })) });
+      return [
+        mk('helios-categorias', 'Nuestras categorías', [
+          ['Helios · Mermeladas extra', 'Mermeladas extra', 'mermelada-extra-de-fresa-340g.png', 348, 460, '#a30a0a', 'Tarro de mermelada extra de fresa Helios'],
+          ['Helios · Mermeladas 0%', 'Mermeladas sin azúcares añadidos', 'mermelada-0-de-fresa.png', 299, 463, '#5f8a2a', 'Tarro de mermelada 0 % de fresa Helios'],
+          ['Helios · Tomate frito y salsas', 'Tomate frito y salsas', 'tomate-frito-570g.png', 249, 465, '#8a7a0a', 'Tarro de tomate frito Helios'],
+          ['Helios · Dulces y untables', 'Dulces y untables', 'picos-de-fresa.png', 434, 434, '#b0306a', 'Picos de fresa Helios'],
+          ['Helios · Verduras en conserva', 'Verduras en conserva', 'judias-verdes-660g.png', 210, 455, '#2f7a4a', 'Judías verdes Helios en conserva'],
+          ['Helios · Confitados y encurtidos', 'Confitados y encurtidos', 'pepinillos-en-vinagre-345g.png', 373, 456, '#5a6b1c', 'Pepinillos en vinagre Helios'],
+          ['Helios · Fruta en conserva', 'Fruta en conserva', 'melocoton-en-zumo-de-uva-840g.png', 388, 461, '#c2541c', 'Melocotón en zumo de uva Helios']]),
+        mk('helios-categorias-hosteleria', 'Helios para hostelería', [
+          ['Helios · Formato individual', 'Formato individual', 'confitura-fresa-mini.png?v=2', 760, 714, '#c4701a', 'Confitura de fresa Helios en formato individual'],
+          ['Helios · Tomate frito', 'Tomate frito en formato grande', 'tomate-frito-3kg-lata.png', 575, 628, '#8a7a0a', 'Lata de tomate frito Helios de 3 kg']])
+      ];
     })(),
-    ...(window.HELIOS_SECTIONS || []).map(s => (s.template === 'lineup' && !/Formato individual|Tomate frito$/.test(s.family) && s.variants.length >= 4 && s.variants.every(v => v.image)) ? Object.assign({}, s, { template: 'cuadricula', note: '' }) : s),
+    ...(window.HELIOS_SECTIONS || []).map(s => (s.template === 'lineup' && s.variants.length >= 2 && s.variants.every(v => v.image)) ? Object.assign({}, s, { template: 'cuadricula', note: '' }) : s),
     {
       template: 'range', id: 'don-simon', family: 'Don Simón', color: '#f0e2c8', ink: '#6e1325',
       logo: {image:D+'don-simon-logo.png', width:492, height:260, alt:'Don Simón'},
