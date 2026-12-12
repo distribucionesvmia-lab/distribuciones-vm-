@@ -210,14 +210,17 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'pasta-gallo', family: 'Pasta Gallo', color: '#fbe9a8', ink: '#7a1d10',
       eyebrow: 'Paquete de 500 g', title: 'Pasta Gallo, de toda la vida.',
-      note: 'Pasta Gallo en paquete de 500 g, en seis formatos para cada plato. Imágenes pendientes de la marca.',
+      note: 'Pasta Gallo en paquete de 500 g, en nueve formatos para cada plato: pasta corta, larga, fideos y fideuá. Imágenes pendientes de vegetal y tiburón.',
       variants: [
+        {name:'Hélices · 500 g', description:'Pasta Gallo, hélices, paquete de 500 g. Siempre al dente, no se pasa y no se pega.', image:D+'pasta-gallo-helices-500g.png?v=1', width:433, height:760, alt:'Paquete de pasta Gallo hélices de 500 g'},
         {name:'Plumas nº 6 · 500 g', description:'Pasta Gallo, plumas nº 6, paquete de 500 g. Siempre al dente, no se pasa y no se pega.', image:D+'pasta-gallo-plumas-500g.png?v=2', width:456, height:760, alt:'Paquete de pasta Gallo plumas nº 6 de 500 g'},
-        {name:'Espagueti · 500 g', description:'Pasta Gallo, espagueti, paquete de 500 g.'},
-        {name:'Tallarín · 500 g', description:'Pasta Gallo, tallarín, paquete de 500 g.'},
+        {name:'Espagueti nº 3 · 500 g', description:'Pasta Gallo, espagueti nº 3, paquete de 500 g. Siempre al dente, no se pasa y no se pega.', image:D+'pasta-gallo-espagueti-3-500g.png?v=1', width:188, height:760, alt:'Paquete de pasta Gallo espagueti nº 3 de 500 g'},
+        {name:'Tallarín · 500 g', description:'Pasta Gallo, tallarín, paquete de 500 g. Siempre al dente, no se pasa y no se pega.', image:D+'pasta-gallo-tallarin-500g.png?v=1', width:214, height:760, alt:'Paquete de pasta Gallo tallarín de 500 g'},
+        {name:'Fideuá · 500 g', description:'Pasta Gallo, fideuá, paquete de 500 g. Siempre al dente, no se pasa y no se pega.', image:D+'pasta-gallo-fideua-500g.png?v=1', width:431, height:760, alt:'Paquete de pasta Gallo fideuá de 500 g'},
+        {name:'Fideo nº 0 · 500 g', description:'Pasta Gallo, fideo nº 0, paquete de 500 g. Absorbe lentamente el caldo.', image:D+'pasta-gallo-fideo-0-500g.png?v=1', width:436, height:760, alt:'Paquete de pasta Gallo fideo nº 0 de 500 g'},
+        {name:'Maravilla · 500 g', description:'Pasta Gallo, maravilla, paquete de 500 g. Absorbe lentamente el caldo.', image:D+'pasta-gallo-maravilla-500g.png?v=1', width:412, height:760, alt:'Paquete de pasta Gallo maravilla de 500 g'},
         {name:'Vegetal · 500 g', description:'Pasta Gallo, pasta vegetal, paquete de 500 g.'},
-        {name:'Tiburón · 500 g', description:'Pasta Gallo, tiburón, paquete de 500 g.'},
-        {name:'Fideo · 500 g', description:'Pasta Gallo, fideo, paquete de 500 g.'}
+        {name:'Tiburón · 500 g', description:'Pasta Gallo, tiburón, paquete de 500 g.'}
       ]
     },
     {
