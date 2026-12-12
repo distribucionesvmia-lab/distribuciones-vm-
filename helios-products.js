@@ -274,7 +274,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Mini confitura de fresa · 28 g",
     "description": "Confitura extra de fresa, sin gluten y 100 % natural, en mini frasco individual de cristal.",
-    "image": "assets/despensa/helios/confitura-fresa-mini.png",
+    "image": "assets/despensa/helios/confitura-fresa-mini.png?v=2",
     "width": 760,
     "height": 714,
     "alt": "Mini frasco Helios de confitura extra de fresa"
@@ -653,7 +653,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Cerezas rojas · 160 g",
     "description": "Cerezas rojas en frasco pequeño.",
-    "image": "assets/despensa/helios/cereza-roja-160g.png",
+    "image": "assets/despensa/helios/cereza-roja-160g.png?v=2",
     "width": 420,
     "height": 420,
     "alt": "Cerezas rojas · 160 g, Helios"
