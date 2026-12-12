@@ -121,7 +121,7 @@ window.ProductWorld.init({
         {name:'Vegetal espirales · saco de 3 kg', description:'Pasta vegetal El Pavo, espirales, saco de 3 kilos.'},
         {name:'Vegetal macarrón · saco de 3 kg', description:'Pasta vegetal El Pavo, macarrón, saco de 3 kilos.'},
         {name:'Vegetal pajaritas · saco de 3 kg', description:'Pasta vegetal El Pavo, pajaritas, saco de 3 kilos.'},
-        {name:'Lasaña al huevo Gallo Horeca · 4,2 kg', description:'Placas de lasaña al huevo Gallo Horeca: 300 placas, caja de 4,2 kilos.'}
+        {name:'Lasaña al huevo Gallo Horeca · 4,2 kg', description:'Placas de lasaña al huevo Gallo Horeca: 300 placas, caja de 4,2 kilos.', image:D+'lasana-gallo-horeca-4-2kg.png?v=1', width:720, height:402, alt:'Caja de 300 placas de lasaña al huevo Gallo Horeca de 4,2 kg'}
       ]
     },
     {
