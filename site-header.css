@@ -238,3 +238,15 @@
 /* Logotipo completo (color) en la cabecera; el rótulo «Distribuciones VM» ya va dentro del logo */
 .sh-brand img{width:auto;height:46px;border-radius:0}
 .sh-brand span{display:none}
+
+/* Barra de novedades: acabado premium (vino profundo, filete dorado, detalles en oro) */
+.news-bar{min-height:46px;padding:8px 20px;gap:16px;background:radial-gradient(120% 220% at 50% -60%,#7a141b 0%,#4a0d14 48%,#2b0810 100%);border-bottom:1px solid rgba(240,201,106,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 6px 18px rgba(30,6,10,.28);animation:none;color:#f8efe0;letter-spacing:.01em}
+.news-bar::before{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,#f0c96a 30%,#fbe7ac 50%,#f0c96a 70%,transparent);opacity:.9;pointer-events:none}
+.news-bar:hover{filter:none;background:radial-gradient(120% 220% at 50% -60%,#8a1820 0%,#53101a 48%,#300a12 100%)}
+.news-ico{color:#f0c96a;filter:drop-shadow(0 0 6px rgba(240,201,106,.55))}
+.news-tag{background:linear-gradient(100deg,#f7dc8c 0%,#e6b84d 55%,#f3d27a 100%);color:#3a0f1a;font-weight:800;font-size:.72rem;letter-spacing:.22em;padding:4px 12px 4px 14px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.news-bar .news-txt{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-style:italic;font-size:1.02rem;letter-spacing:.015em;color:#fbf3e4}
+.news-btn{border:1px solid rgba(240,201,106,.8);color:#f0c96a;font-weight:700;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 14px;transition:background .2s,color .2s}
+.news-bar:hover .news-btn{background:#f0c96a;color:#3a0f1a}
+.news-promo{background:linear-gradient(180deg,#2b0810,#1e050b);border-left:1px solid rgba(240,201,106,.55)}
+@media(max-width:700px){.news-bar{min-height:42px;padding:6px 10px;gap:9px}.news-tag{font-size:.66rem;letter-spacing:.16em;padding:3px 9px}}
