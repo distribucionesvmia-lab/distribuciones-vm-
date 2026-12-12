@@ -49,6 +49,23 @@
         <div class="pw-c-title">${item.logo?`<img class="pw-c-logo" src="${esc(item.logo.image)}" alt="${esc(item.logo.alt)}" width="${Number(item.logo.width)||300}" height="${Number(item.logo.height)||100}" decoding="async">`:''}<p class="pw-overline">${esc(item.eyebrow)}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2><p>${esc(item.description)}</p></div>
         <div class="pw-c-grid"${item.gridId?` id="${esc(item.gridId)}"`:''}>${item.products.map((p,i) => `<article class="pw-c-item"><div class="pw-c-photo${p.cover?' is-cover':''}"${p.cover?` style="--ar:${Number(p.width)||4}/${Number(p.height)||3}"`:''}>${img(p)}</div><div class="pw-c-caption"><span>${number(i)}</span><div><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p>${price(item.family,p)}</div></div></article>`).join('')}</div>${button(item)}${side}</div></section>`;
     },
+    estante(item, index) {
+      /* Escaparate: todos los envases de la gama en una balda, con su nombre debajo (se desliza de lado) */
+      const v = item.variants.filter(x => x.image);
+      const corto = nm => String(nm).split(' · ')[0];
+      const fmtn = nm => String(nm).split(' · ')[1] || '';
+      return `<section${sid(item)} class="pw-scene pw-s${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}${item.fondo?`;--fondo:url('${esc(item.fondo)}')`:''}" aria-labelledby="pw-scene-${index}">
+        <div class="pw-s-inner">${label(item,index)}
+          <div class="pw-s-head">${item.logo?`<img class="pw-s-logo" src="${esc(item.logo.image)}" alt="${esc(item.logo.alt||'')}" width="${Number(item.logo.width)||100}" height="${Number(item.logo.height)||100}" decoding="async">`:''}<p class="pw-overline">${esc(item.eyebrow)}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2><p class="pw-description pw-s-note">${esc(item.note || '')}</p></div>
+          <div class="pw-s-shelf" role="region" aria-label="${esc(item.family)}: envases de la gama">
+            <button type="button" class="pw-s-arrow is-prev" aria-label="Anterior" hidden>‹</button>
+            <ul class="pw-s-track">${v.map((x,i)=>`<li class="pw-s-item"><figure><img src="${esc(x.image)}" alt="${esc(x.alt || x.name)}" width="${Number(x.width)||300}" height="${Number(x.height)||760}" loading="${i<4?'eager':'lazy'}" decoding="async"><figcaption><b>${esc(corto(x.name))}</b>${fmtn(x.name)?`<span>${esc(fmtn(x.name))}</span>`:''}${price(item.family,x)}</figcaption></figure></li>`).join('')}</ul>
+            <button type="button" class="pw-s-arrow is-next" aria-label="Siguiente" hidden>›</button>
+          </div>
+          ${item.cta ? `<div class="pw-s-cta">${button(item)}</div>` : ''}
+        </div>
+      </section>`;
+    },
     lineup(item, index) {
       const n = item.variants.length;
       const multi = item.variants.some(v => v.image);
@@ -123,6 +140,19 @@
       if (!templates[item.template]) throw new Error(`Plantilla desconocida: ${item.template}`);
       return templates[item.template](item, index);
     }).join('');
+    /* balda deslizable: flechas que aparecen solo si hay más envases de los que caben */
+    mount.querySelectorAll('.pw-s-shelf').forEach(sh => {
+      const tr = sh.querySelector('.pw-s-track'), pv = sh.querySelector('.is-prev'), nx = sh.querySelector('.is-next');
+      const upd = () => { const m = tr.scrollWidth - tr.clientWidth - 4; pv.hidden = tr.scrollLeft < 4; nx.hidden = tr.scrollLeft >= m; };
+      const go = d => { /* de 3 en 3: salta al envase que queda 3 posiciones más allá (o más acá) del primero visible */
+        const its = [...tr.children], x0 = tr.scrollLeft + tr.getBoundingClientRect().left;
+        let i = its.findIndex(li => li.getBoundingClientRect().right > tr.getBoundingClientRect().left + 8); if (i < 0) i = 0;
+        const j = Math.max(0, Math.min(its.length - 1, i + d * 3));
+        tr.scrollTo({ left: tr.scrollLeft + its[j].getBoundingClientRect().left - tr.getBoundingClientRect().left - parseFloat(getComputedStyle(tr).paddingLeft || 0), behavior: 'smooth' }); };
+      pv.addEventListener('click', () => go(-1)); nx.addEventListener('click', () => go(1));
+      tr.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd(); setTimeout(upd, 600);
+      sh.querySelectorAll('img').forEach(i => i.addEventListener('load', upd));
+    });
     mount.addEventListener('click', e => {
       const b = e.target.closest && e.target.closest('.pw-h-tab'); if (!b) return;
       const scene = b.closest('.pw-h'), n = b.dataset.h;
@@ -247,6 +277,7 @@
       if (staticMode) return;
       /* el scroll suave del navegador descuadra el cálculo de ScrollTrigger (GSAP lo recuerda y lo restaura): instantáneo */ document.documentElement.style.scrollBehavior = 'auto'; gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true });
       mount.querySelectorAll('.pw-scene').forEach(scene => {
+        if (scene.classList.contains('pw-s')) return;
         if (scene.classList.contains('pw-c')) {
           scene.querySelectorAll('.pw-c-item').forEach(el => triggers.push(ScrollTrigger.create({trigger:el,start:'top 86%',end:'top 35%',scrub:true,onUpdate:self=>el.style.setProperty('--reveal',self.progress.toFixed(3))})));
           return;

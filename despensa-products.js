@@ -208,9 +208,9 @@ window.ProductWorld.init({
       ]
     },
     {
-      template: 'lineup', id: 'pasta-gallo', family: 'Pasta Gallo', color: '#fbe9a8', ink: '#7a1d10',
+      template: 'estante', id: 'pasta-gallo', fondo: D+'fondo-cocina-pasta.jpg?v=1', logo: {image: D+'logo-gallo-tile.png?v=1', width: 300, height: 300, alt: 'Gallo'}, family: 'Pasta Gallo', color: '#fbe9a8', ink: '#7a1d10',
       eyebrow: 'Paquete de 500 g', title: 'Pasta Gallo, de toda la vida.',
-      note: 'Pasta Gallo en paquete de 500 g, en doce formatos para cada plato: pasta corta, larga, fideos, fideuá y la gama Ensaladas con tomate y espinacas. Imagen pendiente de la pasta vegetal.',
+      note: 'Pasta Gallo en paquete de 500 g, en doce formatos para cada plato: pasta corta, larga, fideos, fideuá y la gama Ensaladas con tomate y espinacas. Desliza para verlos todos.',
       variants: [
         {name:'Hélices · 500 g', description:'Pasta Gallo, hélices, paquete de 500 g. Siempre al dente, no se pasa y no se pega.', image:D+'pasta-gallo-helices-500g.png?v=1', width:433, height:760, alt:'Paquete de pasta Gallo hélices de 500 g'},
         {name:'Plumas nº 6 · 500 g', description:'Pasta Gallo, plumas nº 6, paquete de 500 g. Siempre al dente, no se pasa y no se pega.', image:D+'pasta-gallo-plumas-500g.png?v=2', width:456, height:760, alt:'Paquete de pasta Gallo plumas nº 6 de 500 g'},
