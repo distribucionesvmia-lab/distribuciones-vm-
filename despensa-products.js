@@ -144,8 +144,7 @@ window.ProductWorld.init({
       const cards = [
         ['Helios · Mermeladas extra', 'Mermeladas extra', 'mermelada-extra-de-fresa-340g.png', 348, 460, '#a30a0a', 'Tarro de mermelada extra de fresa Helios'],
         ['Helios · Mermeladas 0%', 'Mermeladas sin azúcares añadidos', 'mermelada-0-de-fresa.png', 299, 463, '#5f8a2a', 'Tarro de mermelada 0 % de fresa Helios'],
-        ['Helios · Formato individual', 'Formato individual', 'confitura-fresa-mini.png?v=2', 760, 714, '#c4701a', 'Confitura de fresa Helios en formato individual'],
-        ['Helios · Tomate frito y salsas', 'Tomate frito y salsas', 'tomate-frito-570g.png', 249, 465, '#8a7a0a', 'Tarro de tomate frito Helios'],
+                ['Helios · Tomate frito y salsas', 'Tomate frito y salsas', 'tomate-frito-570g.png', 249, 465, '#8a7a0a', 'Tarro de tomate frito Helios'],
         ['Helios · Dulces y untables', 'Dulces y untables', 'picos-de-fresa.png', 434, 434, '#b0306a', 'Picos de fresa Helios'],
         ['Helios · Verduras en conserva', 'Verduras en conserva', 'judias-verdes-660g.png', 210, 455, '#2f7a4a', 'Judías verdes Helios en conserva'],
         ['Helios · Confitados y encurtidos', 'Confitados y encurtidos', 'pepinillos-en-vinagre-345g.png', 373, 456, '#5a6b1c', 'Pepinillos en vinagre Helios'],
