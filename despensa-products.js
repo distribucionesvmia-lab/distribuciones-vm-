@@ -115,12 +115,12 @@ window.ProductWorld.init({
       eyebrow: 'Pasta para hostelería', title: 'Pasta El Pavo, en formato de cocina.',
       note: 'Pasta El Pavo en bolsa de 5 kg, espagueti en caja de 6 kg (bolsas de 1 kg) vegetal en sacos de 3 kg y lasaña al huevo Gallo Horeca de 4,2 kg.',
       variants: [
-        {name:'Macarrón · bolsa de 5 kg', description:'Pasta El Pavo, macarrón, bolsa de 5 kilos.'},
-        {name:'Fideo · bolsa de 5 kg', description:'Pasta El Pavo, fideo, bolsa de 5 kilos.'},
-        {name:'Espagueti · caja de 6 kg', description:'Pasta El Pavo, espagueti: caja de 6 kilos con 6 bolsas de 1 kilo cada una.'},
-        {name:'Vegetal espirales · saco de 3 kg', description:'Pasta vegetal El Pavo, espirales, saco de 3 kilos.'},
-        {name:'Vegetal macarrón · saco de 3 kg', description:'Pasta vegetal El Pavo, macarrón, saco de 3 kilos.'},
-        {name:'Vegetal pajaritas · saco de 3 kg', description:'Pasta vegetal El Pavo, pajaritas, saco de 3 kilos.'},
+        {name:'Macarrón · bolsa de 5 kg', description:'Pasta El Pavo, macarrón, bolsa de 5 kilos.', image:D+'pasta-el-pavo-macarron-5kg.png?v=1', width:429, height:900, alt:'Bolsa de macarrón El Pavo de 5 kg'},
+        {name:'Fideo · bolsa de 5 kg', description:'Pasta El Pavo, fideo, bolsa de 5 kilos.', image:D+'pasta-el-pavo-fideo-5kg.png?v=1', width:829, height:900, alt:'Fideo El Pavo en bolsa de 5 kg'},
+        {name:'Espagueti · caja de 6 kg', description:'Pasta El Pavo, espagueti: caja de 6 kilos con 6 bolsas de 1 kilo cada una.', image:D+'pasta-el-pavo-espagueti-6kg.png?v=1', width:440, height:184, alt:'Espagueti El Pavo en caja de 6 kg'},
+        {name:'Vegetal espirales · saco de 3 kg', description:'Pasta vegetal El Pavo, espirales, saco de 3 kilos.', image:D+'pasta-el-pavo-vegetal-espirales-3kg.png?v=1', width:680, height:900, alt:'Saco de pasta vegetal El Pavo espirales de 3 kg'},
+        {name:'Vegetal macarrón · saco de 3 kg', description:'Pasta vegetal El Pavo, macarrón, saco de 3 kilos.', image:D+'pasta-el-pavo-vegetal-macarron-3kg.png?v=1', width:452, height:900, alt:'Saco de pasta vegetal El Pavo macarrón de 3 kg'},
+        {name:'Vegetal pajaritas · saco de 3 kg', description:'Pasta vegetal El Pavo, pajaritas, saco de 3 kilos.', image:D+'pasta-el-pavo-vegetal-pajaritas-3kg.png?v=1', width:734, height:546, alt:'Pasta vegetal El Pavo pajaritas, saco de 3 kg'},
         {name:'Lasaña al huevo Gallo Horeca · 4,2 kg', description:'Placas de lasaña al huevo Gallo Horeca: 300 placas, caja de 4,2 kilos.', image:D+'lasana-gallo-horeca-4-2kg.png?v=1', width:720, height:402, alt:'Caja de 300 placas de lasaña al huevo Gallo Horeca de 4,2 kg'}
       ]
     },
