@@ -132,7 +132,7 @@ window.ProductWorld.init({
       const H = D + 'helios/';
       const mk = (id, title, list) => ({ template: 'categorias', id: id, family: 'Helios · Categorías', label: 'Helios', color: '#f4efe6', ink: '#3f5a2c',
         logo: { image: D + 'helios-logo.png', width: 524, height: 194, alt: 'Helios' }, eyebrow: 'Cultivo local', title: title,
-        cards: list.filter(c => hid(c[0])).map(c => ({ name: c[1], image: c[2].indexOf('/') > -1 ? c[2] : H + c[2], width: c[3], height: c[4], color: c[5], alt: c[6], target: hid(c[0]) })) });
+        cards: list.filter(c => hid(c[0])).map(c => ({ name: c[1], image: c[2].indexOf('/') > -1 ? c[2] : H + c[2] + (c[2].indexOf('?') > -1 ? '' : '?v=3'), width: c[3], height: c[4], color: c[5], alt: c[6], target: hid(c[0]) })) });
       return [
         mk('helios-categorias', 'Nuestras categorías', [
           ['Helios · Mermeladas extra', 'Mermeladas extra', 'mermelada-extra-de-fresa-340g.png', 348, 460, '#a30a0a', 'Tarro de mermelada extra de fresa Helios'],
@@ -144,7 +144,7 @@ window.ProductWorld.init({
           ['Helios · Fruta en conserva', 'Fruta en conserva', 'melocoton-en-zumo-de-uva-840g.png', 388, 461, '#c2541c', 'Melocotón en zumo de uva Helios']]),
         mk('helios-categorias-hosteleria', 'Helios para hostelería', [
           ['Helios · Formato individual', 'Formato individual', 'confitura-fresa-mini.png?v=2', 760, 714, '#c4701a', 'Confitura de fresa Helios en formato individual'],
-          ['Helios · Tomate frito', 'Tomate frito en formato grande', 'tomate-frito-3kg-lata.png', 575, 628, '#8a7a0a', 'Lata de tomate frito Helios de 3 kg']])
+          ['Helios · Tomate frito', 'Tomate frito en formato grande', 'tomate-frito-3kg-lata.png?v=3', 575, 628, '#8a7a0a', 'Lata de tomate frito Helios de 3 kg']])
       ];
     })(),
     ...(window.HELIOS_SECTIONS || []).map(s => (s.template === 'lineup' && s.variants.length >= 2 && s.variants.every(v => v.image)) ? Object.assign({}, s, { template: 'cuadricula', note: '' }) : s),
