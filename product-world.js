@@ -166,7 +166,7 @@
     /* balda deslizable: flechas que aparecen solo si hay más envases de los que caben */
     mount.querySelectorAll('.pw-s-shelf').forEach(sh => {
       const tr = sh.querySelector('.pw-s-track'), pv = sh.querySelector('.is-prev'), nx = sh.querySelector('.is-next');
-      const upd = () => { const m = tr.scrollWidth - tr.clientWidth - 4; pv.hidden = tr.scrollLeft < 4; nx.hidden = tr.scrollLeft >= m; };
+      const upd = () => { if (!tr.clientWidth) return; const m = tr.scrollWidth - tr.clientWidth - 4; const sobra = m > 0; pv.hidden = nx.hidden = !sobra; pv.disabled = tr.scrollLeft < 4; nx.disabled = tr.scrollLeft >= m; };
       const go = d => { /* de 3 en 3: salta al envase que queda 3 posiciones más allá (o más acá) del primero visible */
         const its = [...tr.children], x0 = tr.scrollLeft + tr.getBoundingClientRect().left;
         let i = its.findIndex(li => li.getBoundingClientRect().right > tr.getBoundingClientRect().left + 8); if (i < 0) i = 0;
@@ -174,6 +174,7 @@
         tr.scrollTo({ left: tr.scrollLeft + its[j].getBoundingClientRect().left - tr.getBoundingClientRect().left - parseFloat(getComputedStyle(tr).paddingLeft || 0), behavior: 'smooth' }); };
       pv.addEventListener('click', () => go(-1)); nx.addEventListener('click', () => go(1));
       tr.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd(); setTimeout(upd, 600);
+      if ('ResizeObserver' in window) new ResizeObserver(upd).observe(tr); /* al pasar de Hostelería a Alimentación la balda estaba oculta y medía 0 */
       sh.querySelectorAll('img').forEach(i => i.addEventListener('load', upd));
     });
     /* categorías con desplegable: solo una abierta a la vez; el resto de cuadrículas queda cerrado */

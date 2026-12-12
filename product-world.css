@@ -838,3 +838,4 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-k-card.is-open .pw-k-btn{background:#fff;color:var(--card)}
 .pw-g{padding-top:34px}
 .pw-k .pw-s-track:has(> :nth-child(-n+3):last-child){justify-content:center}
+.pw-s-arrow:disabled{opacity:.4;cursor:default;box-shadow:none}
