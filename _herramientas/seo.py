@@ -54,7 +54,7 @@ BUSINESS = {
     'areaServed': ['Medina del Campo', 'Valladolid', 'Salamanca', 'Ávila', 'Segovia'],
     'sameAs': [
         'https://www.facebook.com/share/1LfPCX2kSw/',
-        'https://www.instagram.com/distrvalentinmartin/',
+        'https://www.instagram.com/distribucionesvm1?bqrl=Z2NxdXhtbmRieDJ6&utm_source=ig_contact_invite',
     ],
 }
 
