@@ -60,7 +60,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Mermelada extra de fresa · 340 g",
     "description": "Mermelada de fresa para untar.",
-    "image": "assets/despensa/helios/mermelada-extra-de-fresa-340g.png",
+    "image": "assets/despensa/helios/mermelada-extra-de-fresa-340g.png?v=3",
     "width": 348,
     "height": 460,
     "alt": "Mermelada extra de fresa · 340 g, Helios"
@@ -116,7 +116,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Mermelada de ciruela y kiwi · 340 g",
     "description": "Mermelada que combina ciruela y kiwi.",
-    "image": "assets/despensa/helios/mermelada-extra-de-ciruela-kiwi-340g.png",
+    "image": "assets/despensa/helios/mermelada-extra-de-ciruela-kiwi-340g.png?v=3",
     "width": 325,
     "height": 461,
     "alt": "Mermelada de ciruela y kiwi · 340 g, Helios"
@@ -175,7 +175,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Mermelada 0% de ciruela · 280 g",
     "description": "Mermelada de ciruela sin azúcares añadidos, según la referencia del listado.",
-    "image": "assets/despensa/helios/mermelada-0-de-ciruela.png",
+    "image": "assets/despensa/helios/mermelada-0-de-ciruela.png?v=3",
     "width": 320,
     "height": 461,
     "alt": "Mermelada 0% de ciruela · 280 g, Helios"
@@ -468,7 +468,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Tomate frito Mediterráneo · 560 g",
     "description": "Tomate frito estilo mediterráneo elaborado con aceite de oliva virgen extra.",
-    "image": "assets/despensa/helios/tomate-frito-mediterraneo-560g.png",
+    "image": "assets/despensa/helios/tomate-frito-mediterraneo-560g.png?v=3",
     "width": 298,
     "height": 467,
     "alt": "Tomate frito Mediterráneo · 560 g, Helios"
@@ -500,7 +500,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Salsa boloñesa · 380 g",
     "description": "Salsa de tomate con carne y hortalizas, adecuada para pasta y lasaña.",
-    "image": "assets/despensa/helios/salsa-bolonesa-380g.png",
+    "image": "assets/despensa/helios/salsa-bolonesa-380g.png?v=3",
     "width": 265,
     "height": 466,
     "alt": "Salsa boloñesa · 380 g, Helios"
@@ -508,7 +508,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Salsa napolitana · 380 g",
     "description": "Salsa de tomate estilo napolitano para acompañar pasta.",
-    "image": "assets/despensa/helios/salsa-napolitana-380g.png",
+    "image": "assets/despensa/helios/salsa-napolitana-380g.png?v=3",
     "width": 265,
     "height": 466,
     "alt": "Salsa napolitana · 380 g, Helios"
@@ -602,7 +602,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Pimiento confitado · 230 g",
     "description": "Pimiento confitado para acompañar carnes, quesos y aperitivos.",
-    "image": "assets/despensa/helios/pimiento-del-piquillo-confitado-cocina-de-autor-bebe-230g.png",
+    "image": "assets/despensa/helios/pimiento-del-piquillo-confitado-cocina-de-autor-bebe-230g.png?v=3",
     "width": 381,
     "height": 464,
     "alt": "Pimiento confitado · 230 g, Helios"
@@ -677,7 +677,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Melocotón sin azúcar añadido · 840 g",
     "description": "Melocotón conservado en zumo de uva, según la referencia del listado.",
-    "image": "assets/despensa/helios/melocoton-en-zumo-de-uva-840g.png",
+    "image": "assets/despensa/helios/melocoton-en-zumo-de-uva-840g.png?v=3",
     "width": 388,
     "height": 461,
     "alt": "Melocotón sin azúcar añadido · 840 g, Helios"
@@ -685,7 +685,7 @@ window.HELIOS_SECTIONS = [
    {
     "name": "Melocotón en frasco · 700 g",
     "description": "Melocotón en conserva en frasco.",
-    "image": "assets/despensa/helios/melocoton-en-zumo-de-uva-helios-700g.png",
+    "image": "assets/despensa/helios/melocoton-en-zumo-de-uva-helios-700g.png?v=3",
     "width": 222,
     "height": 472,
     "alt": "Melocotón en frasco · 700 g, Helios"
