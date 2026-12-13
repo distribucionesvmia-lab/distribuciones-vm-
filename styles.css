@@ -394,5 +394,5 @@ form{margin-top:48px;display:grid;gap:10px;grid-template-columns:1fr 1fr 1fr}
 .nov-tit,.nov-ver{text-decoration:none}
 .nov-mitad:focus-visible,.nov-tit:focus-visible,.nov-ver:focus-visible{outline:3px solid #fff;outline-offset:-5px}
 @media (hover:hover) and (pointer:fine){.nov-mitad:hover img{transform:scale(1.05)}.nov-ver:hover{background:#a51213;color:#fff}}
-.figs-det{margin:28px 0 0;font-size:var(--f-body);opacity:.8}
-.figs-det b{color:var(--red);font-weight:700}
+.figs-det{margin:22px 0 0;font-size:.82rem;letter-spacing:.02em;opacity:.62}
+.figs-det b{color:inherit;font-weight:700}
