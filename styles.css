@@ -396,3 +396,5 @@ form{margin-top:48px;display:grid;gap:10px;grid-template-columns:1fr 1fr 1fr}
 @media (hover:hover) and (pointer:fine){.nov-mitad:hover img{transform:scale(1.05)}.nov-ver:hover{background:#a51213;color:#fff}}
 .figs-det{margin:26px 0 0;font-size:.95rem;letter-spacing:.02em;opacity:.78}
 .figs-det b{color:inherit;font-weight:700}
+.fig-det{display:block;margin-top:10px;font-size:.9rem;line-height:1.5;letter-spacing:.02em;opacity:.7}
+.fig-det strong{font-weight:700}
