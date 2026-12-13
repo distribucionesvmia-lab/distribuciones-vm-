@@ -141,7 +141,7 @@ window.ASISTENTE_FAQ = [
     seg: ['¿Qué productos tenéis?', '¿Puedo pedir una tarifa?'] },
   { id: 'cuantos-productos',
     q: ['¿cuántos productos tenéis?', '¿cuántas referencias tenéis?', '¿cuántos artículos distribuís?', '¿de cuántos productos disponéis?', '¿cuántos clientes tenéis?', '¿cuántos clientes servís?', '¿qué tamaño tiene la empresa?', '¿sois una empresa grande?'],
-    a: 'Distribuimos unos <b>2000 productos</b> y servimos a unos <b>500 clientes</b>, con <b>44 años de experiencia desde 1982</b>. La web muestra una selección de las gamas principales.',
+    a: 'Distribuimos unos <b>2000 productos</b> y servimos a <b>530 clientes activos</b> (282 de hostelería, 162 de alimentación, 76 de suministro a empresas y 10 de colectividades y otros), con <b>44 años de experiencia desde 1982</b>. La web muestra una selección de las gamas principales.',
     seg: ['¿Qué marcas trabajáis?', '¿Cómo me hago cliente?'] },
   { id: 'producto-no-web',
     q: ['no encuentro un producto en la web', '¿podéis conseguirme un producto que no veo?', '¿puedo pedir algo que no está en la web?', '¿tenéis más productos que los que salen?', '¿hay productos que no aparecen en la web?', 'busco una marca que no veo', '¿podéis traer una marca concreta?', '¿puedo encargar un producto que no está en el catálogo?', '¿traéis cosas que no están en la página?', '¿trabajáis bajo pedido?', '¿puedo pedir algo especial?'],
