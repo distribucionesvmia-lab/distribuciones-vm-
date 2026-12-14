@@ -217,6 +217,14 @@ window.ProductWorld.init({
     "alt": "Croissant Recto Supreme de Mantequilla · 60 g, Panamar"
    },
    {
+    "name": "Croissant Mantequilla Fino · 60 g",
+    "description": "Croissant fino de mantequilla, en caja de 70 unidades.",
+    "image": "assets/congelados/croissant-mantequilla-fino-60g.png?v=1",
+    "width": 640,
+    "height": 314,
+    "alt": "Croissant Mantequilla Fino · 60 g, Panamar"
+   },
+   {
     "name": "Palmera Croissant · 160 g",
     "description": "Pieza de bollería de hojaldre, en caja de 30 unidades.",
     "image": "assets/congelados/131042-palmera-croissant-160g.png",
