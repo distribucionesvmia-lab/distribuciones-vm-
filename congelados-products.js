@@ -220,8 +220,8 @@ window.ProductWorld.init({
     "name": "Croissant Mantequilla Fina · 60 g",
     "description": "Hojaldrado ligero y suave, de textura tierna y fundente: el croissant del día a día que más luce en el lineal. Caja de 70 unidades.",
     "image": "assets/congelados/croissant-mantequilla-fino-60g.png?v=1",
-    "width": 640,
-    "height": 314,
+    "width": 373,
+    "height": 183,
     "alt": "Croissant Mantequilla Fina · 60 g, Panamar"
    },
    {
@@ -351,16 +351,16 @@ window.ProductWorld.init({
     "name": "Hoops Bombón · 55 g",
     "description": "Berlina tipo hoops con cobertura de chocolate, en formato pequeño de 55 g.",
     "image": "assets/congelados/hoops-bombon-55g.png?v=1",
-    "width": 520,
-    "height": 441,
+    "width": 270,
+    "height": 229,
     "alt": "Hoops Bombón · 55 g, Panamar"
    },
    {
     "name": "Maxi Hoops Glaseados · 70 g",
     "description": "Berlina tipo hoops con acabado glaseado.",
     "image": "assets/congelados/130398-maxi-hoops-glaseados-70g.png",
-    "width": 393,
-    "height": 301,
+    "width": 381,
+    "height": 292,
     "alt": "Maxi Hoops Glaseados · 70 g, Panamar"
    },
    {
