@@ -340,6 +340,14 @@ window.ProductWorld.init({
     "alt": "Maxi Hoops Bombón · 80 g, Panamar"
    },
    {
+    "name": "Hoops Bombón · 55 g",
+    "description": "Berlina tipo hoops con cobertura de chocolate, en formato pequeño de 55 g.",
+    "image": "assets/congelados/130399-maxi-hoops-bombon-80g.png",
+    "width": 274,
+    "height": 210,
+    "alt": "Hoops Bombón · 55 g, Panamar (foto provisional del formato maxi)"
+   },
+   {
     "name": "Maxi Hoops Glaseados · 70 g",
     "description": "Berlina tipo hoops con acabado glaseado.",
     "image": "assets/congelados/130398-maxi-hoops-glaseados-70g.png",
