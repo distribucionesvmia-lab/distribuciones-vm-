@@ -217,12 +217,12 @@ window.ProductWorld.init({
     "alt": "Croissant Recto Supreme de Mantequilla · 60 g, Panamar"
    },
    {
-    "name": "Croissant Mantequilla Fino · 60 g",
-    "description": "Croissant fino de mantequilla, en caja de 70 unidades.",
+    "name": "Croissant Mantequilla Fina · 60 g",
+    "description": "Hojaldrado ligero y suave, de textura tierna y fundente: el croissant del día a día que más luce en el lineal. Caja de 70 unidades.",
     "image": "assets/congelados/croissant-mantequilla-fino-60g.png?v=1",
     "width": 640,
     "height": 314,
-    "alt": "Croissant Mantequilla Fino · 60 g, Panamar"
+    "alt": "Croissant Mantequilla Fina · 60 g, Panamar"
    },
    {
     "name": "Palmera Croissant · 160 g",
