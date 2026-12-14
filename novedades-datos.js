@@ -38,7 +38,7 @@ window.DVM_NOVEDADES = [
     ],
     enlace: 'vinos.html',
     grande: true,
-    fotos: ['assets/novedades/palacio-de-bornos-verdejo-2026-lupa.png?v=2']
+    fotos: ['assets/novedades/palacio-de-bornos-verdejo-2026.png?v=3']
   },
   {
     etiqueta: 'Edición limitada', destacado: 'Edición limitada · Campaña de Navidad',
