@@ -26,13 +26,10 @@ window.DVM_NOVEDADES = [
   {
     etiqueta: 'Cosecha 2026 · Tapón de rosca', destacado: 'Cosecha nueva · Mismo precio · Tapón de rosca más práctico',
     marca: 'Palacio de Bornos · D.O. Rueda', nombre: 'Palacio de Bornos Verdejo 2026', formato: '75 cl · tapón de rosca · en cajas de 6 botellas',
-    texto: 'Cosecha nueva al mismo precio que la anterior, y ahora con tapón de rosca: se abre en un gesto y sin sacacorchos. Más fácil de abrir y más práctico, ideal para la barra: se abren más botellas en menos tiempo y el cliente no precisa de tiempo de espera del descorche. Y facilita el trabajo del personal de barra, sobre todo de las camareras, a las que más les cuesta descorchar: con la rosca se abre sin esfuerzo en pleno servicio. El mismo Verdejo de Rueda, fresco y de aroma cítrico, con todo a favor para ofrecerlo.',
+    texto: 'Cosecha nueva al mismo precio que la anterior, y ahora con tapón de rosca: se abre en un gesto y sin sacacorchos, ideal para la barra. Se abren más botellas en menos tiempo y se facilita el trabajo del personal de barra en pleno servicio. El mismo Verdejo de Rueda, fresco y de aroma cítrico.',
     ficha: [
-      ['Por qué ofrecerlo', 'Cosecha 2026 al mismo precio que la anterior: renuevas la carta sin subir el coste'],
-      ['Ventaja del cierre', 'Tapón de rosca: más fácil de abrir y más práctico, ideal para la barra: se abre sin sacacorchos, se abren más botellas y el cliente no precisa de tiempo de espera del descorche'],
-      ['Para el servicio', 'Más fácil para el personal de barra, sobre todo camareras, a quienes más les cuesta descorchar: se abre sin esfuerzo y sin perder tiempo en pleno servicio'],
+      ['Ventaja del cierre', 'Más fácil de abrir y más práctico: sin sacacorchos y sin tiempo de espera de descorche'],
       ['Denominación', 'D.O. Rueda'],
-      ['Formato', 'Botella de 75 cl, en cajas de 6 botellas'],
       ['Cata', 'Amarillo pajizo con reflejos verdosos; aroma intenso de cítricos con matices herbáceos y anisados; paladar equilibrado, de acidez fresca'],
       ['Servir a', '10-12 ºC']
     ],
