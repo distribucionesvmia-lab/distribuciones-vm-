@@ -50,10 +50,12 @@
       var p = Math.min(1, Math.max(0, (top + 16 - r.top) / total));
       var pos = p * (ims.length - 1);
       ims.forEach(function (im, i) {
-        var d = pos - i, ad = Math.abs(d);
-        var o = reduce ? (Math.round(pos) === i ? 1 : 0) : Math.min(1, Math.max(0, 1 - (ad - 0.1) / 0.28));
-        o = o * o * (3 - 2 * o);
-        if (!reduce) im.style.transform = 'translateY(' + (d * -36).toFixed(1) + 'px) scale(' + (1 - Math.min(ad, 0.4) * 0.1).toFixed(3) + ')';
+        /* la foto nueva entra deslizándose desde abajo sobre la anterior: nunca hay huecos en blanco ni dos fotos mezcladas */
+        var base = Math.min(ims.length - 1, Math.floor(pos + 1e-6)), t = Math.min(1, Math.max(0, (pos - base - 0.25) / 0.5));
+        t = t * t * (3 - 2 * t);
+        var o = i <= base ? 1 : (i === base + 1 ? 1 : 0);
+        if (reduce) o = Math.round(pos) === i ? 1 : 0;
+        else { im.style.zIndex = i + 1; im.style.transform = i === base + 1 ? 'translateY(' + ((1 - t) * 102).toFixed(2) + '%)' : 'none'; }
         im.style.opacity = o;
         im.classList.toggle('is-on', Math.round(pos) === i);
       });
