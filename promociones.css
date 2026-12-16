@@ -40,3 +40,9 @@
 
 .promo-botellas .promo-tag{font-style:normal;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#f0c96a;color:#3a0f1a;border-radius:999px;padding:4px 12px}
 .promo-botellas .promo-tag.is-otro{background:transparent;color:#f6e6c4;border:1px solid rgba(246,230,196,.6);max-width:14ch;line-height:1.2;padding:4px 10px}
+
+.promo-cond{margin:1.1rem 0 0;max-width:56ch;display:grid;gap:.55rem}
+.promo-cond div{border-top:1px solid rgba(240,201,106,.35);padding-top:.5rem}
+.promo-cond dt{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#f0c96a}
+.promo-cond dd{margin:.15rem 0 0;font-size:.98rem;line-height:1.5;color:#f4e3c3}
+.promo-act{margin:.9rem 0 0;font-size:.85rem;font-style:italic;color:#e9d3a6}
