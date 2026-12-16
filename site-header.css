@@ -282,3 +282,6 @@
   .nov-win-txt{padding:10px 16px 12px;gap:4px}.nov-win-acc{margin-top:2px}
 }
 @media(max-width:700px){.nov-win-nav{display:none}}
+.nov-win-volver{align-self:flex-start;background:#251d1a;color:#fff;font-weight:700;font-size:.95rem;padding:10px 20px;border-radius:999px;text-decoration:none;margin-top:2px}
+.nov-win-volver:hover{background:#000}
+@media(max-width:700px){.nov-win-volver{padding:8px 16px;font-size:.88rem}}
