@@ -50,7 +50,10 @@
       var p = Math.min(1, Math.max(0, (top + 16 - r.top) / total));
       var pos = p * (ims.length - 1);
       ims.forEach(function (im, i) {
-        var o = reduce ? (Math.round(pos) === i ? 1 : 0) : Math.min(1, Math.max(0, 1 - (Math.abs(pos - i) - 0.12) / 0.26));
+        var d = pos - i, ad = Math.abs(d);
+        var o = reduce ? (Math.round(pos) === i ? 1 : 0) : Math.min(1, Math.max(0, 1 - (ad - 0.1) / 0.28));
+        o = o * o * (3 - 2 * o);
+        if (!reduce) im.style.transform = 'translateY(' + (d * -36).toFixed(1) + 'px) scale(' + (1 - Math.min(ad, 0.4) * 0.1).toFixed(3) + ')';
         im.style.opacity = o;
         im.classList.toggle('is-on', Math.round(pos) === i);
       });
