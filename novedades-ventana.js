@@ -46,7 +46,9 @@
         (enPagina ? '' : '<a class="sec" href="novedades.html">Todas las novedades</a>') + '</div>' +
         (lista.length > 1 ? '<div class="nov-win-nav"><button type="button" data-d="-1" aria-label="Anterior">←</button><span>' + (idx + 1) + ' / ' + lista.length + '</span><button type="button" data-d="1" aria-label="Siguiente">→</button></div>' : '') + '</div>';
     }
-    return '<button type="button" class="nov-win-cerrar" aria-label="Cerrar">×</button>' + foto + txt;
+    var lados = lista.length > 1 ? '<button type="button" class="nov-lado nov-lado-i" data-d="-1" aria-label="Novedad anterior">‹</button><button type="button" class="nov-lado nov-lado-d" data-d="1" aria-label="Novedad siguiente">›</button>' : '';
+    txt = txt.replace(/<\/div>$/, '<button type="button" class="nov-win-volver">← Volver a la web</button></div>');
+    return '<button type="button" class="nov-win-cerrar" aria-label="Cerrar">×</button>' + lados + foto + txt;
   }
   function pinta() { modal.querySelector('.nov-win').innerHTML = contenido(); var c = modal.querySelector('.nov-win-cerrar'); if (c) c.focus(); }
   function abre(k) {
@@ -57,10 +59,10 @@
       document.body.appendChild(modal);
       modal.addEventListener('click', function (e) {
         var t = e.target;
-        if (t === modal || t.closest('.nov-win-cerrar')) { cierra(); return; }
+        if (t === modal || t.closest('.nov-win-cerrar') || t.closest('.nov-win-volver')) { cierra(); return; }
         var th = t.closest('.nov-th');
         if (th) { modal.querySelector('.nov-win-img').src = th.getAttribute('data-src'); modal.querySelectorAll('.nov-th').forEach(function (x) { x.classList.toggle('is-on', x === th); }); return; }
-        var b = t.closest('.nov-win-nav button');
+        var b = t.closest('[data-d]');
         if (b) { idx = (idx + Number(b.getAttribute('data-d')) + lista.length) % lista.length; pinta(); }
         else if (t.closest('.nov-win-acc a') && enPagina) { cierra(); }
       });
@@ -70,5 +72,5 @@
   }
   function cierra() { if (!modal) return; modal.classList.remove('is-open'); document.documentElement.style.overflow = ''; if (previo && previo.focus) previo.focus(); }
   bar.addEventListener('click', function (e) { if (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1) return; e.preventDefault(); abre(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) cierra(); });
+  document.addEventListener('keydown', function (e) { if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && modal && modal.classList.contains('is-open') && lista.length > 1) { idx = (idx + (e.key === 'ArrowRight' ? 1 : -1) + lista.length) % lista.length; pinta(); return; } if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) cierra(); });
 })();
