@@ -200,13 +200,14 @@
         var tlV = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.van-world', start: 'top top', end: '+=' + (mob ? 280 : 300) + '%', pin: '.van-stage', scrub: 0.9, invalidateOnRefresh: true } });
         // entrada: no depende del scroll; sale sola en cuanto la sección asoma, para que no haya un vacío al llegar a ella
         gsap.set('.van-title', { y: 60, autoAlpha: 0 });
-        gsap.set(vf, { x: function () { return vw() * 1.15; }, rotation: 1.2, scale: 0.9, filter: 'blur(7px)', transformOrigin: '50% 90%' });
+        gsap.set(vf, { transformOrigin: '50% 90%' });
         gsap.set(steps, { autoAlpha: 0, y: 40 });
         var entrada = gsap.timeline({ paused: true });
         entrada.to('.van-title', { y: 0, autoAlpha: 1, duration: 0.9, ease: 'power3.out' }, 0);
-        entrada.to(vf, { x: home, rotation: 0, scale: 1, filter: 'blur(0px)', duration: 1.5, ease: 'power3.out' }, 0.1);
         ScrollTrigger.create({ trigger: '.van-world', start: 'top 88%', once: true, onEnter: function () { entrada.play(); } });
         // recorrido fijado: el título se atenúa, aparecen los tres pasos y la furgoneta sigue su camino hacia la izquierda
+        // entrada ligada al scroll: al bajar, el camión aparece por la derecha y avanza hacia el centro
+        tlV.fromTo(vf, { x: function () { return vw() * 1.15; }, scale: 0.94, filter: 'blur(5px)' }, { x: home, scale: 1, filter: 'blur(0px)', duration: 1.6, ease: 'power2.out' }, 0);
         tlV.fromTo('.van-title', { autoAlpha: 1, y: 0 }, { autoAlpha: 0.14, y: -20, duration: 1.2, immediateRender: false }, 0.6);
         steps.forEach(function (s, i) {
           tlV.to(s, { autoAlpha: 1, y: 0, duration: 1.2, ease: 'power3.out' }, 1 + i * 1.5);
@@ -215,7 +216,7 @@
         tlV.to({}, { duration: 1 });
         if (!mob) tlV.to(steps, { autoAlpha: 0, y: -28, duration: 1.1, stagger: 0.1 }, 6.4);
         tlV.to('.van-title', { autoAlpha: 0, duration: 1 }, 6.8);
-        tlV.fromTo(vf, { filter: 'blur(0px)' }, { filter: 'blur(6px)', duration: 2.4, ease: 'power2.in', immediateRender: false }, 7);
+        tlV.fromTo(vf, { filter: 'blur(0px)' }, { filter: 'blur(5px)', duration: 2.4, ease: 'power2.in', immediateRender: false }, 7);
         tlV.fromTo(vf, { x: 0 }, { x: function () { return -vw() * 1.2; }, duration: 3.2, ease: 'power2.in', immediateRender: false }, 7);
         var dv = (/[?&]van=([0-9.]+)/.exec(dbg) || [])[1];
         if (dv) { var st3 = document.createElement('style'); st3.textContent = 'main>section:not(.van-world),.site-header,.foot{display:none!important}'; document.head.appendChild(st3); tlV.scrollTrigger.kill(true); tlV.progress(parseFloat(dv)); }
