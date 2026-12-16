@@ -241,13 +241,18 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'cerveza-refrescos', family: 'Cervezas y refrescos', color: '#e4eef5', ink: '#7a1d10',
       eyebrow: 'Cerveza y refrescos en lata', title: 'Bien fría, en lata.',
-      note: 'Mahou en lata y en litrona de cristal, y Coca-Cola en lata, en pack de 12.',
+      note: 'Mahou en lata y en litrona de cristal y Coca-Cola en lata, en pack de 12. Fanta, Nestea y Aquarius, en cajas de 24 latas.',
       variants: [
         {name:'Mahou 5 Estrellas · lata, pack de 12', description:'Cerveza Mahou 5 Estrellas en lata de 33 cl, pack de 12.', image:'assets/despensa/mahou-5-estrellas-pack-12-hd.png?v=1', width:760, height:368, alt:'Pack de 12 latas de cerveza Mahou 5 Estrellas con una lata delante'},
         {name:'Mahou Clásica · lata, pack de 12', description:'Cerveza Mahou Clásica en lata de 33 cl, pack de 12.', image:'assets/despensa/mahou-clasica-pack-12.png?v=1', width:760, height:374, alt:'Pack de 12 latas de cerveza Mahou Clásica con una lata delante'},
         {name:'Mahou Clásica · litrona de cristal, 1 L', description:'Cerveza Mahou Clásica en botella de cristal de 1 litro.', image:'assets/despensa/mahou-clasica-litrona-1l.png?v=1', width:205, height:700, alt:'Botella de cristal de 1 litro de cerveza Mahou Clásica'},
         {name:'Coca-Cola Sabor Original · lata, pack de 12', description:'Coca-Cola Sabor Original en lata de 330 ml, pack ahorro de 12.', image:'assets/despensa/coca-cola-original-pack-12.png?v=1', width:760, height:384, alt:'Pack ahorro de 12 latas de Coca-Cola Sabor Original con una lata delante'},
-        {name:'Coca-Cola Zero Azúcar · lata, pack de 12', description:'Coca-Cola Zero Azúcar en lata de 330 ml, pack ahorro de 12.', image:'assets/despensa/coca-cola-zero-azucar-pack-12.png?v=1', width:760, height:384, alt:'Pack ahorro de 12 latas de Coca-Cola Zero Azúcar con una lata delante'}
+        {name:'Coca-Cola Zero Azúcar · lata, pack de 12', description:'Coca-Cola Zero Azúcar en lata de 330 ml, pack ahorro de 12.', image:'assets/despensa/coca-cola-zero-azucar-pack-12.png?v=1', width:760, height:384, alt:'Pack ahorro de 12 latas de Coca-Cola Zero Azúcar con una lata delante'},
+        {name:'Fanta Naranja · lata de 330 ml, caja de 24', description:'Fanta Naranja en lata de 330 ml. Se sirve en cajas de 24 latas.', image:'assets/despensa/fanta-naranja-lata.png?v=1', width:250, height:463, alt:'Lata de Fanta Naranja de 330 ml'},
+        {name:'Fanta Limón · lata de 330 ml, caja de 24', description:'Fanta Limón en lata de 330 ml. Se sirve en cajas de 24 latas.', image:'assets/despensa/fanta-limon-lata.png?v=1', width:250, height:463, alt:'Lata de Fanta Limón de 330 ml'},
+        {name:'Nestea Limón · lata, caja de 24', description:'Nestea Limón en lata. Se sirve en cajas de 24 latas.', image:'assets/despensa/nestea-limon-lata.png?v=1', width:250, height:463, alt:'Lata de Nestea Limón'},
+        {name:'Aquarius Naranja · lata, caja de 24', description:'Aquarius Naranja con sales minerales, en lata. Se sirve en cajas de 24 latas.', image:'assets/despensa/aquarius-naranja-lata.png?v=1', width:250, height:463, alt:'Lata de Aquarius Naranja'},
+        {name:'Aquarius · lata, caja de 24', description:'Aquarius con sales minerales, en lata. Se sirve en cajas de 24 latas.', image:'assets/despensa/aquarius-lata.png?v=1', width:250, height:463, alt:'Lata de Aquarius'}
       ]
     },
     {
