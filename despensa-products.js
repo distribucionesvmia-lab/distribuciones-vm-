@@ -88,8 +88,8 @@ window.ProductWorld.init({
           {name:"Calamares en tinta", detail:"Pack de 3 × 80 g", image:D+"calvo-ali-calamares-tinta-pack.png", width:520, height:218}
         ]},
         {title:"Mejillones", id:"calvo-mejillones-lista", items:[
-          {name:"Mejillones en escabeche 8/12", detail:"Lata de 115 g", image:D+"calvo-ali-mejillones-8-12.png", width:520, height:394},
-          {name:"Mejillones gigantes 6/8", detail:"Lata", image:D+"calvo-ali-mejillones-8-12.png", width:520, height:394},
+          {name:"Mejillones en escabeche 8/12", detail:"Lata de 115 g", image:D+"calvo-ali-mejillones-8-12-hd.png?v=1", width:520, height:394},
+          {name:"Mejillones gigantes 6/8", detail:"Lata", image:D+"calvo-ali-mejillones-6-8.png?v=1", width:520, height:394},
           {name:"Mejillones en escabeche 13/18", detail:"Pack de 2 latas", image:D+"calvo-ali-mejillones-13-18.png", width:520, height:394},
           {name:"Mejillones en escabeche nacionales", detail:"Pack de 3 + 1", image:D+"calvo-ali-mejillones-escabeche-pack.png", width:520, height:223}
         ]},
