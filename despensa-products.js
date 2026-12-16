@@ -252,7 +252,8 @@ window.ProductWorld.init({
         {name:'Fanta Limón · lata de 330 ml, caja de 24', description:'Fanta Limón en lata de 330 ml. Se sirve en cajas de 24 latas.', image:'assets/despensa/fanta-limon-lata.png?v=1', width:250, height:463, alt:'Lata de Fanta Limón de 330 ml'},
         {name:'Nestea Limón · lata, caja de 24', description:'Nestea Limón en lata. Se sirve en cajas de 24 latas.', image:'assets/despensa/nestea-limon-lata.png?v=1', width:250, height:463, alt:'Lata de Nestea Limón'},
         {name:'Aquarius Naranja · lata, caja de 24', description:'Aquarius Naranja con sales minerales, en lata. Se sirve en cajas de 24 latas.', image:'assets/despensa/aquarius-naranja-lata.png?v=1', width:250, height:463, alt:'Lata de Aquarius Naranja'},
-        {name:'Aquarius Limón · lata, caja de 24', description:'Aquarius Limón con sales minerales, en lata. Se sirve en cajas de 24 latas.', image:'assets/despensa/aquarius-lata.png?v=1', width:250, height:463, alt:'Lata de Aquarius Limón'}
+        {name:'Aquarius Limón · lata, caja de 24', description:'Aquarius Limón con sales minerales, en lata. Se sirve en cajas de 24 latas.', image:'assets/despensa/aquarius-lata.png?v=1', width:250, height:463, alt:'Lata de Aquarius Limón'},
+        {name:'Schweppes Tónica Original · lata', description:'Schweppes Tónica Original en lata, baja en calorías.', image:'assets/despensa/schweppes-tonica-lata.png?v=1', width:463, height:463, alt:'Lata de Schweppes Tónica Original'}
       ]
     },
     {
