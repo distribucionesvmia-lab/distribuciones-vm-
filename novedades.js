@@ -46,8 +46,8 @@
     tracks.forEach(function (t) {
       var card = t.firstElementChild, ims = t.querySelectorAll('.nov-im'), dots = t.querySelectorAll('.nov-dots span');
       var r = t.getBoundingClientRect();
-      var total = Math.max(1, (r.height - card.offsetHeight - 16) * 0.55);
-      var p = Math.min(1, Math.max(0, (top + 16 - r.top) / total));
+      var vh = window.innerHeight;
+      var p = Math.min(1, Math.max(0, (vh * 0.8 - r.top) / (vh * 0.45)));
       var pos = p * (ims.length - 1);
       ims.forEach(function (im, i) {
         var fl = Math.floor(pos + 1e-6), fr = pos - fl;

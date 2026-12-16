@@ -57,6 +57,7 @@
 .nov-act{margin:.4rem 0 0;font-size:.85rem;font-style:italic;opacity:.75}
 
 /* Todo el texto de cada novedad tiene que verse: sin barra de desplazamiento interna y sin apilado fijo si la tarjeta es más alta que la pantalla */
+.nov-track{height:auto}
 .nov-track .nov-card{position:relative;top:auto}
 .nov-wide .nov-txt{overflow:visible;max-height:none}
 @media(max-width:760px){.nov-card.nov-wide{max-height:none;grid-template-rows:auto 1fr}.nov-wide .nov-foto{min-height:min(42svh,360px)}}
