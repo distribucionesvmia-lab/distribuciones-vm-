@@ -43,9 +43,9 @@ window.ProductWorld.init({
       eyebrow:'En la mesa', title:'Donde se cuida cada detalle.',
       description:'Los tres formatos de S.Pellegrino, en el servicio de la alta restauración.',
       products:[
-        {name:'25 cl',description:'Formato individual, para la barra y el servicio.',image:'assets/agua/sanpellegrino-mesa-25cl.png',width:400,height:400,cover:true,alt:'Botella S.Pellegrino de 25 cl sobre una barra'},
-        {name:'50 cl',description:'Formato de 50 cl, para la mesa.',image:'assets/agua/sanpellegrino-mesa-50cl.png',width:400,height:400,cover:true,alt:'Botella S.Pellegrino de 50 cl en una mesa servida'},
-        {name:'75 cl',description:'Formato de 75 cl, para compartir.',image:'assets/agua/sanpellegrino-mesa-75cl.png',width:400,height:400,cover:true,alt:'Botella S.Pellegrino de 75 cl en una mesa de restaurante'}
+        {name:'25 cl',description:'Formato individual, para la barra y el servicio.',image:'assets/agua/sanpellegrino-mesa-25cl-hd.jpg?v=2',width:1000,height:1000,cover:true,alt:'Botella S.Pellegrino de 25 cl sobre una barra'},
+        {name:'50 cl',description:'Formato de 50 cl, para la mesa.',image:'assets/agua/sanpellegrino-mesa-50cl-hd.jpg?v=2',width:1000,height:1000,cover:true,alt:'Botella S.Pellegrino de 50 cl en una mesa servida'},
+        {name:'75 cl',description:'Formato de 75 cl, para compartir.',image:'assets/agua/sanpellegrino-mesa-75cl-hd.jpg?v=2',width:1000,height:1000,cover:true,alt:'Botella S.Pellegrino de 75 cl en una mesa de restaurante'}
       ]
     },
     {
