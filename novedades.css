@@ -31,7 +31,7 @@
 
 /* Tarjeta con varias fotos: fija mientras se hace scroll; las fotos pasan de una a otra */
 .nov-grid:has(.nov-track){grid-template-columns:1fr}
-.nov-track{height:calc(100svh + 55svh * (var(--nf,2) - 1))}
+.nov-track{height:calc(min(560px,100svh - var(--sh-h,110px) - 32px) + 16px + 20svh * (var(--nf,2) - 1))}
 .nov-track .nov-card{position:sticky;top:calc(var(--sh-h,110px) + 16px)}
 .nov-card.nov-wide{display:grid;grid-template-columns:1fr 1fr;min-height:min(560px,calc(100svh - var(--sh-h,110px) - 32px))}
 .nov-wide .nov-foto{height:auto;min-height:340px;position:relative;padding:18px 18px 54px}
