@@ -50,7 +50,17 @@
     txt = txt.replace(/<\/div>$/, '<button type="button" class="nov-win-volver">← Volver a donde estaba</button></div>');
     return '<button type="button" class="nov-win-cerrar" aria-label="Cerrar">×</button>' + lados + foto + txt;
   }
-  function pinta() { modal.querySelector('.nov-win').innerHTML = contenido(); var c = modal.querySelector('.nov-win-cerrar'); if (c) c.focus(); }
+  function pinta() {
+    var w = modal.querySelector('.nov-win');
+    /* todas las novedades usan la altura de la más alta, para que la ventana no cambie de tamaño */
+    if (!w.dataset.h || w.dataset.hw !== String(innerWidth + 'x' + innerHeight)) {
+      var k = idx, mx = 0; w.style.minHeight = '';
+      for (var i = 0; i < lista.length; i++) { idx = i; w.innerHTML = contenido(); mx = Math.max(mx, w.offsetHeight); }
+      idx = k; w.dataset.h = mx; w.dataset.hw = innerWidth + 'x' + innerHeight;
+    }
+    w.innerHTML = contenido(); w.style.minHeight = w.dataset.h + 'px';
+    var c = modal.querySelector('.nov-win-cerrar'); if (c) c.focus();
+  }
   function abre(k) {
     if (!modal) {
       modal = document.createElement('div');
@@ -67,8 +77,8 @@
         else if (t.closest('.nov-win-acc a') && enPagina) { cierra(); }
       });
     }
-    previo = document.activeElement; idx = k > 0 && k < lista.length ? k : 0; pinta();
-    modal.classList.add('is-open'); document.documentElement.style.overflow = 'hidden';
+    previo = document.activeElement; idx = k > 0 && k < lista.length ? k : 0;
+    modal.classList.add('is-open'); document.documentElement.style.overflow = 'hidden'; pinta();
   }
   function cierra() { if (!modal) return; modal.classList.remove('is-open'); document.documentElement.style.overflow = ''; if (previo && previo.focus) previo.focus(); }
   bar.addEventListener('click', function (e) { if (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1) return; e.preventDefault(); abre(); });
