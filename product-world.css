@@ -395,7 +395,7 @@
 @media(min-width:1000px){.pw-a.is-wide .pw-a-product{left:auto;right:3%;width:auto;max-width:94%;max-height:min(38vh,330px)}}
 
 /* Movit: el brik cabe dentro del círculo (antes era tan alto como él y sobresalía) y, en móvil, la nota ya no se monta sobre el envase */
-#movit .pw-e-multi{max-height:min(74%,calc(min(40vw,540px) * .8));max-width:min(26vw,360px)}
+#movit .pw-e-multi{max-height:min(86%,calc(min(40vw,540px) * .92));max-width:min(30vw,415px)}
 @media(max-width:760px){
   #movit .pw-e-multi{max-height:calc(min(60vw,260px) * .98);max-width:56%;margin-top:34px}
   .pw-mobile-anim #movit .pw-e-art,.pw-mobile-anim#movit .pw-e-art{padding-bottom:50px}
@@ -844,3 +844,5 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 .pw-g-foot{display:flex;justify-content:center;margin-top:26px}
 .pw-g-close-b{position:static;padding:12px 22px;font-size:.82rem}
 @media(max-width:760px){.pw-g-close{padding:10px 16px}.pw-g-close-b{width:100%}.pw-g-head{padding-top:44px}.pw-g-head .pw-g-close{top:0}}
+
+.bi{background:#f7f3ea;color:#251d1a;padding:80px var(--side)}.bi-in{max-width:1100px;margin:0 auto}.bi h2{font-size:clamp(1.8rem,3.4vw,2.8rem);margin:0 0 .5em}.bi-resp{max-width:70ch;font-size:1.08rem;line-height:1.6}.bi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:32px}.bi-grid article{border-top:2px solid #a30e12;padding-top:12px}.bi-grid h3{font-size:1rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 .4em}.bi-grid p{margin:0;line-height:1.55;font-size:.97rem}.bi a{color:#a30e12}
