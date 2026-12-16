@@ -24,7 +24,6 @@
 */
 window.DVM_NOVEDADES = [
   {
-    fecha: '[CONFIRMAR: mes de llegada]',
     etiqueta: 'Cosecha 2026 · Tapón de rosca', destacado: 'Cosecha nueva · Mismo precio · Tapón de rosca más práctico',
     marca: 'Palacio de Bornos · D.O. Rueda', nombre: 'Palacio de Bornos Verdejo 2026', formato: '75 cl · tapón de rosca · en cajas de 6 botellas',
     texto: 'Cosecha nueva al mismo precio que la anterior, y ahora con tapón de rosca: se abre en un gesto y sin sacacorchos. Más fácil de abrir y más práctico, ideal para la barra: se abren más botellas en menos tiempo y el cliente no precisa de tiempo de espera del descorche. Y facilita el trabajo del personal de barra, sobre todo de las camareras, a las que más les cuesta descorchar: con la rosca se abre sin esfuerzo en pleno servicio. El mismo Verdejo de Rueda, fresco y de aroma cítrico, con todo a favor para ofrecerlo.',
@@ -42,7 +41,6 @@ window.DVM_NOVEDADES = [
     fotos: ['assets/novedades/palacio-de-bornos-verdejo-2026-lupa.png?v=2']
   },
   {
-    fecha: '[CONFIRMAR: mes de llegada]',
     etiqueta: 'Edición limitada', destacado: 'Edición limitada · Campaña de Navidad',
     marca: 'Calvo · Luis Calvo', nombre: 'Lata de colección vintage Luis Calvo', formato: 'Estuche metálico de colección',
     texto: 'El homenaje gourmet a 85 años de historia (desde 1940). Un surtido exclusivo que reúne las 5 recetas tradicionales de la conservera gallega en un estuche metálico de colección.',
@@ -59,7 +57,6 @@ window.DVM_NOVEDADES = [
     fotos: ['assets/novedades/calvo-lata-vintage-banner.png', 'assets/novedades/calvo-lata-vintage-mejillones-sardinillas.png', 'assets/novedades/calvo-lata-vintage-lata-ventresca.png', 'assets/novedades/calvo-lata-vintage-coleccion-mesa.png', 'assets/novedades/calvo-lata-vintage-receta-sardinillas-tomate-seco.png', 'assets/novedades/calvo-lata-vintage-receta-sardinillas-cebolla-pochada.png', 'assets/novedades/calvo-lata-vintage-receta-ventresca-escabechada.png', 'assets/novedades/calvo-lata-vintage-receta-mejillones-salsa-gallega.png', 'assets/novedades/calvo-lata-vintage-receta-mejillones-albarino.png']
   },
   {
-    fecha: '[CONFIRMAR: mes de llegada]',
     etiqueta: 'Novedad', destacado: 'Edición limitada · Ideal para estas Navidades',
     anuncio: 'Novedad: Lleiroso 25 Aniversario, edición limitada para brindar en Navidad',
     marca: 'Lleiroso · D.O. Ribera del Duero', nombre: 'Lleiroso Reserva 25 Aniversario', formato: 'Edición limitada · 75 cl · con estuche',
