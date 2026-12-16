@@ -60,3 +60,7 @@
 .nov-track .nov-card{position:relative;top:auto}
 .nov-wide .nov-txt{overflow:visible;max-height:none}
 @media(max-width:760px){.nov-card.nov-wide{max-height:none;grid-template-rows:auto 1fr}.nov-wide .nov-foto{min-height:min(42svh,360px)}}
+
+.nov-volver{display:inline-block;margin:0 0 14px;padding:8px 16px;border-radius:999px;border:1px solid rgba(50,36,27,.25);background:#fff;color:inherit;font-size:.85rem;font-weight:600;letter-spacing:.04em;text-decoration:none}
+.nov-volver:hover{border-color:currentColor}
+.nov-volver--fin{display:block;width:max-content;margin:28px auto 0}

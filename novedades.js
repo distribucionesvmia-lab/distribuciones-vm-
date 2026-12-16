@@ -1,6 +1,13 @@
 /* Pinta las tarjetas de novedades a partir de novedades-datos.js */
 (function () {
   'use strict';
+  /* «Volver»: regresa a la página y a la sección de donde se venía; si se entró directamente, va al catálogo */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-volver]'), function (a) {
+    a.addEventListener('click', function (e) {
+      var ref = document.referrer || '';
+      if (ref.indexOf(location.origin) === 0 && ref.indexOf('novedades.html') < 0 && history.length > 1) { e.preventDefault(); history.back(); }
+    });
+  });
   var grid = document.getElementById('nov-grid');
   if (!grid) return;
   var lista = (window.DVM_NOVEDADES || []).filter(function (n) { return n && n.nombre; });
