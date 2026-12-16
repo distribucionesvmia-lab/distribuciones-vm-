@@ -42,12 +42,12 @@
         '<h2 id="nov-win-t">' + esc(n.nombre) + '</h2>' + (n.destacado ? '<p class="nov-win-dest">✦ ' + esc(n.destacado) + '</p>' : '') + (n.precio ? '<p class="nov-precio"><b>' + esc(n.precio) + '</b> <span>' + esc(n.precioNota || '') + '</span></p>' : '') + (meta ? '<p class="nov-win-meta">' + meta + '</p>' : '') +
         (n.texto ? '<p>' + esc(n.texto) + '</p>' : '') +
         (n.ficha && n.ficha.length ? '<dl class="nov-ficha">' + n.ficha.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd>'; }).join('') + '</dl>' : '') +
-        '<div class="nov-win-acc">' + (n.enlace ? '<a href="' + esc(n.enlace) + '">Ver en el catálogo</a>' : '<a href="index.html#contacto">Pedir información</a>') +
+        '<div class="nov-win-acc">' + (n.enlace ? '<a href="' + esc(n.enlace) + '">Ir a este producto en el catálogo</a>' : '<a href="index.html#contacto">Pedir información</a>') +
         (enPagina ? '' : '<a class="sec" href="novedades.html">Todas las novedades</a>') + '</div>' +
         (lista.length > 1 ? '<div class="nov-win-nav"><button type="button" data-d="-1" aria-label="Anterior">←</button><span>' + (idx + 1) + ' / ' + lista.length + '</span><button type="button" data-d="1" aria-label="Siguiente">→</button></div>' : '') + '</div>';
     }
     var lados = lista.length > 1 ? '<button type="button" class="nov-lado nov-lado-i" data-d="-1" aria-label="Novedad anterior">‹</button><button type="button" class="nov-lado nov-lado-d" data-d="1" aria-label="Novedad siguiente">›</button>' : '';
-    txt = txt.replace(/<\/div>$/, '<button type="button" class="nov-win-volver">← Volver a la web</button></div>');
+    txt = txt.replace(/<\/div>$/, '<button type="button" class="nov-win-volver">← Volver a donde estaba</button></div>');
     return '<button type="button" class="nov-win-cerrar" aria-label="Cerrar">×</button>' + lados + foto + txt;
   }
   function pinta() { modal.querySelector('.nov-win').innerHTML = contenido(); var c = modal.querySelector('.nov-win-cerrar'); if (c) c.focus(); }
