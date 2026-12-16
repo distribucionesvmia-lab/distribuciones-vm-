@@ -241,12 +241,13 @@ window.ProductWorld.init({
     {
       template: 'lineup', id: 'cerveza-refrescos', family: 'Cervezas y refrescos', color: '#e4eef5', ink: '#7a1d10',
       eyebrow: 'Cerveza y refrescos en lata', title: 'Bien fría, en lata.',
-      note: 'Mahou en lata y en litrona de cristal, y Coca-Cola Zero Zero en pack de 12. Imágenes pendientes de las marcas.',
+      note: 'Mahou en lata y en litrona de cristal, y Coca-Cola en lata, en pack de 12.',
       variants: [
-        {name:'Mahou 5 Estrellas · pack de 12', description:'Cerveza Mahou 5 Estrellas, pack de 12.', image:'assets/despensa/mahou-5-estrellas-pack-12.png', width:700, height:539, alt:'Pack de 12 cervezas Mahou 5 Estrellas con una botella delante'},
-        {name:'Mahou Clásica · lata, pack de 12', description:'Cerveza Mahou Clásica en lata, pack de 12.'},
-        {name:'Mahou · litrona de cristal, 1 L', description:'Cerveza Mahou en botella de cristal de 1 litro.'},
-        {name:'Coca-Cola Zero Zero · lata, pack de 12', description:'Coca-Cola Zero Zero en lata, pack de 12.'}
+        {name:'Mahou 5 Estrellas · lata, pack de 12', description:'Cerveza Mahou 5 Estrellas en lata de 33 cl, pack de 12.', image:'assets/despensa/mahou-5-estrellas-pack-12-hd.png?v=1', width:760, height:368, alt:'Pack de 12 latas de cerveza Mahou 5 Estrellas con una lata delante'},
+        {name:'Mahou Clásica · lata, pack de 12', description:'Cerveza Mahou Clásica en lata de 33 cl, pack de 12.', image:'assets/despensa/mahou-clasica-pack-12.png?v=1', width:760, height:374, alt:'Pack de 12 latas de cerveza Mahou Clásica con una lata delante'},
+        {name:'Mahou Clásica · litrona de cristal, 1 L', description:'Cerveza Mahou Clásica en botella de cristal de 1 litro.', image:'assets/despensa/mahou-clasica-litrona-1l.png?v=1', width:205, height:700, alt:'Botella de cristal de 1 litro de cerveza Mahou Clásica'},
+        {name:'Coca-Cola Sabor Original · lata, pack de 12', description:'Coca-Cola Sabor Original en lata de 330 ml, pack ahorro de 12.', image:'assets/despensa/coca-cola-original-pack-12.png?v=1', width:760, height:384, alt:'Pack ahorro de 12 latas de Coca-Cola Sabor Original con una lata delante'},
+        {name:'Coca-Cola Zero Azúcar · lata, pack de 12', description:'Coca-Cola Zero Azúcar en lata de 330 ml, pack ahorro de 12.', image:'assets/despensa/coca-cola-zero-azucar-pack-12.png?v=1', width:760, height:384, alt:'Pack ahorro de 12 latas de Coca-Cola Zero Azúcar con una lata delante'}
       ]
     },
     {
