@@ -858,3 +858,8 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
   .pw-c.is-3 .pw-c-grid:has(.is-cover) .pw-c-caption h3{font-size:clamp(1.9rem,5vw,2.6rem)}
   .pw-c.is-3 .pw-c-grid:has(.is-cover) .pw-c-caption p{font-size:1.1rem}
 }
+
+/* Vinos (ordenador): las botellas de las secciones con varias referencias se ven más grandes */
+@media(min-width:761px){
+  .wine-world .pw-e-multi{max-height:min(90%,calc(100svh - 66px - var(--nb,0px) - 170px));max-width:min(40vw,560px)}
+}
