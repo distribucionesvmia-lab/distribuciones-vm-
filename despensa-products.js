@@ -282,9 +282,10 @@ window.ProductWorld.init({
       template: 'range', family: 'Carbonell · Koipe', color: '#fff8e6', ink: '#1f6b43',
       logo: {image:'assets/despensa/carbonell-logo.png', width:700, height:375, alt:'Carbonell, desde 1866'},
       eyebrow: 'Aceites', title: 'Carbonell. «Somos lo que cocinamos.»',
-      description: 'Virgen Extra 5 L y gama profesional, en el formato que pide tu negocio. Koipe, al lado, para cuando la cocina pide aceite de semillas (Koipe Profesional y Koipe Sol).',
+      description: 'Virgen Extra 5 L y gama profesional, en el formato que pide tu negocio. Koipe, al lado, para cuando la cocina pide aceite de semillas (Koipe Profesional y Koipe Sol). Y, para el aceite de cada día, Hojiblanca virgen extra en botella de 1 litro.',
       products: [
         {name:'Virgen Extra · 5 L', description:'Carbonell, aceite de oliva virgen extra en formato ahorro.', image:D+'carbonell-virgen-extra-5l.png', width:233, height:613, alt:'Garrafa Carbonell Virgen Extra de 5 litros'},
+        {name:'Hojiblanca Virgen Extra · 1 L', description:'Hojiblanca «Maestros de Hojiblanca», aceite de oliva virgen extra de origen España, en botella de 1 litro de plástico 100 % reciclado. Se sirve en cajas de 10 botellas.', image:D+'hojiblanca-ove-1l.png?v=1', width:173, height:613, alt:'Botella de aceite de oliva virgen extra Maestros de Hojiblanca de 1 litro'},
         {name:'Monodosis · 10 ml', description:'Carbonell, aceite de oliva virgen extra en cápsulas monodosis de 10 ml. Caja de 120 unidades, para desayunos, bufés y catering.', image:D+'carbonell-capsulas-120.png?v=b8f172e1', width:1497, height:1243, alt:'Caja de 120 cápsulas de 10 ml de aceite de oliva virgen extra Carbonell y una cápsula'},
         {name:'Carbonell Profesional', description:'Aceite de la gama profesional Carbonell.', image:D+'carbonell-carbonell-profesional.png', width:110, height:286, alt:'Garrafa Carbonell Profesional'},
         {name:'Koipe Profesional', description:'Aceite alto oleico, especial para freidora.', image:D+'carbonell-koipe-profesional.png', width:103, height:289, alt:'Garrafa Koipe Profesional'},
