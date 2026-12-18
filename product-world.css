@@ -863,3 +863,15 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 @media(min-width:761px){
   .wine-world .pw-e-multi{max-height:min(90%,calc(100svh - 66px - var(--nb,0px) - 170px));max-width:min(40vw,560px)}
 }
+
+/* Caldos Gallina Blanca en móvil: la marmita se ve detrás de los botes, como en ordenador */
+@media(max-width:760px){
+  #gallina-blanca .pw-e-ilus{display:block;width:min(40%,170px);margin:0 3% 3% 0}
+  #gallina-blanca .pw-e-multi{justify-self:start;margin-left:5%;max-width:62%}
+  #gallina-blanca .pw-e-multi[src*="avecrem"]{justify-self:center;margin-left:0;max-width:92%}
+}
+@media(max-width:760px){
+  /* Gallina Blanca: lista en una sola columna, para que al bajar cambie la foto (bolsa con marmita → botes) */
+  #gallina-blanca.pw-e.is-few .pw-e-list{display:block}
+  #gallina-blanca.pw-e.is-few .pw-e-list li{padding:11px 0}
+}
