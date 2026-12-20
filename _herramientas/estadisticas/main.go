@@ -78,7 +78,7 @@ func main() {
 	if err != nil {
 		loc = time.FixedZone("CET", 3600)
 	}
-	_ = os.MkdirAll(filepath.Join(baseDir, "datos"), 0o755)
+	_ = os.MkdirAll(filepath.Join(baseDir, "datos"), 0o700)
 
 	go func() {
 		for range time.Tick(time.Minute) {
@@ -105,8 +105,21 @@ func main() {
 	fmt.Println("  Usuario:", cfg.Usuario, "· la contraseña está en config.json")
 	fmt.Println("No cierres esta ventana: minimízala.")
 
-	go func() { log.Fatal(http.ListenAndServe(cfg.Panel, pan)) }()
-	log.Fatal(http.ListenAndServe(cfg.Contador, pub))
+	go func() { log.Fatal(servidor(cfg.Panel, pan, 60*time.Second).ListenAndServe()) }()
+	log.Fatal(servidor(cfg.Contador, pub, 15*time.Second).ListenAndServe())
+}
+
+// servidor crea un servidor con tiempos límite y cabeceras acotadas, para que una conexión lenta o enorme no lo bloquee.
+func servidor(addr string, h http.Handler, escritura time.Duration) *http.Server {
+	return &http.Server{
+		Addr:              addr,
+		Handler:           h,
+		ReadHeaderTimeout: 10 * time.Second,
+		ReadTimeout:       15 * time.Second,
+		WriteTimeout:      escritura,
+		IdleTimeout:       60 * time.Second,
+		MaxHeaderBytes:    16 << 10,
+	}
 }
 
 func verDireccion(a string) string {
@@ -236,14 +249,14 @@ func origenPermitido(o string) bool {
 
 func manejarHit(w http.ResponseWriter, r *http.Request) {
 	origen := r.Header.Get("Origin")
-	if origen != "" {
-		if !origenPermitido(origen) {
-			http.Error(w, "origen no permitido", http.StatusForbidden)
-			return
-		}
-		w.Header().Set("Access-Control-Allow-Origin", origen)
-		w.Header().Set("Vary", "Origin")
+	// Los navegadores siempre envían Origin al mandar la visita desde la web. Sin él, o desde otra web, se rechaza.
+	if origen == "" || !origenPermitido(origen) {
+		http.Error(w, "origen no permitido", http.StatusForbidden)
+		return
 	}
+	w.Header().Set("Access-Control-Allow-Origin", origen)
+	w.Header().Set("Vary", "Origin")
+	w.Header().Set("X-Content-Type-Options", "nosniff")
 	if r.Method == http.MethodOptions {
 		w.Header().Set("Access-Control-Allow-Methods", "POST, OPTIONS")
 		w.Header().Set("Access-Control-Allow-Headers", "Content-Type")
@@ -315,9 +328,11 @@ func manejarHit(w http.ResponseWriter, r *http.Request) {
 	}
 	if rf := limpio(in.R, 100); rf != "" {
 		if u, err := url.Parse(rf); err == nil && u.Host != "" {
-			rf = strings.TrimPrefix(strings.ToLower(u.Host), "www.")
+			rf = strings.TrimPrefix(strings.ToLower(u.Hostname()), "www.")
+		} else {
+			rf = ""
 		}
-		if !strings.Contains(rf, "distribucionesvm") {
+		if rf != "" && dominioValido(rf) && !strings.Contains(rf, "distribucionesvm") {
 			h.R = rf
 		}
 	}
@@ -325,11 +340,24 @@ func manejarHit(w http.ResponseWriter, r *http.Request) {
 	w.WriteHeader(http.StatusNoContent)
 }
 
+// dominioValido acepta solo letras, números, puntos y guiones (un nombre de dominio), nunca texto libre.
+func dominioValido(s string) bool {
+	if s == "" || len(s) > 100 {
+		return false
+	}
+	for _, c := range s {
+		if !(c >= 'a' && c <= 'z' || c >= '0' && c <= '9' || c == '.' || c == '-') {
+			return false
+		}
+	}
+	return true
+}
+
 func guardar(h Hit, t time.Time) {
 	linea, _ := json.Marshal(h)
 	mu.Lock()
 	defer mu.Unlock()
-	f, err := os.OpenFile(filepath.Join(baseDir, "datos", t.Format("2006-01")+".jsonl"), os.O_APPEND|os.O_CREATE|os.O_WRONLY, 0o644)
+	f, err := os.OpenFile(filepath.Join(baseDir, "datos", t.Format("2006-01")+".jsonl"), os.O_APPEND|os.O_CREATE|os.O_WRONLY, 0o600)
 	if err != nil {
 		log.Println("no puedo guardar:", err)
 		return
@@ -347,6 +375,11 @@ var fallos = struct {
 
 func conClave(sig http.HandlerFunc) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("X-Content-Type-Options", "nosniff")
+		w.Header().Set("X-Frame-Options", "DENY")
+		w.Header().Set("Referrer-Policy", "no-referrer")
+		w.Header().Set("Cache-Control", "no-store")
+		w.Header().Set("Content-Security-Policy", "default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
 		u, p, ok := r.BasicAuth()
 		bien := ok && subtle.ConstantTimeCompare([]byte(u), []byte(cfg.Usuario)) == 1 &&
 			subtle.ConstantTimeCompare([]byte(p), []byte(cfg.Clave)) == 1
@@ -410,7 +443,12 @@ func manejarCSV(w http.ResponseWriter, r *http.Request) {
 	}
 }
 
-func csv(s string) string { return `"` + strings.ReplaceAll(s, `"`, `""`) + `"` }
+func csv(s string) string {
+	if s != "" && strings.ContainsRune("=+-@\t\r", rune(s[0])) {
+		s = "'" + s // evita que Excel lo trate como una fórmula
+	}
+	return `"` + strings.ReplaceAll(s, `"`, `""`) + `"`
+}
 
 type fila struct {
 	Nombre string

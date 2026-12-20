@@ -6,6 +6,7 @@ Se ejecutan desde la raíz del repositorio, con `python3 -I _herramientas/<scrip
 | --- | --- |
 | `cabecera.py` | Regenera la cabecera común y el botón fijo «Llamar» en todas las páginas. |
 | `seo.py` | Regenera canonical, Open Graph, Twitter, datos de empresa local (portada), `sitemap.xml` y `robots.txt`. La dirección pública está en `BASE`. |
+| `seguridad.py` | Pone en cada página la política de seguridad de contenido (CSP) y la política de referer; permite sus scripts propios por hash. |
 | `versionar.py` | Pone en cada CSS/JS un `?v=` calculado a partir del contenido del archivo. |
 | `zip_ionos.py` | Crea `web-ionos.zip` listo para subir por FTP a IONOS. |
 | `precios.py` | Genera `precios.js` a partir del Excel de artículos del ERP: `python3 -I _herramientas/precios.py ARTICULOS.xlsx` (necesita `openpyxl`). Usa `precios-mapa.json` (producto de la web → código de artículo). Avisa de los códigos que ya no están en el Excel. |
@@ -13,7 +14,7 @@ Se ejecutan desde la raíz del repositorio, con `python3 -I _herramientas/<scrip
 | `menaje.py` | Genera `menaje-articulos.js` (listado de Menaje) desde el Excel de artículos del ERP, sin precios: `python3 -I _herramientas/menaje.py ARTICULOS.xlsx` (necesita `openpyxl`). |
 | `congelados/build.py` | Regenera la sección de Congelados desde las fotos del catálogo. |
 
-**Antes de publicar:** `cabecera.py`, `seo.py` y por último `versionar.py`.
+**Antes de publicar:** `cabecera.py`, `seo.py`, `seguridad.py` y por último `versionar.py`.
 **Dominio propio:** la web se publica en GitHub Pages y se sirve en `https://distribucionesvm.es/` (archivo `CNAME`, `BASE` en `seo.py`). El DNS del dominio apunta a GitHub; el correo sigue en IONOS. El ZIP de `zip_ionos.py` solo sirve si algún día se contrata un hosting con FTP.
 
 **Precios:** se muestran donde el producto esté en `precios-mapa.json`. Para actualizar tarifas: nuevo Excel → `precios.py` → `versionar.py`. Para quitar todos los precios: vaciar el mapa (o borrar `precios.js`) y volver a ejecutar `precios.py`.
