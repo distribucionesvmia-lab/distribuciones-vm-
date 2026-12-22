@@ -899,7 +899,12 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 #voll-damm .pw-e-multi{mix-blend-mode:normal;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))}
 /* Voll-Damm: copa y botellín 1/3 en el mismo plano (misma altura y misma base) */
 @media(min-width:761px){
-#voll-damm .pw-e-art{--H:min(430px,calc(100svh - 170px - 235px))}
+#voll-damm .pw-e-art{--H:min(430px,calc(100svh - 170px - 300px))}
 #voll-damm .pw-e-ilus{height:var(--H);width:auto;max-width:none;max-height:none;margin:0 4% 4% 0;align-self:end}
 #voll-damm .pw-e-multi[src*="botellin"]{height:var(--H);width:auto;max-width:none;max-height:none;justify-self:end;align-self:end;margin:0 calc(4% + var(--H) * .49 + 14px) 4% 0}
 }
+/* Voll-Damm: logo arriba y mano con cebada de adorno */
+#voll-damm .pw-e-logo{width:min(250px,56vw);height:auto}
+#voll-damm .pw-sticky::after{content:"";position:absolute;right:-3%;bottom:-8%;width:min(44vw,560px);aspect-ratio:838/900;background:url(assets/despensa/voll-damm-mano-cebada.png?v=1) no-repeat center/contain;opacity:.5;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(to top,transparent 0,#000 30%);mask-image:linear-gradient(to top,transparent 0,#000 30%)}
+#voll-damm .pw-scene-inner{position:relative;z-index:1}
+@media(max-width:760px){#voll-damm .pw-sticky::after{width:70vw;opacity:.35}}
