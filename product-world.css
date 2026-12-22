@@ -875,3 +875,14 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
   #gallina-blanca.pw-e.is-few .pw-e-list{display:block}
   #gallina-blanca.pw-e.is-few .pw-e-list li{padding:11px 0}
 }
+/* Voll-Damm: bodegón de fondo y copa al lado */
+#voll-damm .pw-e-fondo{height:100%;object-fit:cover;object-position:50% 40%;mix-blend-mode:normal;-webkit-mask-image:none;mask-image:none}
+#voll-damm .pw-e-fondo.is-current{opacity:.32}
+#voll-damm .pw-e-ilus{width:min(34%,230px);margin:0 2% 4% 0;opacity:1}
+#voll-damm .pw-e-disc{opacity:.12}
+@media(max-width:760px){#voll-damm .pw-e-ilus{display:block;width:min(34%,130px);margin:0 2% 3% 0}#voll-damm .pw-e-multi{justify-self:start;margin-left:4%;max-width:62%}}
+#voll-damm .pw-e-logo{width:min(300px,60vw);height:auto}
+/* Voll-Damm: rótulo «DOBLE MALTA» enorme en rojo condensado, como en la web de la marca */
+#voll-damm .pw-e-art::before{content:"DOBLE MALTA";position:absolute;left:-2%;top:2%;z-index:-1;font:400 clamp(4.2rem,11vw,10rem)/.82 Impact,"Arial Narrow Bold","Oswald",sans-serif;letter-spacing:.01em;color:#b3282d;opacity:.55;width:5.2ch;white-space:normal;pointer-events:none}
+#voll-damm .pw-e-art{position:relative}
+@media(max-width:760px){#voll-damm .pw-e-art::before{font-size:4.4rem;top:0}}
