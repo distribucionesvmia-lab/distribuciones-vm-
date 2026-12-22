@@ -372,4 +372,3 @@ button,a{-webkit-tap-highlight-color:transparent}
 .m-rtd-scene img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .m-rtd-scene figcaption{margin-top:14px;text-align:center;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#e6cf9a}
 @media(max-width:900px){.m-rtd-card:last-child:nth-child(odd){grid-column:1 / -1}}
-.m-rtd-in{grid-template-columns:minmax(0,1fr)}
