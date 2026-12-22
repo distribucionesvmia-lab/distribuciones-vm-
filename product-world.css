@@ -881,3 +881,14 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 #voll-damm .pw-e-ilus{width:min(34%,230px);margin:0 2% 4% 0;opacity:1}
 #voll-damm .pw-e-disc{opacity:.12}
 @media(max-width:760px){#voll-damm .pw-e-ilus{display:block;width:min(34%,130px);margin:0 2% 3% 0}#voll-damm .pw-e-multi{justify-self:start;margin-left:4%;max-width:62%}}
+/* Voll-Damm: acento ámbar de cerveza sobre el verde botella */
+#voll-damm .pw-overline{color:#e8a93a}
+#voll-damm .pw-e-head h2{text-shadow:0 2px 24px rgba(0,0,0,.45)}
+#voll-damm .pw-e-list li.is-current .pw-e-num{color:#e8a93a}
+#voll-damm .pw-virt{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:0;margin:18px 0 0;padding:14px 0 0;border-top:1px solid rgba(232,169,58,.45);max-width:none}
+#voll-damm .pw-virt li{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:0 18px;border-radius:0;background:none;color:#f4efe2;border-left:1px solid rgba(232,169,58,.4)}
+#voll-damm .pw-virt li:first-child{padding-left:0;border-left:0}
+#voll-damm .pw-virt-s{width:auto;height:auto;border-radius:0;background:none!important;color:#e8a93a;font-family:inherit;font-size:1.9rem;line-height:1;display:block}
+#voll-damm .pw-virt b{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase}
+#voll-damm .pw-virt small{font-size:.7rem;opacity:.8}
+@media(max-width:760px){#voll-damm .pw-virt{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}#voll-damm .pw-virt li:nth-child(odd){padding-left:0;border-left:0}}

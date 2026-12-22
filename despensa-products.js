@@ -359,6 +359,8 @@ window.ProductWorld.init({
       template: 'lineup', id: 'voll-damm', family: 'Voll-Damm', color: '#12332b', ink: '#f4efe2', dark: true,
       fondo: D+'voll-damm-bodegon.jpg?v=1',
       eyebrow: 'Voll-Damm Doble Malta · para la barra', title: 'No todas las cervezas son iguales.',
+      virtudesTitulo: 'Ficha de la cerveza',
+      virtudes: [{sym:'7,2', name:'% vol.', desc:'Contenido alcohólico'},{sym:'34', name:'IBU', desc:'Amargor'},{sym:'18', name:'EBC', desc:'Color'},{sym:'M', name:'Märzenbier', desc:'Tipo de cerveza'}],
       note: 'Voll-Damm Doble Malta, «Das Original Märzenbier»: cerveza extra elaborada con lúpulos amargos Nugget, Magnum y Taurus y lúpulo aromático de Hallertau.',
       ilustracion: {image:D+'voll-damm-copa.png?v=3', width:535, height:870},
       variants: [
