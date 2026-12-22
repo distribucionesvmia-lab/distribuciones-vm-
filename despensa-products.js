@@ -355,14 +355,14 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', id: 'voll-damm', family: 'Voll-Damm', color: '#12332b', ink: '#f4efe2', dark: true,
-      fondo: D+'voll-damm-bodegon.jpg?v=1', logo: {image:D+'voll-damm-logo.png?v=2', width:600, height:180, alt:'Voll-Damm Doble Malta'},
-      eyebrow: 'Voll-Damm Doble Malta · para la barra', title: 'No todas las cervezas son iguales.',
+      logo: {image:D+'voll-damm-logo.png?v=2', width:600, height:180, alt:'Voll-Damm Doble Malta'},
+      eyebrow: 'Doble Malta · para la barra', title: 'No todas las cervezas son iguales.',
       virtudesTitulo: 'Ficha de la cerveza',
       virtudes: [{sym:'7,2', name:'% vol.', desc:'Contenido alcohólico'},{sym:'34', name:'IBU', desc:'Amargor'},{sym:'18', name:'EBC', desc:'Color'},{sym:'M', name:'Märzenbier', desc:'Tipo de cerveza'}],
       note: 'Voll-Damm Doble Malta, «Das Original Märzenbier»: cerveza extra elaborada con lúpulos amargos Nugget, Magnum y Taurus y lúpulo aromático de Hallertau.',
-      ilustracion: {image:D+'voll-damm-copa.png?v=3', width:535, height:870},
+      ilustracion: {image:D+'voll-damm-copa.png?v=6', width:380, height:988},
       variants: [
-        {name:'Voll-Damm Doble Malta · 1/3 (33 cl)', description:'Botellín de 33 cl de Voll-Damm Doble Malta, también en caja de 24, para servir en barra y terraza.', image:D+'voll-damm-botellin-33cl.png?v=1', width:223, height:847, alt:'Botellín de 33 cl de cerveza Voll-Damm Doble Malta', extra:[{image:D+'voll-damm-caja-24-botellas.png?v=1', width:900, height:594, alt:'Caja de 24 botellines de Voll-Damm Doble Malta con un botellín delante'}]}
+        {name:'Voll-Damm Doble Malta · 1/3 (33 cl)', description:'La doble cantidad de malta en la receta hace que sea un producto con mucha fuerza. Con el doble de sabor. El doble de cuerpo. Es algo que se nota en el primer sorbo. Botellín de 33 cl, también en caja de 24.', image:D+'voll-damm-botellin-33cl.png?v=1', width:223, height:847, alt:'Botellín de 33 cl de cerveza Voll-Damm Doble Malta', extra:[{image:D+'voll-damm-caja-24-botellas.png?v=1', width:900, height:594, alt:'Caja de 24 botellines de Voll-Damm Doble Malta con un botellín delante'}]}
       ]
     },
     {
