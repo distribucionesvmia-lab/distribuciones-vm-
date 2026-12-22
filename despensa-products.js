@@ -364,8 +364,7 @@ window.ProductWorld.init({
       note: 'Voll-Damm Doble Malta, «Das Original Märzenbier»: cerveza extra elaborada con lúpulos amargos Nugget, Magnum y Taurus y lúpulo aromático de Hallertau.',
       ilustracion: {image:D+'voll-damm-copa.png?v=3', width:535, height:870},
       variants: [
-        {name:'Voll-Damm Doble Malta · botellín 1/3 (33 cl)', description:'Botella de 33 cl de Voll-Damm Doble Malta, para servir en barra y terraza.', image:D+'voll-damm-botellin-33cl.png?v=1', width:223, height:847, alt:'Botellín de 33 cl de cerveza Voll-Damm Doble Malta'},
-        {name:'Voll-Damm Doble Malta · caja de 24 botellines', description:'Caja de 24 botellines de 33 cl (4 × 6) de Voll-Damm Doble Malta.', image:D+'voll-damm-caja-24-botellas.png?v=1', width:900, height:594, alt:'Caja de 24 botellines de Voll-Damm Doble Malta con un botellín delante'}
+        {name:'Voll-Damm Doble Malta · 1/3 (33 cl)', description:'Botellín de 33 cl de Voll-Damm Doble Malta, también en caja de 24, para servir en barra y terraza.', image:D+'voll-damm-botellin-33cl.png?v=1', width:223, height:847, alt:'Botellín de 33 cl de cerveza Voll-Damm Doble Malta', extra:[{image:D+'voll-damm-caja-24-botellas.png?v=1', width:900, height:594, alt:'Caja de 24 botellines de Voll-Damm Doble Malta con un botellín delante'}]}
       ]
     },
     {

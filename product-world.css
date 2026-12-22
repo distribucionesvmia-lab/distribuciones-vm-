@@ -895,3 +895,5 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 @media(min-width:761px){#voll-damm .pw-e-ilus{width:auto;max-width:34%;max-height:calc(100svh - 170px - 235px);object-fit:contain}
 #voll-damm .pw-e-multi{max-height:calc(100svh - 170px - 235px)}}
 @media(min-width:761px){#voll-damm .pw-e-note{display:none}}
+@media(min-width:761px){#voll-damm .pw-e-multi{justify-self:start;margin-left:3%;max-width:52%}#voll-damm .pw-e-ilus{margin-right:0}}
+#voll-damm .pw-e-multi{mix-blend-mode:normal;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))}
