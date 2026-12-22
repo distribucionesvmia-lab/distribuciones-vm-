@@ -881,31 +881,74 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 #voll-damm .pw-e-ilus{width:min(34%,230px);margin:0 2% 4% 0;opacity:1}
 #voll-damm .pw-e-disc{opacity:.12}
 @media(max-width:760px){#voll-damm .pw-e-ilus{display:block;width:min(34%,130px);margin:0 2% 3% 0}#voll-damm .pw-e-multi{justify-self:start;margin-left:4%;max-width:62%}}
-/* Voll-Damm: acento ámbar de cerveza sobre el verde botella */
-#voll-damm .pw-overline{color:#e8a93a}
-#voll-damm .pw-e-head h2{text-shadow:0 2px 24px rgba(0,0,0,.45)}
-#voll-damm .pw-e-list li.is-current .pw-e-num{color:#e8a93a}
-#voll-damm .pw-virt{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:0;margin:18px 0 0;padding:14px 0 0;border-top:1px solid rgba(232,169,58,.45);max-width:none}
-#voll-damm .pw-virt li{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:0 18px;border-radius:0;background:none;color:#f4efe2;border-left:1px solid rgba(232,169,58,.4)}
-#voll-damm .pw-virt li:first-child{padding-left:0;border-left:0}
-#voll-damm .pw-virt-s{width:auto;height:auto;border-radius:0;background:none!important;color:#e8a93a;font-family:inherit;font-size:1.9rem;line-height:1;display:block}
-#voll-damm .pw-virt b{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase}
-#voll-damm .pw-virt small{font-size:.7rem;opacity:.8}
-@media(max-width:760px){#voll-damm .pw-virt{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}#voll-damm .pw-virt li:nth-child(odd){padding-left:0;border-left:0}}
-@media(min-width:761px){#voll-damm .pw-e-ilus{width:auto;max-width:34%;max-height:calc(100svh - 170px - 235px);object-fit:contain}
-#voll-damm .pw-e-multi{max-height:calc(100svh - 170px - 235px)}}
-@media(min-width:761px){#voll-damm .pw-e-note{display:none}}
-@media(min-width:761px){#voll-damm .pw-e-multi{justify-self:start;margin-left:3%;max-width:52%}#voll-damm .pw-e-ilus{margin-right:0}}
+/* ===== Voll-Damm: cartel (titular a la izquierda; mano, botellín y copa a la derecha) ===== */
+#voll-damm .pw-sticky{background:radial-gradient(ellipse 60% 45% at 72% 82%,rgba(150,100,25,.32),transparent 70%),linear-gradient(180deg,#040a08 0,#0b1a16 70%,#0e1f1a 100%)}
+#voll-damm .pw-scene-inner{position:relative;z-index:1}
+#voll-damm .pw-e-logo{width:min(250px,56vw);height:auto}
+#voll-damm .pw-e-head h2,#voll-damm .pw-overline{font-family:Oswald,"Arial Narrow",Impact,sans-serif;text-transform:uppercase;font-weight:700;letter-spacing:0;line-height:1.02;font-size:clamp(2.2rem,4.1vw,4rem)}
+#voll-damm .pw-e-head h2{margin:0;max-width:11em;color:#f6f0e2}
+#voll-damm .pw-overline{color:#d8262c;margin:0}
+#voll-damm .pw-e-list li{padding:0;border:0}
+#voll-damm .pw-e-list{margin-top:22px;max-width:360px}
+#voll-damm .pw-e-num{display:none}
+#voll-damm .pw-e-list li b{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#e8a93a;margin-bottom:8px}
+#voll-damm .pw-e-list li small{display:block;font-size:.95rem;line-height:1.5;color:#f4efe2;opacity:.92}
+@media(min-width:761px){
+#voll-damm .pw-e-grid{grid-template-columns:.8fr 1.2fr}
+#voll-damm .pw-e-art{grid-column:2;grid-row:1 / 5}
+#voll-damm .pw-e-head{grid-column:1;grid-row:2;align-self:end;display:flex;flex-direction:column}
+#voll-damm .pw-e-head .pw-overline{order:2}
+#voll-damm .pw-e-list{grid-column:1;grid-row:3}
+#voll-damm .pw-sticky::after{right:4%;top:8%;bottom:auto;width:min(34vw,460px);opacity:1;-webkit-mask-image:none;mask-image:none}
+#voll-damm .pw-e-art::before{content:"";position:absolute;left:-2%;right:-6%;bottom:2%;height:15%;border-radius:6px;background:linear-gradient(180deg,#2c302d,#101311);box-shadow:0 -1px 0 rgba(255,255,255,.12),0 18px 30px rgba(0,0,0,.5);z-index:-1;transform:perspective(500px) rotateX(38deg);transform-origin:bottom}
+#voll-damm .pw-e-ilus,#voll-damm .pw-e-multi[src*="botellin"]{margin-bottom:8%}
+}
+@media(max-width:760px){#voll-damm .pw-sticky::after{right:2%;top:10%;bottom:auto;width:46vw;opacity:.85;-webkit-mask-image:none;mask-image:none}}
+/* Voll-Damm: tamaños de copa y botellín (mismo plano), mano y datos base */
 #voll-damm .pw-e-multi{mix-blend-mode:normal;filter:drop-shadow(0 18px 22px rgba(0,0,0,.45))}
-/* Voll-Damm: copa y botellín 1/3 en el mismo plano (misma altura y misma base) */
+#voll-damm .pw-sticky::after{content:"";position:absolute;right:4%;top:8%;width:min(34vw,460px);aspect-ratio:838/900;background:url(assets/despensa/voll-damm-mano-cebada.png?v=1) no-repeat center/contain;z-index:0;pointer-events:none}
 @media(min-width:761px){
 #voll-damm .pw-e-art{--H:min(430px,calc(100svh - 170px - 300px))}
-#voll-damm .pw-e-ilus{height:var(--H);width:auto;max-width:none;max-height:none;margin:0 4% 4% 0;align-self:end}
-#voll-damm .pw-e-multi[src*="botellin"]{height:var(--H);width:auto;max-width:none;max-height:none;justify-self:end;align-self:end;margin:0 calc(4% + var(--H) * .385 + 14px) 4% 0}
+#voll-damm .pw-e-ilus{height:var(--H);width:auto;max-width:none;max-height:none;margin:0 4% 8% 0;align-self:end;opacity:1}
+#voll-damm .pw-e-multi[src*="botellin"]{height:var(--H);width:auto;max-width:none;max-height:none;justify-self:end;align-self:end;margin:0 calc(4% + var(--H) * .385 + 14px) 8% 0}
+#voll-damm .pw-e-multi:not([src*="botellin"]){justify-self:start;margin-left:3%;max-width:52%;max-height:calc(100svh - 170px - 235px)}
+#voll-damm .pw-e-note{display:none}
 }
-/* Voll-Damm: logo arriba y mano con cebada de adorno */
-#voll-damm .pw-e-logo{width:min(250px,56vw);height:auto}
-#voll-damm .pw-sticky::after{content:"";position:absolute;right:-3%;bottom:-8%;width:min(44vw,560px);aspect-ratio:838/900;background:url(assets/despensa/voll-damm-mano-cebada.png?v=1) no-repeat center/contain;opacity:.75;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(to top,transparent 0,#000 30%);mask-image:linear-gradient(to top,transparent 0,#000 30%)}
-#voll-damm .pw-scene-inner{position:relative;z-index:1}
-@media(max-width:760px){#voll-damm .pw-sticky::after{width:70vw;opacity:.35}}
-#voll-damm .pw-overline{color:#d8262c;font-size:1rem;font-weight:800;letter-spacing:.2em;text-shadow:0 0 14px rgba(0,0,0,.5)}
+@media(max-width:760px){#voll-damm .pw-e-ilus{display:block;width:min(34%,130px);margin:0 2% 3% 0;opacity:1}#voll-damm .pw-e-multi{justify-self:start;margin-left:4%;max-width:62%}}
+#voll-damm .pw-e-head h2,#voll-damm .pw-overline{font-size:clamp(1.8rem,3.1vw,3rem)}
+#voll-damm .pw-e-head h2{max-width:13em}
+#voll-damm .pw-e-list{max-width:420px;margin-top:16px}
+#voll-damm .pw-e-list li small{font-size:.9rem;line-height:1.45}
+@media(min-width:761px){
+#voll-damm .pw-e-grid{grid-template-columns:.95fr 1.05fr}
+#voll-damm .pw-sticky::after{right:9%;top:12%;width:min(28vw,380px)}
+#voll-damm .pw-e-art{--H:min(400px,calc(100svh - 170px - 250px))}
+#voll-damm .pw-e-ilus{margin-right:12%}
+#voll-damm .pw-e-multi[src*="botellin"]{margin-right:calc(12% + var(--H) * .385 + 14px)}
+}
+@media(min-width:761px){#voll-damm .pw-sticky::after{right:-3%;top:11%;width:min(33vw,440px)}
+#voll-damm .pw-e-list{max-width:460px}#voll-damm .pw-e-list li b{white-space:normal}}
+#voll-damm .pw-e-multi,#voll-damm .pw-e-multi.is-current{transform:none!important;rotate:none!important}
+@media(min-width:761px){#voll-damm .pw-e-grid{height:calc(100% - 140px)}}
+@media(min-width:761px) and (max-height:760px){#voll-damm .pw-e-logo{width:190px}#voll-damm .pw-e-grid{height:calc(100% - 112px)}}
+@media(min-width:761px){#voll-damm .pw-e-art{--H:min(380px,calc(100svh - 170px - 285px))}
+#voll-damm .pw-e-multi[src*="botellin"]{height:calc(var(--H) * 1.2)}}
+#voll-damm .pw-e-list li{display:block}
+#voll-damm .pw-e-list li b{display:block;margin-bottom:8px}
+@media(max-width:760px){
+#voll-damm .pw-e-grid{display:block}
+#voll-damm .pw-e-head h2,#voll-damm .pw-overline{font-size:clamp(1.9rem,9vw,2.6rem)}
+#voll-damm .pw-e-art{min-height:0;display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:6px;margin-top:22px}
+#voll-damm .pw-e-ilus{grid-area:1/2;justify-self:start;width:auto;height:min(230px,34svh);max-width:100%;margin:0}
+#voll-damm .pw-e-multi,#voll-damm .pw-e-multi.is-current{grid-area:1/1;justify-self:end;height:min(276px,41svh);width:auto;max-width:100%;max-height:none;margin:0 -6px 0 0}
+#voll-damm .pw-e-multi:not([src*="botellin"]){height:auto;width:100%;max-height:none;margin:0}
+#voll-damm .pw-e-note{display:none}
+#voll-damm .pw-e-list{max-width:none;margin-top:18px}
+#voll-damm .pw-sticky::after{right:-6%;top:3%;width:52vw;opacity:.9}
+}
+@media(min-width:761px) and (max-height:700px){
+#voll-damm .pw-e-head h2,#voll-damm .pw-overline{font-size:clamp(1.5rem,2.5vw,2.1rem)}
+#voll-damm .pw-e-list{margin-top:8px}#voll-damm .pw-e-list li small{font-size:.8rem;line-height:1.35}#voll-damm .pw-e-list li b{margin-bottom:4px;font-size:.66rem}
+#voll-damm .pw-e-art{--H:min(300px,calc(100svh - 170px - 250px))}
+#voll-damm .pw-e-grid{height:calc(100% - 100px)}
+}
