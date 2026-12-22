@@ -892,3 +892,6 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 #voll-damm .pw-virt b{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase}
 #voll-damm .pw-virt small{font-size:.7rem;opacity:.8}
 @media(max-width:760px){#voll-damm .pw-virt{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}#voll-damm .pw-virt li:nth-child(odd){padding-left:0;border-left:0}}
+@media(min-width:761px){#voll-damm .pw-e-ilus{width:auto;max-width:34%;max-height:calc(100svh - 170px - 235px);object-fit:contain}
+#voll-damm .pw-e-multi{max-height:calc(100svh - 170px - 235px)}}
+@media(min-width:761px){#voll-damm .pw-e-note{display:none}}
