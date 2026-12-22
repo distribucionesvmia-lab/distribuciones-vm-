@@ -80,3 +80,27 @@ PARA NO CONTARTE A TI MISMO
 ---------------------------
 Abre una vez la web con  ?estadisticas=no  al final (por ejemplo  tuweb.es/?estadisticas=no ) en cada aparato
 tuyo. Para volver a contarte:  ?estadisticas=si
+
+
+ACTUALIZAR EL PROGRAMA (version con seguridad reforzada, diciembre 2026)
+------------------------------------------------------------------------
+Que cambia: el contador solo acepta visitas que vienen de la web (distribucionesvm.es); ya no acepta envios
+sueltos de otros programas. El texto «de donde viene» solo guarda un nombre de dominio. El Excel que se descarga
+no ejecuta formulas. El panel lleva cabeceras de seguridad y los archivos de datos solo los lee tu usuario de Windows.
+Tus datos y tu contrasena NO se tocan (carpeta  datos  y  config.json  se quedan igual).
+
+Como se instala (5 minutos):
+1. Si lo tienes como tarea automatica: abre PowerShell como administrador y escribe
+       schtasks /End /TN "Estadisticas DVM"
+       taskkill /IM estadisticas-dvm.exe /F
+   Si lo tienes en la ventana negra: cierrala.
+2. Copia el nuevo  estadisticas-dvm.exe  encima del antiguo en tu carpeta (confirma «Reemplazar»).
+   (Guarda antes una copia del antiguo por si acaso.)
+3. Arrancalo otra vez:  schtasks /Run /TN "Estadisticas DVM"   (o doble clic en iniciar.bat)
+4. Comprueba:  abrir-panel.bat  y  https://distribucionesvm-pedidos.tailc4a490.ts.net:8443/salud  (debe poner ok).
+
+Consejos de seguridad para el ordenador del contador:
+- Mantén Windows y Tailscale actualizados.
+- No compartas la contrasena del panel; si la compartiste, cambiala en config.json y reinicia el programa.
+- Haz copia de la carpeta  datos  de vez en cuando.
+
