@@ -357,7 +357,7 @@ window.ProductWorld.init({
     },
     {
       template: 'lineup', id: 'voll-damm', family: 'Voll-Damm', color: '#12332b', ink: '#f4efe2', dark: true,
-      fondo: D+'voll-damm-bodegon.jpg?v=1', logo: {image:D+'voll-damm-logo.png?v=1', width:500, height:151, alt:'Voll-Damm Doble Malta'},
+      fondo: D+'voll-damm-bodegon.jpg?v=1',
       eyebrow: 'Voll-Damm Doble Malta · para la barra', title: 'No todas las cervezas son iguales.',
       note: 'Voll-Damm Doble Malta, «Das Original Märzenbier»: cerveza extra elaborada con lúpulos amargos Nugget, Magnum y Taurus y lúpulo aromático de Hallertau.',
       ilustracion: {image:D+'voll-damm-copa.png?v=3', width:535, height:870},
