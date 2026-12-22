@@ -76,6 +76,7 @@ window.ProductWorld.init({
           {name:"Atún claro en girasol", detail:"Lata de 160 g", image:D+"calvo-ali-atun-girasol-160.png", width:400, height:440},
           {name:"Atún claro en girasol", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211},
           {name:"Atún claro en girasol · oferta", detail:"Pack de 4 × 80 g", image:D+"calvo-ali-atun-girasol-oferta-4x80.png?v=1", width:520, height:172},
+          {name:"Atún en girasol · oferta · envase blanco", detail:"Pack de 4 latas", image:D+"calvo-ali-atun-girasol-oferta-blanco.png?v=1", width:520, height:171},
           {name:"Atún claro en girasol · expositor", detail:"Pack de 4 × 65 g", image:D+"calvo-ali-atun-girasol-3x.png", width:520, height:211}
         ]},
         {title:"Atún en escabeche y al natural", items:[
