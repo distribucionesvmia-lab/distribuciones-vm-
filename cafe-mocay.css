@@ -372,3 +372,11 @@ button,a{-webkit-tap-highlight-color:transparent}
 .m-rtd-scene img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .m-rtd-scene figcaption{margin-top:14px;text-align:center;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#e6cf9a}
 @media(max-width:900px){.m-rtd-card:last-child:nth-child(odd){grid-column:1 / -1}}
+
+/* Foto del Descafeinado Profesional: entera, sin recortar */
+.m-decaf-foto{width:min(46%,calc((100svh - 230px) * .75));left:26%;top:50%;translate:0 -50%;z-index:1;filter:none}
+.m-decaf-foto>img{border-radius:14px;box-shadow:0 18px 40px rgba(20,16,13,.25)}
+/* la bolsa Barista y las cápsulas quedan a los lados, sin tapar la foto */
+.m-decaf-barista{left:4%;width:min(18%,135px)}
+.m-capsulas{left:74%;width:min(23%,175px)}
+@media(max-width:900px){.m-decaf-foto{width:min(48%,200px);left:26%}.m-decaf-barista{left:3%}.m-capsulas{left:76%;width:22%}}

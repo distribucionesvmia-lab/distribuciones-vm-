@@ -47,7 +47,7 @@ window.ProductWorld.init({
       eyebrow: 'Pascual Profesional · Botella de 1,5 litros', title: 'Leche Extra Creme Hostelería',
       description: 'La mejor Leche para el mejor café. Una leche única que le aporta al café con leche un especial aspecto, textura y sabor gracias a su extra de proteína. Fácil y rápida emulsión para una mayor cremosidad.',
       backword: 'EXTRA', bottom: 'Leche Extra Crème · 1,5 L · más proteína láctea · especial hostelería',
-      product: {name:'Leche Pascual Extra Crème · 1,5 L, con jarra de leche', image:'assets/pascual/extra-creme-botella-jarra-v3.png', width:766, height:1000, alt:'Botella de Leche Pascual Profesional Extra Crème de 1,5 litros y, a su lado, una jarra negra de espumar con el logo Leche Pascual uperisada Extra Creme Selección'}
+      product: {name:'Leche Pascual Extra Crème · 1,5 L, con jarra de leche', foto:true, image:'assets/pascual/extra-creme-foto.jpg?v=1', width:1225, height:1600, alt:'Botella de Leche Pascual Profesional Extra Crème de 1,5 litros y, a su lado, una jarra negra de espumar con el logo Leche Pascual uperisada Extra Creme Selección, en la barra de una cafetería'}
     },
     {
       template: 'lineup', id: 'leche-hogar', family: 'Leche Alimentación', color: '#e4ecf6', ink: '#12305a',
@@ -98,7 +98,7 @@ window.ProductWorld.init({
       eyebrow: 'Batidos para hostelería · vidrio', title: 'Batidos Pascual, un formato único para el canal Horeca.',
       variants: [
         {name:'Batido de vainilla · vidrio de 200 ml', description:'Batido Pascual Intense de vainilla en botella de vidrio, para hostelería.', image:'assets/pascual/batido-vidrio-vainilla.png', width:211, height:729, alt:'Botella de vidrio de batido Pascual Intense de vainilla'},
-        {name:'Batido de chocolate · vidrio de 200 ml', description:'Batido Pascual Intense de chocolate en botella de vidrio. Con la fórmula mejorada, elaborado con leche semidesnatada: textura más cremosa y sabor más intenso.', image:'assets/pascual/batido-vidrio-chocolate.png', width:211, height:729, alt:'Botella de vidrio de batido Pascual Intense de chocolate'},
+        {name:'Batido de chocolate · vidrio de 200 ml', description:'Batido Pascual Intense de chocolate en botella de vidrio. Con la fórmula mejorada, elaborado con leche semidesnatada: textura más cremosa y sabor más intenso.', foto:true, image:'assets/pascual/batido-intense-chocolate-foto.jpg?v=1', width:1200, height:1600, alt:'Batido Pascual Intense de chocolate entre salpicaduras y onzas de chocolate', extra:[{image:'assets/pascual/batido-vidrio-chocolate.png', width:211, height:729, alt:'Botella de vidrio de batido Pascual Intense de chocolate'}]},
         {name:'Batido de fresa · vidrio de 200 ml', description:'Batido Pascual Intense de fresa en botella de vidrio, para hostelería.', image:'assets/pascual/batido-vidrio-fresa.png', width:212, height:730, alt:'Botella de vidrio de batido Pascual Intense de fresa'},
         {name:'ColaCao · vidrio de 195 cc', description:'Batido ColaCao en botella de vidrio, para hostelería. «Eso tan tuyo».', image:'assets/pascual/batido-vidrio-colacao.png', width:221, height:730, alt:'Botella de vidrio de batido ColaCao'}
       ]
@@ -204,8 +204,8 @@ window.ProductWorld.init({
     },
     {
       template: 'ambiente', id: 'zumos-gama', family: 'Bebidas Pascual', label: 'Zumos Essential', color: '#ffcf7a', ink: '#512f1c',
-      image: 'assets/pascual/zumos-essential-gama.png', width: 1226, height: 473,
-      alt: 'La gama de zumos Pascual Essential en botella de vidrio'
+      image: 'assets/pascual/zumos-essential-gama-foto.jpg?v=1', width: 1600, height: 1200,
+      alt: 'La gama de zumos Pascual Essential en botella de vidrio, con fruta, sobre una mesa de madera'
     },
     {
       template: 'lineup', id: 'zumos', family: 'Bebidas Pascual', label: 'Zumos Essential', sinRotulo: true, color: '#ffcf7a', ink: '#512f1c',

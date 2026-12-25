@@ -25,7 +25,7 @@
 
   const templates = {
     hero(item, index) {
-      return `<section${sid(item)} class="pw-scene pw-a${item.orbit?' has-orbit':''}${item.product.wide?' is-wide':''}${item.mirror?' is-mirror':''}${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
+      return `<section${sid(item)} class="pw-scene pw-a${item.orbit?' has-orbit':''}${item.product.wide?' is-wide':''}${item.mirror?' is-mirror':''}${item.product.foto?' is-foto':''}${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}">
         <div class="pw-sticky"><div class="pw-scene-inner">${label(item,index)}
           <div class="pw-a-copy"><p class="pw-overline">${esc(item.eyebrow)}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2><p class="pw-description">${rich(item.description)}</p>${item.faq?`<details class="pw-more-text pw-faq-d"><summary>${esc(item.faq.q)}</summary><p>${rich(item.faq.a)}</p></details>`:''}${price(item.family,item.product)}${button(item)}</div>
           <div class="pw-a-art">${item.logo?`<img class="pw-a-logo" src="${esc(item.logo.image)}" alt="${esc(item.logo.alt)}" width="${Number(item.logo.width)}" height="${Number(item.logo.height)}">`:''}<span class="pw-a-ring" aria-hidden="true"></span><span class="pw-a-backword" aria-hidden="true">${esc(item.backword || item.family)}</span>${img(item.product,'pw-a-product')}${item.orbit?`<ul class="pw-a-orbit" style="--n:${item.orbit.length}" aria-label="${esc(item.orbitLabel||'Formatos')}">${item.orbit.map((o,k)=>`<li style="--i:${k}"><img src="${esc(o.image)}" alt="${esc(o.alt||o.name)}" title="${esc(o.name||o.alt)}" width="${Number(o.width)||420}" height="${Number(o.height)||420}" loading="lazy" decoding="async"></li>`).join('')}</ul>`:''}${item.bottom?'':`<p class="pw-product-note">${esc(item.product.name)}</p>`}</div>
@@ -103,7 +103,7 @@
         <div class="pw-sticky">${item.fondos?item.fondos.map((f,i)=>`<img class="pw-e-fondo${i===0?' is-current':''}" src="${esc(f)}" alt="" aria-hidden="true" loading="lazy" decoding="async">`).join(''):(item.fondo?`<img class="pw-e-fondo is-current is-fijo" src="${esc(item.fondo)}" alt="" aria-hidden="true" loading="lazy" decoding="async">`:'')}<div class="pw-scene-inner">${item.logo?`<div class="pw-e-toplogo"><img class="pw-e-logo" src="${esc(item.logo.image)}" alt="${esc(item.logo.alt)}" width="${Number(item.logo.width)||300}" height="${Number(item.logo.height)||80}" decoding="async"></div>`:''}${item.sinRotulo?'':label(item,index)}
           <div class="pw-e-grid">
             <div class="pw-e-head"><p class="pw-overline">${esc(item.eyebrow)}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2>${item.virtudes ? `<ul class="pw-virt" aria-label="${esc(item.virtudesTitulo||'Virtudes')}">${item.virtudes.map(v=>`<li><span class="pw-virt-s" aria-hidden="true">${esc(v.sym)}</span><span><b>${esc(v.name)}</b><small>${esc(v.desc)}</small></span></li>`).join('')}</ul>` : ''}${item.sugerencia?`<${item.sugerencia.href?'a href="'+esc(item.sugerencia.href)+'"':'aside'} class="pw-e-sug${item.sugerencia.clase?' '+esc(item.sugerencia.clase):''}">${item.sugerencia.image?`<img src="${esc(item.sugerencia.image)}" alt="${esc(item.sugerencia.alt)}" width="${Number(item.sugerencia.width)||300}" height="${Number(item.sugerencia.height)||300}" loading="lazy" decoding="async">`:''}<p><b>${esc(item.sugerencia.title)}</b>${esc(item.sugerencia.text)}</p></${item.sugerencia.href?'a':'aside'}>`:''}</div>
-            <div class="pw-e-art"><span class="pw-e-disc" aria-hidden="true"></span>${item.ilustracion?(item.ilustracion.pie?`<figure class="pw-e-ilus pw-e-ilus-f" aria-hidden="true"><img src="${esc(item.ilustracion.image)}" alt="" width="${Number(item.ilustracion.width)||400}" height="${Number(item.ilustracion.height)||400}" loading="lazy" decoding="async"><figcaption>${esc(item.ilustracion.pie)}</figcaption></figure>`:`<img class="pw-e-ilus" src="${esc(item.ilustracion.image)}" alt="" aria-hidden="true" width="${Number(item.ilustracion.width)||400}" height="${Number(item.ilustracion.height)||400}" loading="lazy" decoding="async">`):''}${item.cartel?`<div class="pw-e-cartel" role="img" aria-label="${esc(item.cartel)}"><i class="pw-cuerda" aria-hidden="true"></i><i class="pw-cuerda" aria-hidden="true"></i><span aria-hidden="true">${esc(item.cartel)}</span></div>`:''}${multi ? slots.map((sl,k) => sl.o ? img(sl.o,`pw-e-image pw-e-multi${k===0?' is-current':''}`,k<2).replace('<img ',`<img data-v="${sl.v}" data-s="${sl.s}" `) : `<span data-v="${sl.v}" data-s="0" class="pw-e-image pw-e-multi pw-e-pending${k===0?' is-current':''}" role="img" aria-label="Imagen pendiente">Imagen pendiente</span>`).join('') : item.product ? img(item.product,'pw-e-image',!item.product.lazy) : '<span class="pw-e-image pw-e-pending is-current" role="img" aria-label="Imagen pendiente">Imagen pendiente</span>'}<p class="pw-e-note">${esc(item.note || '')}</p></div>
+            <div class="pw-e-art"><span class="pw-e-disc" aria-hidden="true"></span>${item.ilustracion?(item.ilustracion.pie?`<figure class="pw-e-ilus pw-e-ilus-f" aria-hidden="true"><img src="${esc(item.ilustracion.image)}" alt="" width="${Number(item.ilustracion.width)||400}" height="${Number(item.ilustracion.height)||400}" loading="lazy" decoding="async"><figcaption>${esc(item.ilustracion.pie)}</figcaption></figure>`:`<img class="pw-e-ilus" src="${esc(item.ilustracion.image)}" alt="" aria-hidden="true" width="${Number(item.ilustracion.width)||400}" height="${Number(item.ilustracion.height)||400}" loading="lazy" decoding="async">`):''}${item.cartel?`<div class="pw-e-cartel" role="img" aria-label="${esc(item.cartel)}"><i class="pw-cuerda" aria-hidden="true"></i><i class="pw-cuerda" aria-hidden="true"></i><span aria-hidden="true">${esc(item.cartel)}</span></div>`:''}${multi ? slots.map((sl,k) => sl.o ? img(sl.o,`pw-e-image pw-e-multi${sl.o.foto?' is-foto':''}${k===0?' is-current':''}`,k<2).replace('<img ',`<img data-v="${sl.v}" data-s="${sl.s}" `) : `<span data-v="${sl.v}" data-s="0" class="pw-e-image pw-e-multi pw-e-pending${k===0?' is-current':''}" role="img" aria-label="Imagen pendiente">Imagen pendiente</span>`).join('') : item.product ? img(item.product,'pw-e-image',!item.product.lazy) : '<span class="pw-e-image pw-e-pending is-current" role="img" aria-label="Imagen pendiente">Imagen pendiente</span>'}<p class="pw-e-note">${esc(item.note || '')}</p></div>
               <ol class="pw-e-list">${item.variants.map((v,i) => `<li${i===0?' class="is-current"':''}><span class="pw-e-num">${number(i)}</span><b>${esc(v.name)}</b><small>${esc(v.description)}${price(item.family,v)}</small>${multi && v.image ? `<img class="pw-e-thumb" src="${esc(v.image)}" alt="${esc(v.alt || v.name)}" width="${Number(v.width) || 300}" height="${Number(v.height) || 300}" loading="lazy" decoding="async">` : ''}</li>`).join('')}</ol>${item.cta ? `<div class="pw-e-cta">${button(item)}</div>` : ''}
           </div>
         </div></div></section>`;
@@ -143,7 +143,7 @@
     story(item, index) {
       return `<section${sid(item)} class="pw-scene pw-d${dark(item)}" style="--scene:${esc(item.color)};--ink:${esc(item.ink)}" aria-labelledby="pw-scene-${index}"><div class="pw-sticky"><div class="pw-scene-inner">${label(item,index)}
         <div class="pw-d-head"><p class="pw-overline">${esc(item.eyebrow)}</p><h2 id="pw-scene-${index}">${esc(item.title)}</h2>${item.note?`<p class="pw-d-note">${esc(item.note)}</p>`:''}</div>
-        <div class="pw-d-scenes">${item.frames.map((f,i)=>`<article class="pw-d-frame${i===0?' is-current':''}" data-frame="${i}" style="--frame-color:${esc(f.color || item.color)}"><div class="pw-d-image${f.fondo?' has-fondo':''}${f.solo?' is-solo':''}${f.contain?' is-contain':''}">${f.fondo?`<img class="pw-d-fondo" src="${esc(f.fondo)}" alt="" width="1080" height="1350" loading="lazy" decoding="async">`:''}${img(f)}</div><div class="pw-d-copy"><span>${number(i)} / ${String(item.frames.length).padStart(2,'0')}</span><h3>${esc(f.name)}</h3><p>${esc(f.description)}</p>${price(item.family,f)}</div></article>`).join('')}</div>
+        <div class="pw-d-scenes">${item.frames.map((f,i)=>`<article class="pw-d-frame${f.foto?' is-foto':''}${i===0?' is-current':''}" data-frame="${i}" style="--frame-color:${esc(f.color || item.color)}"><div class="pw-d-image${f.fondo?' has-fondo':''}${f.solo?' is-solo':''}${f.contain?' is-contain':''}">${f.fondo?`<img class="pw-d-fondo" src="${esc(f.fondo)}" alt="" width="1080" height="1350" loading="lazy" decoding="async">`:''}${img(f)}</div><div class="pw-d-copy"><span>${number(i)} / ${String(item.frames.length).padStart(2,'0')}</span><h3>${esc(f.name)}</h3><p>${esc(f.description)}</p>${price(item.family,f)}</div></article>`).join('')}</div>
         <div class="pw-d-rail" aria-hidden="true">${item.frames.map((_,i)=>`<i${i===0?' class="is-current"':''}></i>`).join('')}</div>
       </div></div></section>`;
     }
@@ -260,6 +260,8 @@
         rows: [...scene.querySelectorAll('.pw-e-list li')],
         multi: [...scene.querySelectorAll('.pw-e-multi')]
       }));
+      const filaDe = (L, a) => { const t = L.rows[a].offsetTop; return L.rows.map((_, i) => i).filter(i => Math.abs(L.rows[i].offsetTop - t) < 2); };
+      const marca = L => { L.rows.forEach((li, i) => li.classList.toggle('is-current', i === L.cur)); L.scene.querySelectorAll('.pw-e-fondo:not(.is-fijo)').forEach((f, i) => f.classList.toggle('is-current', i === L.cur)); showSub(L); };
       const heroes = [...mount.querySelectorAll('.pw-a')];
       const header = document.querySelector('.site-header');
       let ticking = false;
@@ -278,17 +280,24 @@
           const focus = L.art.getBoundingClientRect().bottom + 72;
           let a = 0;
           L.rows.forEach((li, i) => { if (li.getBoundingClientRect().top <= focus) a = i; });
+          /* rejilla de dos columnas: las referencias de una misma fila se turnan (antes la primera no llegaba a verse) */
+          const fila = filaDe(L, a);
+          a = fila.includes(L.cur) ? L.cur : fila[0];
           if (a !== L.cur) {
             L.cur = a; L.sub = 0;
-            L.rows.forEach((li, i) => li.classList.toggle('is-current', i === a)); L.scene.querySelectorAll('.pw-e-fondo:not(.is-fijo)').forEach((f, i) => f.classList.toggle('is-current', i === a));
-            showSub(L);
+            marca(L);
           }
         });
       };
       const on = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
       const cycle = setInterval(() => lineups.forEach(L => {
-        const k = L.multi.filter(m => Number(m.dataset.v) === L.cur).length;
-        if (k > 1) { L.sub = (L.sub + 1) % k; showSub(L); }
+        if (!L.multi.length || !L.rows.length) return;
+        const fila = filaDe(L, L.cur);
+        const fotos = L.multi.filter(m => fila.includes(Number(m.dataset.v)));
+        if (fotos.length < 2) return;
+        const n = fotos[(fotos.findIndex(m => Number(m.dataset.v) === L.cur && Number(m.dataset.s) === L.sub) + 1) % fotos.length];
+        L.cur = Number(n.dataset.v); L.sub = Number(n.dataset.s);
+        marca(L);
       }), 2300);
       window.addEventListener('scroll', on, { passive: true });
       window.addEventListener('resize', on);

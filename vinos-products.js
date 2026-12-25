@@ -27,7 +27,7 @@ window.ProductWorld.init({
       eyebrow:'Palacio de Bornos · Frizzantes', title:'Frizzante, fresco y ligero.',
       note:'Bornos Frizzante Verdejo y Rosado (5,5º) y Laué, el frizzante de Palacio de Bornos en lata. Laué: «una actitud: fresca, vibrante y auténtica»',
       variants:[
-        {name:'Bornos Frizzante Verdejo · 5,5 º', description:'Frizzante Verdejo de Palacio de Bornos.', image:B+'bornos-frizzante-cutout.png', width:430, height:1070, alt:'Botella Palacio de Bornos Frizzante Verdejo'},
+        {name:'Bornos Frizzante Verdejo · 5,5 º', description:'Frizzante Verdejo de Palacio de Bornos.', foto:true, image:B+'bornos-frizzante-foto.jpg?v=1', width:1200, height:1600, alt:'Bornos Frizzante Verdejo con dos copas servidas sobre una mesa negra', extra:[{image:B+'bornos-frizzante-cutout.png', width:430, height:1070, alt:'Botella Palacio de Bornos Frizzante Verdejo'}]},
         {name:'Bornos Rosado Frizzante · 5,5 º', description:'Frizzante rosado de Palacio de Bornos.', image:B+'bornos-rosado-frizzante.png', width:206, height:746, alt:'Botella Bornos Frizzante Rosado 5,5 grados'},
         {name:'Laué Frizzante Verdejo · lata de 250 ml', description:'Laué, frizzante Verdejo de Palacio de Bornos en lata. «Una actitud: fresca, vibrante y auténtica».', image:B+'laue-lata.png', width:251, height:714, alt:'Lata Laué Frizzante Verdejo'},
         {name:'Laué Frizzante Verdejo · pack de 4 latas de 250 ml', description:'Pack de cuatro latas de Laué Frizzante Verdejo.', image:B+'laue-pack-4.png', width:529, height:711, alt:'Pack de 4 latas Laué Frizzante Verdejo'}
