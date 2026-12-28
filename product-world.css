@@ -1010,3 +1010,6 @@ body.pw-static .pw-e-thumb{width:120px;height:120px}
 #vivesoy .pw-b-image img{object-position:center}
 #vivesoy .pw-panel-number{left:auto;right:25px}
 @media(min-width:761px){#vivesoy .pw-b-copy h3{max-width:9ch}}
+/* Pedras: la botella cabe entera también en portátiles (antes se cortaba el pie) */
+@media(min-width:761px){#pedras .pw-d-image:not(.is-solo)>img:not(.pw-d-fondo){max-height:calc(100svh - 66px - var(--nb,0px) - var(--sh-h,66px) - 190px - 7vh)}}
+@media(min-width:761px){#pedras .pw-sticky{min-height:0}}
