@@ -20,6 +20,7 @@
       tit: 'La despensa<br><em>de tu tienda.</em>',
       txt: 'Marcas de siempre para tu tienda: conservas, mermeladas, tomate, legumbres, caldos y zumos.' } },
     pascual: { a: { src: 'assets/pascual/portada-pascual-alimentacion.jpg?v=7', w: 2400, h: 1066, alt: 'Leche entera Pascual en botella y en brik de 1 litro sobre la mesa del desayuno familiar',
+      kick: 'Distribuciones Valentín / Pascual',
       txt: 'Leche en brik, Movit, batidos, yogures, flanes y natillas de Grupo Pascual.' } }
   };
   var DEFECTO = { despensa: 'ha', pascual: 'h' };
@@ -35,13 +36,14 @@
     for (var i = 0; i < AUD.length; i++) if (id.indexOf(AUD[i][0]) === 0) return AUD[i][1];
     return DEFECTO[PAGINA];
   }
-  var op = document.querySelector('.pw-opening'), opImg = op && op.querySelector('.pw-opening-bg'), opTit = op && op.querySelector('h1'), opTxt = op && op.querySelector('.pw-opening-copy > p:not(.pw-kicker)'), opMore = op && op.querySelector('.pw-more-text');
-  var ORIG = opImg ? { src: opImg.getAttribute('src'), w: opImg.getAttribute('width'), h: opImg.getAttribute('height'), alt: opImg.getAttribute('alt'), tit: opTit ? opTit.innerHTML : '', txt: opTxt ? opTxt.textContent : '' } : null;
+  var op = document.querySelector('.pw-opening'), opImg = op && op.querySelector('.pw-opening-bg'), opTit = op && op.querySelector('h1'), opKick = op && op.querySelector('.pw-kicker'), opTxt = op && op.querySelector('.pw-opening-copy > p:not(.pw-kicker)'), opMore = op && op.querySelector('.pw-more-text');
+  var ORIG = opImg ? { src: opImg.getAttribute('src'), w: opImg.getAttribute('width'), h: opImg.getAttribute('height'), alt: opImg.getAttribute('alt'), tit: opTit ? opTit.innerHTML : '', kick: opKick ? opKick.textContent : '', txt: opTxt ? opTxt.textContent : '' } : null;
   function portada(mode) {
     if (!opImg) return;
     var c = (PORTADA[PAGINA] || {})[mode] || ORIG;
     op.classList.toggle('is-copy-right', mode === 'a');
     if (opImg.getAttribute('src') !== c.src) { opImg.setAttribute('src', c.src); opImg.setAttribute('width', c.w); opImg.setAttribute('height', c.h); opImg.setAttribute('alt', c.alt); }
+    if (opKick) opKick.textContent = c.kick || ORIG.kick;
     if (opTit) opTit.innerHTML = c.tit || ORIG.tit; /* en Alimentación el titular habla de la tienda, no de la cocina */
     if (opTxt) opTxt.textContent = c.txt;
     if (opMore) opMore.hidden = mode !== 'h';
