@@ -380,5 +380,17 @@ button,a{-webkit-tap-highlight-color:transparent}
 .m-decaf-barista{left:4%;width:min(18%,135px)}
 .m-capsulas{left:74%;width:min(23%,175px)}
 @media(max-width:900px){.m-decaf-foto{width:min(48%,200px);left:26%}.m-decaf-barista{left:3%}.m-capsulas{left:76%;width:22%}}
-/* Botes de infusiones pirámide: los 18 recortados y al mismo tamaño */
-.m-inf-card img[src*="/bote-"]{width:auto;max-width:100%;height:clamp(170px,17vw,235px);object-fit:contain;mix-blend-mode:normal;filter:drop-shadow(6px 9px 7px rgba(20,16,13,.2))}
+/* Botes de infusiones pirámide: lata sola y, al pasar el ratón, servida en la barra */
+.m-inf-foto{position:relative;display:block;width:100%;aspect-ratio:4/3;margin:0;padding:0;border:0;background:none;border-radius:14px;overflow:hidden;cursor:zoom-in;color:inherit;-webkit-tap-highlight-color:transparent}
+.m-inf-foto img[src*="/bote-"]{display:block;width:auto;max-width:100%;height:100%;padding:4px 0 10px;box-sizing:border-box;margin:0 auto;object-fit:contain;mix-blend-mode:normal;filter:drop-shadow(5px 6px 5px rgba(20,16,13,.2));transition:opacity .35s}
+.m-inf-foto .m-inf-barra{position:absolute;inset:0;width:100%;max-width:none;height:100%;object-fit:cover;mix-blend-mode:normal;opacity:0;transform:scale(1.05);transition:opacity .35s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.m-inf-foto:focus-visible{outline:3px solid #A30E12;outline-offset:3px}
+.m-inf-foto:focus-visible .m-inf-barra{opacity:1;transform:none}
+@media(hover:hover){.m-inf-card:hover .m-inf-barra{opacity:1;transform:none}.m-inf-card:hover .m-inf-foto img[src*="/bote-"]{opacity:0}}
+@media(max-width:700px){.m-inf-foto{aspect-ratio:1/1.06}}
+.m-inf-visor{width:min(94vw,900px,116vh);max-width:none;max-height:none;padding:0;border:0;border-radius:18px;overflow:hidden;background:#17100c;color:#fff}
+.m-inf-visor::backdrop{background:rgba(15,9,6,.78)}
+.m-inf-visor img{display:block;width:100%;height:auto}
+.m-inf-visor p{margin:0;padding:14px 60px 16px 20px;font-size:1.1rem;font-weight:700}
+.m-inf-visor button{position:absolute;right:12px;top:12px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(15,9,6,.72);color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.m-inf-foto img{transition:none!important;transform:none!important}}

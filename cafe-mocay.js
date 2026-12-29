@@ -189,3 +189,23 @@
   });
   document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.m-hover-word')) { words.forEach(function (x) { x.classList.remove('is-tap'); }); off(); } });
 })();
+
+/* Infusiones pirámide: al tocar la lata se abre la foto servida en la barra */
+(function () {
+  var fotos = document.querySelectorAll('.m-inf-foto');
+  if (!fotos.length || !window.HTMLDialogElement) return;
+  var v = document.createElement('dialog');
+  v.className = 'm-inf-visor';
+  v.innerHTML = '<img alt=""><p></p><button type="button" aria-label="Cerrar">×</button>';
+  document.body.appendChild(v);
+  var img = v.querySelector('img'), txt = v.querySelector('p');
+  Array.prototype.forEach.call(fotos, function (b) {
+    b.addEventListener('click', function () {
+      var f = b.querySelector('.m-inf-barra');
+      img.src = f.getAttribute('src'); img.alt = f.alt;
+      txt.textContent = b.parentNode.querySelector('h4').textContent;
+      v.showModal();
+    });
+  });
+  v.addEventListener('click', function (e) { if (e.target === v || e.target.tagName === 'BUTTON') v.close(); });
+})();
