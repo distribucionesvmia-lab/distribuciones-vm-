@@ -4,6 +4,7 @@
 (function () {
   'use strict';
   var DESDE = Date.parse('2026-12-31T00:00:00+01:00'), HASTA = Date.parse('2027-01-02T00:00:00+01:00');
+  var ESPERA = 3000, DURA = 15000; /* sale a los 3 segundos y se cierra sola a los 15 */
   var FOTO = 'assets/feliz-2027.webp?v=1', ALT = 'Distribuciones Valentín. Feliz año nuevo 2027. Vosotros y nosotros: la verdadera suerte es seguir trabajando juntos un año más. Gracias por vuestra confianza.';
   var prueba = /[?&]felicitacion=ver\b/.test(location.search), ahora = Date.now();
   if (!prueba) {
@@ -26,11 +27,13 @@
     d.innerHTML = '<div class="fel-c"><img class="fel-foto" width="1080" height="1350" src="' + FOTO + '" alt="' + ALT + '">' +
       '<button type="button" class="fel-ok">Entrar en la web</button><button type="button" class="fel-x" aria-label="Cerrar">×</button></div>';
     d.addEventListener('click', function (e) { if (e.target === d || e.target.closest('button')) d.close(); });
-    d.addEventListener('close', function () { document.documentElement.style.overflow = ''; d.remove(); });
+    var antes = document.documentElement.style.overflow, reloj;
+    d.addEventListener('close', function () { clearTimeout(reloj); document.documentElement.style.overflow = antes; d.remove(); });
     document.body.appendChild(d);
     d.showModal(); document.documentElement.style.overflow = 'hidden'; d.querySelector('.fel-ok').focus();
+    reloj = setTimeout(function () { d.close(); }, DURA);
     try { sessionStorage.setItem('dvm-felicitacion', '1'); } catch (e) { /* nada */ }
   }
-  function cargar() { var i = new Image(); i.onload = abrir; i.src = FOTO; }
+  function cargar() { var i = new Image(); i.onload = function () { setTimeout(abrir, Math.max(0, ESPERA - (Date.now() - ahora))); }; i.src = FOTO; }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', cargar); else cargar();
 })();
